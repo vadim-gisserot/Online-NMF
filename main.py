@@ -26,9 +26,9 @@ def preprocess_data(data_path, countries, cutoff_date):
 def main_train_joint():
     print('pre-training temporal dictionary started...')
 
-    confirmed_path = "COVID-19/csse_covid_19_data/csse_covid_19_time_series/time_series_covid19_confirmed_global.csv"
-    deaths_path = "COVID-19/csse_covid_19_data/csse_covid_19_time_series/time_series_covid19_deaths_global.csv"
-    recovered_path = "COVID-19/csse_covid_19_data/csse_covid_19_time_series/time_series_covid19_recovered_global.csv"
+    confirmed_path = "COVID-19_original/csse_covid_19_data/csse_covid_19_time_series/time_series_covid19_confirmed_global.csv"
+    deaths_path = "COVID-19_original/csse_covid_19_data/csse_covid_19_time_series/time_series_covid19_deaths_global.csv"
+    recovered_path = "COVID-19_original/csse_covid_19_data/csse_covid_19_time_series/time_series_covid19_recovered_global.csv"
 
     foldername = 'reproduction_exp_1000'
     source = [confirmed_path, deaths_path, recovered_path]

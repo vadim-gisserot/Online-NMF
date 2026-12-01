@@ -237,6 +237,7 @@ venv/
 
 # Donnees telechargees (depot externe, voir README.md)
 /COVID-19/
+/COVID-19_original/
 
 # Resultats generes par les experiences de reproduction
 /Time_series_dictionary/reproduction_exp*/
