@@ -74,7 +74,7 @@ def main_train_joint():
 
     L = 30
     np.random.seed(42)
-    avg_iter = 1000 # To try first
+    avg_iter = 1000
     A_recons = []
     # W_old = W.copy()
     for step in np.arange(avg_iter):
