@@ -1,3 +1,4 @@
+import copy
 import pandas as pd
 import matplotlib.pyplot as plt
 import numpy as np
@@ -14,7 +15,7 @@ from scipy.integrate import solve_ivp
 from scipy.optimize import least_squares
 from handout.experiments.preprocessing import preprocess_data_cumul
 
-from handout.experiments.env import COUNTRIES, CUTOFF_DATE
+from handout.experiments.env import COUNTRIES, CUTOFF_DATE, HANDOUT_DIR
 
 # Suppress all notebook warnings
 import warnings
@@ -58,6 +59,35 @@ def compute_rmses(
         rmses["iter"][country] = rmse_iter
 
     return rmses
+
+def score_predictions(validation, predictions, benchmark_dates, cutoff_date=CUTOFF_DATE):
+    """Score cached forecasts without rerunning the forecasting methods."""
+    for frame in predictions.values():
+        if not frame.index.equals(benchmark_dates):
+            raise ValueError("Forecast dates differ from the 30-day benchmark period.")
+    return compute_rmses(
+        validation.loc[:pd.Timestamp(cutoff_date)], validation.loc[:benchmark_dates[-1]],
+        online_method=lambda df: predictions["online"],
+        iter_method=lambda df: predictions["iter"],
+        countries=list(validation.columns), cutoff_date=cutoff_date,
+    )
+
+
+def make_rmse_table(scores_by_variable, benchmark_index):
+    """Input: variable -> mode -> country -> RMSE."""
+    return pd.concat(
+        {variable: pd.DataFrame(scores) for variable, scores in scores_by_variable.items()},
+        names=["variable", "country"],
+    ).reindex(index=benchmark_index, columns=["online", "iter"])
+
+
+def make_joint_rmse_table(scores_by_country, benchmark_index):
+    """Input: country -> mode -> variable -> RMSE (joint VAR/SIRD models)."""
+    return pd.concat(
+        {country: pd.DataFrame(scores) for country, scores in scores_by_country.items()},
+        names=["country", "variable"],
+    ).swaplevel().reindex(index=benchmark_index, columns=["online", "iter"])
+
 
 def plot_model(
     true_data: pd.DataFrame,
@@ -495,3 +525,144 @@ def predict_sird_online(df_val, population, window=W, h=H,
     daily = pd.concat(predictions).rename(columns={"C": "New cases", "R": "New recovered", "D": "New deaths"})
     parameters = pd.DataFrame(records, columns=["date", "beta", "alpha", "f"]).set_index("date")
     return daily, parameters
+
+## --- ONMF ---
+
+def make_onmf_model(folder, countries, cutoff_date=CUTOFF_DATE):
+    from handout.source_code.time_series_ONMF_COVID19 import time_series_tensor
+
+    folder = Path(folder)
+    source = [str(folder / name) for name in [
+        "time_series_covid19_confirmed_global.csv",
+        "time_series_covid19_deaths_global.csv",
+        "time_series_covid19_recovered_global.csv",
+    ]]
+    for path in source:
+        dates = pd.to_datetime(pd.read_csv(path, nrows=0).columns[4:], format="%m/%d/%y")
+        if dates[-1] != pd.Timestamp(cutoff_date):
+            raise ValueError("Training data must end at the training cutoff.")
+    return time_series_tensor(
+        path=None, source=source, country_list=list(countries),
+        n_components=50, patch_size=6, prediction_length=1,
+        num_patches_perbatch=100, iterations=20, sub_iterations=2,
+        batch_size=50, subsample=False,
+        if_onlynewcases=True, if_moving_avg_data=True, if_log_scale=True,
+    )
+
+
+def train_onmf_run(template, seed, output_root, alpha=1, beta=1):
+    """Train independently or reload this run's matching pretraining checkpoint."""
+    import hashlib
+    import json
+    from contextlib import chdir, redirect_stdout
+
+    run_folder = Path(output_root).resolve() / f"seed_{seed}"
+    run_folder.mkdir(parents=True, exist_ok=True)
+    checkpoint = run_folder / "pretraining.npz"
+    config = {
+        "seed": int(seed), "alpha": alpha, "beta": beta,
+        "countries": list(template.country_list),
+        "data_hash": hashlib.sha256(template.data.tobytes()).hexdigest(),
+        **{name: getattr(template, name) for name in [
+            "n_components", "iterations", "sub_iterations", "batch_size",
+            "num_patches_perbatch", "patch_size", "prediction_length", "subsample",
+            "if_onlynewcases", "if_moving_avg_data", "if_log_scale",
+        ]},
+    }
+    model = copy.deepcopy(template)
+    if checkpoint.exists():
+        if json.loads((run_folder / "config.json").read_text()) != config:
+            raise ValueError("Checkpoint configuration differs; choose another output folder.")
+        with np.load(checkpoint) as saved:
+            model.W, model.code = saved["W"].copy(), saved["H"].copy()
+            A, B, history = saved["A"].copy(), saved["B"].copy(), int(saved["history"])
+        return model, A, B, history, run_folder
+
+    np.random.seed(int(seed))
+    model.W = None
+    model.code = np.zeros((model.n_components, model.num_patches_perbatch))
+    # train_dict saves relative to Time_series_dictionary; restore cwd on exit.
+    relative_folder = run_folder.relative_to((HANDOUT_DIR / "Time_series_dictionary").resolve())
+    with chdir(HANDOUT_DIR), (run_folder / "training.log").open("w") as log, redirect_stdout(log):
+        W, A, B, H = model.train_dict(
+            mode=3, alpha=alpha, beta=beta, learn_joint_dict=True,
+            foldername=str(relative_folder),
+        )
+    history = int(model.ntf.history)
+    np.savez_compressed(checkpoint, W=W, H=H, A=A, B=B, history=history)
+    (run_folder / "config.json").write_text(json.dumps(config, indent=2))
+    return model, A, B, history, run_folder
+
+
+def onmf_forecast_frames(forecast, model, cutoff_date):
+    # forecast axes: date, country, variable; values are still in the learned space.
+    values = np.expm1(forecast) if model.if_log_scale else forecast
+    dates = pd.date_range(pd.Timestamp(cutoff_date) + pd.Timedelta(days=1),
+                          periods=len(values), freq="D")
+    return {
+        variable: pd.DataFrame(values[:, :, j], index=dates, columns=model.country_list)
+        for j, variable in enumerate(["New cases", "New deaths", "New recovered"])
+    }
+
+
+def predict_onmf_iter(model, h=30, alpha=0, cutoff_date=CUTOFF_DATE):
+    predictor = copy.copy(model)
+    predictor.W = model.W.copy()
+    history = model.data.copy()
+    forecasts = []
+    for _ in range(h):
+        patch = history[:, -(model.patch_size - 1):, :]
+        next_day = predictor.predict_joint_single(patch, a1=alpha)
+        forecasts.append(next_day[:, 0, :])
+        history = np.concatenate([history, next_day], axis=1)
+    return onmf_forecast_frames(np.asarray(forecasts), model, cutoff_date)
+
+
+def predict_onmf_online(model, validation_data, A, B, h=30,
+                        cutoff_date=CUTOFF_DATE, alpha=0, alpha_update=1,
+                        beta=1, update_history=40, seed=42):
+    from handout.source_code.ontf import Online_NTF
+
+    predictor = copy.copy(model)
+    predictor.W = model.W.copy()
+    A, B = A.copy(), B.copy()
+    history = model.data.copy()
+    smoothed = np.expm1(history) if model.if_log_scale else history.copy()
+    rng = np.random.default_rng(seed)
+    dates = pd.date_range(pd.Timestamp(cutoff_date) + pd.Timedelta(days=1), periods=h, freq="D")
+    forecasts = []
+    k = model.patch_size
+
+    for date in dates:
+        # 1. Predict before reading the day's observation.
+        patch = history[:, -(k - 1):, :]
+        next_day = predictor.predict_joint_single(patch, a1=alpha)
+        forecasts.append(next_day[:, 0, :])
+
+        # 2. Reveal observations and reproduce the authors' causal in-place smoothing.
+        today = np.column_stack([
+            validation_data[variable].loc[date, model.country_list].to_numpy(dtype=float)
+            for variable in ["New cases", "New deaths", "New recovered"]
+        ])
+        today = np.maximum(today, 0)
+        if model.if_moving_avg_data:
+            previous = np.rint(smoothed[:, -4:, :]).sum(axis=1)
+            today = np.trunc((today + previous) / 5)
+        smoothed = np.concatenate([smoothed, today[:, None, :]], axis=1)
+        transformed = np.log1p(today) if model.if_log_scale else today
+        history = np.concatenate([history, transformed[:, None, :]], axis=1)
+
+        # 3. Update on windows from the history now available, using the authors' solver.
+        recent = history[:, -model.num_patches_perbatch:, :]
+        starts = rng.integers(0, recent.shape[1] - k + 1, size=model.num_patches_perbatch)
+        patches = np.stack([recent[:, s:s + k, :] for s in starts], axis=3)
+        learner = Online_NTF(
+            patches, model.n_components, iterations=model.sub_iterations,
+            batch_size=model.batch_size, mode=3, learn_joint_dict=True,
+            ini_dict=predictor.W, ini_A=A, ini_B=B, history=update_history,
+            alpha=alpha_update, beta=beta, subsample=model.subsample,
+        )
+        predictor.W, A, B, _ = learner.train_dict_single()
+        update_history = learner.history
+
+    return onmf_forecast_frames(np.asarray(forecasts), model, cutoff_date)

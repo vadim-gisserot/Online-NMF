@@ -1,0 +1,3601 @@
+run,seed,variable,country,mode,rmse
+0,42,New cases,"Korea, South",online,31.26735956368755
+0,42,New cases,China,online,84.20982124577131
+0,42,New cases,US,online,5214.436462722172
+0,42,New cases,Italy,online,743.0981277520816
+0,42,New cases,Germany,online,1053.7302768299605
+0,42,New cases,Spain,online,2017.5425179563554
+0,42,New cases,"Korea, South",iter,37.679412248858014
+0,42,New cases,China,iter,64.96416966229822
+0,42,New cases,US,iter,11347.503563764934
+0,42,New cases,Italy,iter,373.2514086306537
+0,42,New cases,Germany,iter,1035.9505069871568
+0,42,New cases,Spain,iter,1757.3700862534738
+0,42,New deaths,"Korea, South",online,1.078130322755904
+0,42,New deaths,China,online,262.014252165635
+0,42,New deaths,US,online,537.4001736512447
+0,42,New deaths,Italy,online,120.68578110606525
+0,42,New deaths,Germany,online,78.27406866012642
+0,42,New deaths,Spain,online,211.06789242780687
+0,42,New deaths,"Korea, South",iter,1.620311172003445
+0,42,New deaths,China,iter,235.77125446360185
+0,42,New deaths,US,iter,650.0344861491969
+0,42,New deaths,Italy,iter,70.5774160763738
+0,42,New deaths,Germany,iter,71.0183391553208
+0,42,New deaths,Spain,iter,231.9793468921037
+0,42,New recovered,"Korea, South",online,64.43653251790671
+0,42,New recovered,China,online,140.2949019159893
+0,42,New recovered,US,online,7091.027907238487
+0,42,New recovered,Italy,online,1592.6044049021134
+0,42,New recovered,Germany,online,1459.5648996548164
+0,42,New recovered,Spain,online,1361.1880193006848
+0,42,New recovered,"Korea, South",iter,69.957986207623
+0,42,New recovered,China,iter,140.56587971314787
+0,42,New recovered,US,iter,7832.742754926425
+0,42,New recovered,Italy,iter,2101.9538197970023
+0,42,New recovered,Germany,iter,1417.1769324751394
+0,42,New recovered,Spain,iter,1363.132003967477
+1,43,New cases,"Korea, South",online,29.83310435650001
+1,43,New cases,China,online,92.09663816612417
+1,43,New cases,US,online,6421.35907827006
+1,43,New cases,Italy,online,693.469683839602
+1,43,New cases,Germany,online,1082.5851646360038
+1,43,New cases,Spain,online,1978.9783683363216
+1,43,New cases,"Korea, South",iter,33.449137678131365
+1,43,New cases,China,iter,65.43508038770423
+1,43,New cases,US,iter,11035.268072708843
+1,43,New cases,Italy,iter,409.77070401343644
+1,43,New cases,Germany,iter,962.5478605678692
+1,43,New cases,Spain,iter,1921.3477064076287
+1,43,New deaths,"Korea, South",online,1.1704164649149276
+1,43,New deaths,China,online,237.14156612731892
+1,43,New deaths,US,online,583.8684629250561
+1,43,New deaths,Italy,online,127.49012755869279
+1,43,New deaths,Germany,online,88.26830597307153
+1,43,New deaths,Spain,online,209.93061515901132
+1,43,New deaths,"Korea, South",iter,1.628098313607545
+1,43,New deaths,China,iter,235.87552122263523
+1,43,New deaths,US,iter,759.2861862631466
+1,43,New deaths,Italy,iter,86.50132657028178
+1,43,New deaths,Germany,iter,82.84054882709435
+1,43,New deaths,Spain,iter,218.13357693124422
+1,43,New recovered,"Korea, South",online,71.62705918558233
+1,43,New recovered,China,online,149.893780308686
+1,43,New recovered,US,online,7251.991297670759
+1,43,New recovered,Italy,online,1599.31327292422
+1,43,New recovered,Germany,online,1848.2213891829556
+1,43,New recovered,Spain,online,1371.1906216705522
+1,43,New recovered,"Korea, South",iter,78.41575613964922
+1,43,New recovered,China,iter,126.13594081380293
+1,43,New recovered,US,iter,8065.06823422788
+1,43,New recovered,Italy,iter,2029.8457697255674
+1,43,New recovered,Germany,iter,1321.4335567605622
+1,43,New recovered,Spain,iter,1430.5119765330467
+2,44,New cases,"Korea, South",online,28.247292327933444
+2,44,New cases,China,online,84.13241174063313
+2,44,New cases,US,online,5100.189228072287
+2,44,New cases,Italy,online,728.4867860658405
+2,44,New cases,Germany,online,1047.2727541491251
+2,44,New cases,Spain,online,1963.3586403992151
+2,44,New cases,"Korea, South",iter,33.551018815541866
+2,44,New cases,China,iter,64.59262286598398
+2,44,New cases,US,iter,10137.867147980729
+2,44,New cases,Italy,iter,391.3022223331065
+2,44,New cases,Germany,iter,1029.0074292054112
+2,44,New cases,Spain,iter,1782.233950999728
+2,44,New deaths,"Korea, South",online,1.0157605707505137
+2,44,New deaths,China,online,246.36628990862505
+2,44,New deaths,US,online,533.3775859669336
+2,44,New deaths,Italy,online,121.7870731803653
+2,44,New deaths,Germany,online,83.50172035350109
+2,44,New deaths,Spain,online,186.0690987438211
+2,44,New deaths,"Korea, South",iter,1.915050758778277
+2,44,New deaths,China,iter,235.84612437799083
+2,44,New deaths,US,iter,527.9493523069045
+2,44,New deaths,Italy,iter,78.32930736456235
+2,44,New deaths,Germany,iter,71.9472642232738
+2,44,New deaths,Spain,iter,208.19451798457922
+2,44,New recovered,"Korea, South",online,57.551211848546714
+2,44,New recovered,China,online,130.12169906137217
+2,44,New recovered,US,online,7352.494149993761
+2,44,New recovered,Italy,online,1488.9548552069289
+2,44,New recovered,Germany,online,1560.6656403127272
+2,44,New recovered,Spain,online,1434.4680841637442
+2,44,New recovered,"Korea, South",iter,67.10171801275935
+2,44,New recovered,China,iter,112.46365331114121
+2,44,New recovered,US,iter,7611.319201103639
+2,44,New recovered,Italy,iter,1994.822954954116
+2,44,New recovered,Germany,iter,2011.486791491373
+2,44,New recovered,Spain,iter,1468.056351729608
+3,45,New cases,"Korea, South",online,34.32185623667716
+3,45,New cases,China,online,86.86892070872663
+3,45,New cases,US,online,5558.784660022072
+3,45,New cases,Italy,online,804.2482272863544
+3,45,New cases,Germany,online,1083.9137047352917
+3,45,New cases,Spain,online,2115.1631966078526
+3,45,New cases,"Korea, South",iter,41.429787304792555
+3,45,New cases,China,iter,64.51356968690351
+3,45,New cases,US,iter,11564.48890836792
+3,45,New cases,Italy,iter,453.4119587845311
+3,45,New cases,Germany,iter,1011.9422773232862
+3,45,New cases,Spain,iter,1842.3201128480205
+3,45,New deaths,"Korea, South",online,1.1339217654738727
+3,45,New deaths,China,online,242.05316107934686
+3,45,New deaths,US,online,523.991215013322
+3,45,New deaths,Italy,online,127.46530211621152
+3,45,New deaths,Germany,online,88.26610884620378
+3,45,New deaths,Spain,online,226.37194288902947
+3,45,New deaths,"Korea, South",iter,1.7664063226658522
+3,45,New deaths,China,iter,235.92923405197743
+3,45,New deaths,US,iter,640.7874375102988
+3,45,New deaths,Italy,iter,75.57352008776263
+3,45,New deaths,Germany,iter,80.18376860835293
+3,45,New deaths,Spain,iter,188.02859211800248
+3,45,New recovered,"Korea, South",online,58.07657134974061
+3,45,New recovered,China,online,151.4198174832173
+3,45,New recovered,US,online,7211.015907081802
+3,45,New recovered,Italy,online,1558.3712790558338
+3,45,New recovered,Germany,online,1957.3370143544594
+3,45,New recovered,Spain,online,1372.0091687671606
+3,45,New recovered,"Korea, South",iter,51.11361123193534
+3,45,New recovered,China,iter,136.92136739217094
+3,45,New recovered,US,iter,8142.225004718194
+3,45,New recovered,Italy,iter,2043.8799565211245
+3,45,New recovered,Germany,iter,1376.2765690345682
+3,45,New recovered,Spain,iter,1416.5675624090904
+4,46,New cases,"Korea, South",online,34.4921399929489
+4,46,New cases,China,online,108.74913832588734
+4,46,New cases,US,online,6461.099346366122
+4,46,New cases,Italy,online,790.5344064882116
+4,46,New cases,Germany,online,950.7051119588126
+4,46,New cases,Spain,online,2024.674228990062
+4,46,New cases,"Korea, South",iter,40.57800654884351
+4,46,New cases,China,iter,65.47251717106666
+4,46,New cases,US,iter,12507.010539842546
+4,46,New cases,Italy,iter,389.95829463769223
+4,46,New cases,Germany,iter,920.933039047127
+4,46,New cases,Spain,iter,1751.4608555547568
+4,46,New deaths,"Korea, South",online,1.4561900727740669
+4,46,New deaths,China,online,242.5223765758766
+4,46,New deaths,US,online,559.066619765965
+4,46,New deaths,Italy,online,115.73595465335453
+4,46,New deaths,Germany,online,97.87412722911222
+4,46,New deaths,Spain,online,203.82751308066742
+4,46,New deaths,"Korea, South",iter,1.7905487546180305
+4,46,New deaths,China,iter,235.80704206314456
+4,46,New deaths,US,iter,709.7677216169695
+4,46,New deaths,Italy,iter,63.013281907215074
+4,46,New deaths,Germany,iter,73.75310981532361
+4,46,New deaths,Spain,iter,181.84855614896125
+4,46,New recovered,"Korea, South",online,64.33179936903407
+4,46,New recovered,China,online,131.7841385243295
+4,46,New recovered,US,online,7242.914414459645
+4,46,New recovered,Italy,online,1466.6848561868228
+4,46,New recovered,Germany,online,1538.8571193616683
+4,46,New recovered,Spain,online,1447.5457915375082
+4,46,New recovered,"Korea, South",iter,54.79865763384793
+4,46,New recovered,China,iter,101.9593101101675
+4,46,New recovered,US,iter,7422.334331732105
+4,46,New recovered,Italy,iter,2134.006951306503
+4,46,New recovered,Germany,iter,1365.6366747682691
+4,46,New recovered,Spain,iter,1414.596861420851
+5,47,New cases,"Korea, South",online,31.516049321200914
+5,47,New cases,China,online,91.76013453948549
+5,47,New cases,US,online,4416.604392082408
+5,47,New cases,Italy,online,792.616895474162
+5,47,New cases,Germany,online,1030.7837739868082
+5,47,New cases,Spain,online,1952.3722983412733
+5,47,New cases,"Korea, South",iter,42.02561171566053
+5,47,New cases,China,iter,64.32189180668352
+5,47,New cases,US,iter,10048.5555389373
+5,47,New cases,Italy,iter,642.9415483108988
+5,47,New cases,Germany,iter,1227.8112329237897
+5,47,New cases,Spain,iter,1982.8595462620947
+5,47,New deaths,"Korea, South",online,1.0544946470028835
+5,47,New deaths,China,online,246.22445929304635
+5,47,New deaths,US,online,533.003234654068
+5,47,New deaths,Italy,online,117.69900051785267
+5,47,New deaths,Germany,online,83.53070143921147
+5,47,New deaths,Spain,online,182.59457813906107
+5,47,New deaths,"Korea, South",iter,1.6363636123002234
+5,47,New deaths,China,iter,235.90465076105113
+5,47,New deaths,US,iter,686.2319208008397
+5,47,New deaths,Italy,iter,101.28417059444556
+5,47,New deaths,Germany,iter,77.89154312513182
+5,47,New deaths,Spain,iter,206.3637208588766
+5,47,New recovered,"Korea, South",online,57.20239180916607
+5,47,New recovered,China,online,137.05142771936272
+5,47,New recovered,US,online,7442.2042669286775
+5,47,New recovered,Italy,online,1581.3319506005744
+5,47,New recovered,Germany,online,1486.7309366607349
+5,47,New recovered,Spain,online,1436.679127412269
+5,47,New recovered,"Korea, South",iter,64.12986019934684
+5,47,New recovered,China,iter,138.68440488054927
+5,47,New recovered,US,iter,8096.357502314893
+5,47,New recovered,Italy,iter,1955.4693570157497
+5,47,New recovered,Germany,iter,1331.3004915340882
+5,47,New recovered,Spain,iter,1364.2585303292294
+6,48,New cases,"Korea, South",online,28.492051358092255
+6,48,New cases,China,online,84.9761330414456
+6,48,New cases,US,online,5073.931260978487
+6,48,New cases,Italy,online,708.118771838966
+6,48,New cases,Germany,online,1129.9514883362488
+6,48,New cases,Spain,online,2090.0418402869163
+6,48,New cases,"Korea, South",iter,32.277503460155074
+6,48,New cases,China,iter,80.0387874055563
+6,48,New cases,US,iter,11400.791419622992
+6,48,New cases,Italy,iter,390.1887209789686
+6,48,New cases,Germany,iter,1089.41047212457
+6,48,New cases,Spain,iter,1883.8680260180865
+6,48,New deaths,"Korea, South",online,1.3413092009681788
+6,48,New deaths,China,online,238.35357241149003
+6,48,New deaths,US,online,507.1188127319729
+6,48,New deaths,Italy,online,114.43987348424743
+6,48,New deaths,Germany,online,98.59947674357122
+6,48,New deaths,Spain,online,215.86853432148484
+6,48,New deaths,"Korea, South",iter,1.8710680345839943
+6,48,New deaths,China,iter,235.91499023738606
+6,48,New deaths,US,iter,507.62464519450697
+6,48,New deaths,Italy,iter,70.66075311076905
+6,48,New deaths,Germany,iter,75.55219658015858
+6,48,New deaths,Spain,iter,205.86291514692383
+6,48,New recovered,"Korea, South",online,53.4748545080141
+6,48,New recovered,China,online,144.15362870208463
+6,48,New recovered,US,online,7372.4642220836095
+6,48,New recovered,Italy,online,1646.760012267233
+6,48,New recovered,Germany,online,1931.7147574685857
+6,48,New recovered,Spain,online,1396.9852720632243
+6,48,New recovered,"Korea, South",iter,54.271699040089516
+6,48,New recovered,China,iter,141.59915315758624
+6,48,New recovered,US,iter,7400.46558090136
+6,48,New recovered,Italy,iter,1983.0944472141355
+6,48,New recovered,Germany,iter,4631.817740545905
+6,48,New recovered,Spain,iter,1369.2099195779053
+7,49,New cases,"Korea, South",online,34.01573610607251
+7,49,New cases,China,online,74.24251039557168
+7,49,New cases,US,online,7394.089239324763
+7,49,New cases,Italy,online,622.1968007810744
+7,49,New cases,Germany,online,1109.8754152597767
+7,49,New cases,Spain,online,1954.0108583878134
+7,49,New cases,"Korea, South",iter,36.8833520821446
+7,49,New cases,China,iter,65.12077344605699
+7,49,New cases,US,iter,13643.994222022924
+7,49,New cases,Italy,iter,422.6686596383499
+7,49,New cases,Germany,iter,808.2723145822762
+7,49,New cases,Spain,iter,1573.363493716191
+7,49,New deaths,"Korea, South",online,1.1586208239851858
+7,49,New deaths,China,online,239.10519256702776
+7,49,New deaths,US,online,564.0451039190483
+7,49,New deaths,Italy,online,137.369447803624
+7,49,New deaths,Germany,online,78.74934645475564
+7,49,New deaths,Spain,online,208.6689393053823
+7,49,New deaths,"Korea, South",iter,1.3682209135710577
+7,49,New deaths,China,iter,235.92773574184315
+7,49,New deaths,US,iter,714.7243894793625
+7,49,New deaths,Italy,iter,60.08124061323319
+7,49,New deaths,Germany,iter,67.24125734951659
+7,49,New deaths,Spain,iter,169.2009478176838
+7,49,New recovered,"Korea, South",online,64.79976385292223
+7,49,New recovered,China,online,162.36836406663215
+7,49,New recovered,US,online,7201.4410226241425
+7,49,New recovered,Italy,online,1632.546563667216
+7,49,New recovered,Germany,online,2179.2123511954032
+7,49,New recovered,Spain,online,1384.6184942742457
+7,49,New recovered,"Korea, South",iter,48.00655186672725
+7,49,New recovered,China,iter,132.76028339858453
+7,49,New recovered,US,iter,7745.789972843164
+7,49,New recovered,Italy,iter,2164.277943541135
+7,49,New recovered,Germany,iter,1382.9096410590885
+7,49,New recovered,Spain,iter,1477.0374281452425
+8,50,New cases,"Korea, South",online,28.471491867390615
+8,50,New cases,China,online,92.78289869417257
+8,50,New cases,US,online,5696.13927756509
+8,50,New cases,Italy,online,681.4017118187251
+8,50,New cases,Germany,online,989.2896740594579
+8,50,New cases,Spain,online,2021.0948909742815
+8,50,New cases,"Korea, South",iter,33.59515288436131
+8,50,New cases,China,iter,63.17356934257062
+8,50,New cases,US,iter,12313.535945270214
+8,50,New cases,Italy,iter,434.6268452655133
+8,50,New cases,Germany,iter,1060.7404847513064
+8,50,New cases,Spain,iter,1783.6282173566428
+8,50,New deaths,"Korea, South",online,1.5743441253647317
+8,50,New deaths,China,online,243.53877194535292
+8,50,New deaths,US,online,562.6789036413195
+8,50,New deaths,Italy,online,121.1468530879983
+8,50,New deaths,Germany,online,82.66157340327467
+8,50,New deaths,Spain,online,207.89849570388648
+8,50,New deaths,"Korea, South",iter,1.4577513734445369
+8,50,New deaths,China,iter,235.85652187681907
+8,50,New deaths,US,iter,613.4161878709923
+8,50,New deaths,Italy,iter,67.87856950058345
+8,50,New deaths,Germany,iter,77.09406027627666
+8,50,New deaths,Spain,iter,250.94639069979522
+8,50,New recovered,"Korea, South",online,68.35473433215645
+8,50,New recovered,China,online,124.81536496989786
+8,50,New recovered,US,online,7270.478894655749
+8,50,New recovered,Italy,online,1528.199349599578
+8,50,New recovered,Germany,online,1504.0203142672622
+8,50,New recovered,Spain,online,1415.5419006709749
+8,50,New recovered,"Korea, South",iter,80.08531780368786
+8,50,New recovered,China,iter,116.73020654361285
+8,50,New recovered,US,iter,7574.738971021364
+8,50,New recovered,Italy,iter,2151.1027239255413
+8,50,New recovered,Germany,iter,2332.503679440951
+8,50,New recovered,Spain,iter,1383.1460935890555
+9,51,New cases,"Korea, South",online,28.935446826014502
+9,51,New cases,China,online,73.89612728705943
+9,51,New cases,US,online,4910.617859973727
+9,51,New cases,Italy,online,785.4852268952542
+9,51,New cases,Germany,online,1017.5172720197469
+9,51,New cases,Spain,online,1975.726939613607
+9,51,New cases,"Korea, South",iter,37.34266922851107
+9,51,New cases,China,iter,64.3658767186755
+9,51,New cases,US,iter,13081.023520845332
+9,51,New cases,Italy,iter,380.89492793690516
+9,51,New cases,Germany,iter,845.2928696057111
+9,51,New cases,Spain,iter,1675.4226797831468
+9,51,New deaths,"Korea, South",online,0.9783929862271489
+9,51,New deaths,China,online,239.52484051631004
+9,51,New deaths,US,online,561.8939189544777
+9,51,New deaths,Italy,online,123.02399183783336
+9,51,New deaths,Germany,online,88.2149744524579
+9,51,New deaths,Spain,online,178.93324270007548
+9,51,New deaths,"Korea, South",iter,1.5724018055611304
+9,51,New deaths,China,iter,235.86071794821734
+9,51,New deaths,US,iter,694.2984282264289
+9,51,New deaths,Italy,iter,61.20817902365285
+9,51,New deaths,Germany,iter,70.56321901854561
+9,51,New deaths,Spain,iter,190.83482774175408
+9,51,New recovered,"Korea, South",online,52.620945574345015
+9,51,New recovered,China,online,138.13788000886848
+9,51,New recovered,US,online,7153.207906506837
+9,51,New recovered,Italy,online,1497.94602268942
+9,51,New recovered,Germany,online,1512.1174092520746
+9,51,New recovered,Spain,online,1351.8337227786883
+9,51,New recovered,"Korea, South",iter,54.44880108624549
+9,51,New recovered,China,iter,118.51814272678672
+9,51,New recovered,US,iter,7815.019045367662
+9,51,New recovered,Italy,iter,2143.793104091978
+9,51,New recovered,Germany,iter,1959.3717805302008
+9,51,New recovered,Spain,iter,1446.228783028475
+10,52,New cases,"Korea, South",online,28.93207674196839
+10,52,New cases,China,online,79.18975614815591
+10,52,New cases,US,online,4592.540434903714
+10,52,New cases,Italy,online,738.9457118490614
+10,52,New cases,Germany,online,1209.8576903830071
+10,52,New cases,Spain,online,2078.479386690329
+10,52,New cases,"Korea, South",iter,30.9733496037122
+10,52,New cases,China,iter,65.97003435597979
+10,52,New cases,US,iter,13958.238358987046
+10,52,New cases,Italy,iter,629.5807797584218
+10,52,New cases,Germany,iter,778.1305329936749
+10,52,New cases,Spain,iter,1605.8858638138504
+10,52,New deaths,"Korea, South",online,1.0760591536219393
+10,52,New deaths,China,online,243.26748178214078
+10,52,New deaths,US,online,589.3283646229842
+10,52,New deaths,Italy,online,129.53678866558317
+10,52,New deaths,Germany,online,80.21768617154619
+10,52,New deaths,Spain,online,192.8115794975557
+10,52,New deaths,"Korea, South",iter,1.7235165513284363
+10,52,New deaths,China,iter,235.89039687958098
+10,52,New deaths,US,iter,838.0720759542384
+10,52,New deaths,Italy,iter,62.192750258229054
+10,52,New deaths,Germany,iter,71.48936824371741
+10,52,New deaths,Spain,iter,172.9564677360856
+10,52,New recovered,"Korea, South",online,56.09621717101738
+10,52,New recovered,China,online,126.49132348970898
+10,52,New recovered,US,online,7289.951420898776
+10,52,New recovered,Italy,online,1417.8904565620592
+10,52,New recovered,Germany,online,1934.4303186363543
+10,52,New recovered,Spain,online,1354.5403747802347
+10,52,New recovered,"Korea, South",iter,58.572118123219525
+10,52,New recovered,China,iter,108.76225942566307
+10,52,New recovered,US,iter,7568.443754158315
+10,52,New recovered,Italy,iter,2235.198561949316
+10,52,New recovered,Germany,iter,1443.6734410370007
+10,52,New recovered,Spain,iter,1516.140108717887
+11,53,New cases,"Korea, South",online,32.9384734822628
+11,53,New cases,China,online,78.32562653010048
+11,53,New cases,US,online,6368.717707879128
+11,53,New cases,Italy,online,752.8247151911067
+11,53,New cases,Germany,online,1029.6398653728731
+11,53,New cases,Spain,online,1903.5746902836377
+11,53,New cases,"Korea, South",iter,34.15654190999316
+11,53,New cases,China,iter,64.43153723860313
+11,53,New cases,US,iter,13353.164415057272
+11,53,New cases,Italy,iter,435.3766754904549
+11,53,New cases,Germany,iter,856.1223976484658
+11,53,New cases,Spain,iter,1578.1479002115311
+11,53,New deaths,"Korea, South",online,1.0566745848326968
+11,53,New deaths,China,online,243.06763658987273
+11,53,New deaths,US,online,558.9885865320165
+11,53,New deaths,Italy,online,108.30341011919363
+11,53,New deaths,Germany,online,77.29178450937911
+11,53,New deaths,Spain,online,182.25423023601377
+11,53,New deaths,"Korea, South",iter,1.6069751302849458
+11,53,New deaths,China,iter,235.80557468039584
+11,53,New deaths,US,iter,703.6896886013824
+11,53,New deaths,Italy,iter,59.796852055028964
+11,53,New deaths,Germany,iter,68.6352514265358
+11,53,New deaths,Spain,iter,186.4699840349068
+11,53,New recovered,"Korea, South",online,75.06148836320946
+11,53,New recovered,China,online,139.92456592594957
+11,53,New recovered,US,online,7102.923766703654
+11,53,New recovered,Italy,online,1544.6406952338289
+11,53,New recovered,Germany,online,1394.4332989606091
+11,53,New recovered,Spain,online,1378.4448044080507
+11,53,New recovered,"Korea, South",iter,78.25562782105948
+11,53,New recovered,China,iter,128.5545179339925
+11,53,New recovered,US,iter,7957.575385080444
+11,53,New recovered,Italy,iter,2167.798722679843
+11,53,New recovered,Germany,iter,1278.2142419702063
+11,53,New recovered,Spain,iter,1448.5580710005015
+12,54,New cases,"Korea, South",online,32.042637493315496
+12,54,New cases,China,online,96.50528685516025
+12,54,New cases,US,online,5412.969390106707
+12,54,New cases,Italy,online,709.4792638808967
+12,54,New cases,Germany,online,1037.043680733095
+12,54,New cases,Spain,online,1991.350837476817
+12,54,New cases,"Korea, South",iter,39.60892675019266
+12,54,New cases,China,iter,64.14432275121814
+12,54,New cases,US,iter,11756.938843536382
+12,54,New cases,Italy,iter,408.9717338820517
+12,54,New cases,Germany,iter,978.3389372755418
+12,54,New cases,Spain,iter,1774.655018270287
+12,54,New deaths,"Korea, South",online,0.8633199567859234
+12,54,New deaths,China,online,289.0257134922985
+12,54,New deaths,US,online,541.5499622697314
+12,54,New deaths,Italy,online,110.93392816135974
+12,54,New deaths,Germany,online,89.25568192558676
+12,54,New deaths,Spain,online,196.38453958043544
+12,54,New deaths,"Korea, South",iter,1.70923187626398
+12,54,New deaths,China,iter,235.97382329434356
+12,54,New deaths,US,iter,657.7922489083475
+12,54,New deaths,Italy,iter,70.05690532355736
+12,54,New deaths,Germany,iter,72.73076255489963
+12,54,New deaths,Spain,iter,194.13906093480526
+12,54,New recovered,"Korea, South",online,59.64696596124918
+12,54,New recovered,China,online,151.5774230804067
+12,54,New recovered,US,online,7058.02123934675
+12,54,New recovered,Italy,online,1657.5268822660387
+12,54,New recovered,Germany,online,1411.4564587802022
+12,54,New recovered,Spain,online,1352.834793528212
+12,54,New recovered,"Korea, South",iter,55.57127406095725
+12,54,New recovered,China,iter,137.15826880728287
+12,54,New recovered,US,iter,7912.160049427587
+12,54,New recovered,Italy,iter,2068.662924692222
+12,54,New recovered,Germany,iter,1599.1455859454097
+12,54,New recovered,Spain,iter,1408.6498814217694
+13,55,New cases,"Korea, South",online,30.820890481456125
+13,55,New cases,China,online,85.29274163316244
+13,55,New cases,US,online,5582.552518602549
+13,55,New cases,Italy,online,748.3207147840618
+13,55,New cases,Germany,online,873.5700043486067
+13,55,New cases,Spain,online,1858.680649315654
+13,55,New cases,"Korea, South",iter,31.242014532739216
+13,55,New cases,China,iter,63.58882650200115
+13,55,New cases,US,iter,11569.932947084037
+13,55,New cases,Italy,iter,383.93285647300917
+13,55,New cases,Germany,iter,923.9759964615987
+13,55,New cases,Spain,iter,1734.1958934353374
+13,55,New deaths,"Korea, South",online,1.5152659023067887
+13,55,New deaths,China,online,237.30760723630692
+13,55,New deaths,US,online,573.8086644085151
+13,55,New deaths,Italy,online,110.68650543447905
+13,55,New deaths,Germany,online,84.8752576845471
+13,55,New deaths,Spain,online,183.64735808768918
+13,55,New deaths,"Korea, South",iter,1.8969435283432776
+13,55,New deaths,China,iter,235.93849800169747
+13,55,New deaths,US,iter,592.2343810059509
+13,55,New deaths,Italy,iter,73.25157320565593
+13,55,New deaths,Germany,iter,88.57281713351347
+13,55,New deaths,Spain,iter,196.77813088346682
+13,55,New recovered,"Korea, South",online,79.73097022731741
+13,55,New recovered,China,online,141.53852324084565
+13,55,New recovered,US,online,7165.593060412077
+13,55,New recovered,Italy,online,1542.3494111665593
+13,55,New recovered,Germany,online,1492.7859068836353
+13,55,New recovered,Spain,online,1345.3584320117318
+13,55,New recovered,"Korea, South",iter,73.63897737985089
+13,55,New recovered,China,iter,121.76890981260694
+13,55,New recovered,US,iter,7810.653960577498
+13,55,New recovered,Italy,iter,2016.8678267877606
+13,55,New recovered,Germany,iter,1378.3958079629276
+13,55,New recovered,Spain,iter,1386.5409958585763
+14,56,New cases,"Korea, South",online,31.883052929324464
+14,56,New cases,China,online,83.40901342202093
+14,56,New cases,US,online,5386.631343989624
+14,56,New cases,Italy,online,646.1309665543009
+14,56,New cases,Germany,online,884.4010672257181
+14,56,New cases,Spain,online,1857.9285792337002
+14,56,New cases,"Korea, South",iter,34.88828717863881
+14,56,New cases,China,iter,63.93605435988353
+14,56,New cases,US,iter,14158.65662180558
+14,56,New cases,Italy,iter,526.6186805495089
+14,56,New cases,Germany,iter,687.5050494793516
+14,56,New cases,Spain,iter,1535.7100102329382
+14,56,New deaths,"Korea, South",online,1.2904020940492513
+14,56,New deaths,China,online,308.27492095299885
+14,56,New deaths,US,online,630.5110166387045
+14,56,New deaths,Italy,online,114.79668303220916
+14,56,New deaths,Germany,online,82.67855144300103
+14,56,New deaths,Spain,online,180.7713872378233
+14,56,New deaths,"Korea, South",iter,1.6652742879766431
+14,56,New deaths,China,iter,235.78837436521906
+14,56,New deaths,US,iter,818.5922436517391
+14,56,New deaths,Italy,iter,60.132996627361784
+14,56,New deaths,Germany,iter,67.80003823683538
+14,56,New deaths,Spain,iter,178.68410255264325
+14,56,New recovered,"Korea, South",online,77.8227588085851
+14,56,New recovered,China,online,154.0657349043825
+14,56,New recovered,US,online,6926.096364002739
+14,56,New recovered,Italy,online,1567.2994370029412
+14,56,New recovered,Germany,online,1811.5061196942465
+14,56,New recovered,Spain,online,1357.3370081812466
+14,56,New recovered,"Korea, South",iter,66.98001531607316
+14,56,New recovered,China,iter,121.0335183120341
+14,56,New recovered,US,iter,7832.783314293127
+14,56,New recovered,Italy,iter,2239.5696119895733
+14,56,New recovered,Germany,iter,1464.119178445522
+14,56,New recovered,Spain,iter,1541.6244092008476
+15,57,New cases,"Korea, South",online,32.30755623279884
+15,57,New cases,China,online,90.91350977461695
+15,57,New cases,US,online,4568.239185907287
+15,57,New cases,Italy,online,752.0693405561977
+15,57,New cases,Germany,online,1119.3947610167284
+15,57,New cases,Spain,online,2006.0696877056232
+15,57,New cases,"Korea, South",iter,39.60856084261438
+15,57,New cases,China,iter,65.07623679391511
+15,57,New cases,US,iter,10822.741316529999
+15,57,New cases,Italy,iter,379.8781786658025
+15,57,New cases,Germany,iter,1175.3536437226376
+15,57,New cases,Spain,iter,1853.5434584338743
+15,57,New deaths,"Korea, South",online,0.9154537019647169
+15,57,New deaths,China,online,248.4084784496618
+15,57,New deaths,US,online,572.4937287343291
+15,57,New deaths,Italy,online,123.0884542602299
+15,57,New deaths,Germany,online,82.12105466173647
+15,57,New deaths,Spain,online,214.8730071569477
+15,57,New deaths,"Korea, South",iter,1.5750128895583941
+15,57,New deaths,China,iter,235.87032050547913
+15,57,New deaths,US,iter,590.2586365209139
+15,57,New deaths,Italy,iter,80.1939146334116
+15,57,New deaths,Germany,iter,77.73189150175496
+15,57,New deaths,Spain,iter,253.23976764868814
+15,57,New recovered,"Korea, South",online,66.57719188257396
+15,57,New recovered,China,online,150.58805041368475
+15,57,New recovered,US,online,7184.736318082925
+15,57,New recovered,Italy,online,1593.0916864365895
+15,57,New recovered,Germany,online,1957.1073158707902
+15,57,New recovered,Spain,online,1360.0294602938766
+15,57,New recovered,"Korea, South",iter,68.57357665896727
+15,57,New recovered,China,iter,134.7508893187384
+15,57,New recovered,US,iter,7537.225669039731
+15,57,New recovered,Italy,iter,2099.4956237641836
+15,57,New recovered,Germany,iter,1580.5782675364824
+15,57,New recovered,Spain,iter,1373.2392445278545
+16,58,New cases,"Korea, South",online,33.17739311296323
+16,58,New cases,China,online,93.60495365552055
+16,58,New cases,US,online,5409.137871173942
+16,58,New cases,Italy,online,743.7723159260404
+16,58,New cases,Germany,online,1061.026711089794
+16,58,New cases,Spain,online,2029.1135220388164
+16,58,New cases,"Korea, South",iter,52.78154420921912
+16,58,New cases,China,iter,75.8417011480953
+16,58,New cases,US,iter,6940.018649058514
+16,58,New cases,Italy,iter,1113.2905744945288
+16,58,New cases,Germany,iter,1890.8405001053834
+16,58,New cases,Spain,iter,2511.809177831415
+16,58,New deaths,"Korea, South",online,0.9977990024770732
+16,58,New deaths,China,online,243.07267459451185
+16,58,New deaths,US,online,538.3372130945658
+16,58,New deaths,Italy,online,112.37746224284453
+16,58,New deaths,Germany,online,76.29106331551986
+16,58,New deaths,Spain,online,200.03484463741245
+16,58,New deaths,"Korea, South",iter,2.0904196063562392
+16,58,New deaths,China,iter,235.87145842994934
+16,58,New deaths,US,iter,612.2575994700388
+16,58,New deaths,Italy,iter,156.52352313203167
+16,58,New deaths,Germany,iter,79.3672336686777
+16,58,New deaths,Spain,iter,258.50165038472153
+16,58,New recovered,"Korea, South",online,54.74793297550434
+16,58,New recovered,China,online,158.4319984303478
+16,58,New recovered,US,online,7279.147361341604
+16,58,New recovered,Italy,online,1568.5973592509465
+16,58,New recovered,Germany,online,1536.3422500665656
+16,58,New recovered,Spain,online,1421.1306595333144
+16,58,New recovered,"Korea, South",iter,72.9923959374534
+16,58,New recovered,China,iter,209.39900450787604
+16,58,New recovered,US,iter,7879.246972420858
+16,58,New recovered,Italy,iter,1807.1543635904704
+16,58,New recovered,Germany,iter,1691.886438473265
+16,58,New recovered,Spain,iter,1349.3051247872359
+17,59,New cases,"Korea, South",online,33.89945436267788
+17,59,New cases,China,online,88.16313667266311
+17,59,New cases,US,online,5166.411919331201
+17,59,New cases,Italy,online,788.6905522557946
+17,59,New cases,Germany,online,1041.5219478153313
+17,59,New cases,Spain,online,1936.9886465811485
+17,59,New cases,"Korea, South",iter,46.00442505777618
+17,59,New cases,China,iter,64.3932622119558
+17,59,New cases,US,iter,11801.017662773053
+17,59,New cases,Italy,iter,476.5579901732054
+17,59,New cases,Germany,iter,1117.5302878617772
+17,59,New cases,Spain,iter,1814.29839633452
+17,59,New deaths,"Korea, South",online,1.0753728575597705
+17,59,New deaths,China,online,236.6729543294952
+17,59,New deaths,US,online,535.151081113006
+17,59,New deaths,Italy,online,111.70470210248
+17,59,New deaths,Germany,online,76.99365593872376
+17,59,New deaths,Spain,online,182.95810139641665
+17,59,New deaths,"Korea, South",iter,1.5679720960301784
+17,59,New deaths,China,iter,235.87299073143365
+17,59,New deaths,US,iter,805.8082192109468
+17,59,New deaths,Italy,iter,81.77283742896377
+17,59,New deaths,Germany,iter,71.25429958086359
+17,59,New deaths,Spain,iter,197.87902051193475
+17,59,New recovered,"Korea, South",online,55.20886142733954
+17,59,New recovered,China,online,140.8451199044732
+17,59,New recovered,US,online,7287.063029305644
+17,59,New recovered,Italy,online,1584.4901497985043
+17,59,New recovered,Germany,online,1328.994968396605
+17,59,New recovered,Spain,online,1331.8624586610047
+17,59,New recovered,"Korea, South",iter,56.04006491049066
+17,59,New recovered,China,iter,135.09870357373154
+17,59,New recovered,US,iter,8082.560103622497
+17,59,New recovered,Italy,iter,2108.305054988336
+17,59,New recovered,Germany,iter,1370.2253097953808
+17,59,New recovered,Spain,iter,1431.9604144131843
+18,60,New cases,"Korea, South",online,29.976362731668836
+18,60,New cases,China,online,111.48960923506057
+18,60,New cases,US,online,5875.415141029707
+18,60,New cases,Italy,online,971.0511081465531
+18,60,New cases,Germany,online,1066.05774598182
+18,60,New cases,Spain,online,2015.53523135232
+18,60,New cases,"Korea, South",iter,47.916198342088165
+18,60,New cases,China,iter,68.69113722991948
+18,60,New cases,US,iter,9848.250344159016
+18,60,New cases,Italy,iter,739.1809287176884
+18,60,New cases,Germany,iter,1388.6733161388036
+18,60,New cases,Spain,iter,2131.9428972916685
+18,60,New deaths,"Korea, South",online,1.3479348366795338
+18,60,New deaths,China,online,241.69558441362946
+18,60,New deaths,US,online,526.9767786409575
+18,60,New deaths,Italy,online,124.623438159912
+18,60,New deaths,Germany,online,76.9984843782375
+18,60,New deaths,Spain,online,194.0029473567719
+18,60,New deaths,"Korea, South",iter,1.636243944113154
+18,60,New deaths,China,iter,235.82214000778475
+18,60,New deaths,US,iter,698.9875967293794
+18,60,New deaths,Italy,iter,122.1292163513076
+18,60,New deaths,Germany,iter,79.0547501849303
+18,60,New deaths,Spain,iter,219.60792073569505
+18,60,New recovered,"Korea, South",online,61.21672319797346
+18,60,New recovered,China,online,136.7070032568366
+18,60,New recovered,US,online,7185.199124410066
+18,60,New recovered,Italy,online,1553.8410017680112
+18,60,New recovered,Germany,online,1400.0738267521938
+18,60,New recovered,Spain,online,1415.9225153186674
+18,60,New recovered,"Korea, South",iter,66.89802109286494
+18,60,New recovered,China,iter,179.5605518155295
+18,60,New recovered,US,iter,7955.302634231536
+18,60,New recovered,Italy,iter,2002.4543732939464
+18,60,New recovered,Germany,iter,1362.482553071478
+18,60,New recovered,Spain,iter,1342.193260993637
+19,61,New cases,"Korea, South",online,28.96335566435022
+19,61,New cases,China,online,84.63342884357603
+19,61,New cases,US,online,4812.551937196484
+19,61,New cases,Italy,online,749.0869108338812
+19,61,New cases,Germany,online,946.4525554112845
+19,61,New cases,Spain,online,1974.755812311447
+19,61,New cases,"Korea, South",iter,37.167872720899425
+19,61,New cases,China,iter,64.86817782143655
+19,61,New cases,US,iter,10680.075968606132
+19,61,New cases,Italy,iter,435.547308872076
+19,61,New cases,Germany,iter,958.0685575015115
+19,61,New cases,Spain,iter,1730.9642212760277
+19,61,New deaths,"Korea, South",online,0.9942812293437066
+19,61,New deaths,China,online,311.1244576404854
+19,61,New deaths,US,online,595.0045998254719
+19,61,New deaths,Italy,online,115.47740786468471
+19,61,New deaths,Germany,online,80.60196012386628
+19,61,New deaths,Spain,online,187.83697684400863
+19,61,New deaths,"Korea, South",iter,1.927416087924553
+19,61,New deaths,China,iter,235.94774944165212
+19,61,New deaths,US,iter,702.3085145293378
+19,61,New deaths,Italy,iter,75.0179356812196
+19,61,New deaths,Germany,iter,73.23116542498579
+19,61,New deaths,Spain,iter,167.38111770893548
+19,61,New recovered,"Korea, South",online,58.09702956022235
+19,61,New recovered,China,online,150.40350521096227
+19,61,New recovered,US,online,7227.899214532642
+19,61,New recovered,Italy,online,1557.9599747885736
+19,61,New recovered,Germany,online,1398.3950624989056
+19,61,New recovered,Spain,online,1451.8383686531186
+19,61,New recovered,"Korea, South",iter,50.89660304425762
+19,61,New recovered,China,iter,127.72343036976781
+19,61,New recovered,US,iter,8003.53221939817
+19,61,New recovered,Italy,iter,1983.5402588256354
+19,61,New recovered,Germany,iter,1362.0945299408927
+19,61,New recovered,Spain,iter,1453.2375525876244
+20,62,New cases,"Korea, South",online,29.644195306543093
+20,62,New cases,China,online,96.87100634234433
+20,62,New cases,US,online,5670.739985120025
+20,62,New cases,Italy,online,896.2118803060879
+20,62,New cases,Germany,online,1107.3783167068464
+20,62,New cases,Spain,online,2207.0197206098273
+20,62,New cases,"Korea, South",iter,38.06857549799314
+20,62,New cases,China,iter,63.53706379595031
+20,62,New cases,US,iter,10321.104315502813
+20,62,New cases,Italy,iter,375.02207132106
+20,62,New cases,Germany,iter,1147.3400043130205
+20,62,New cases,Spain,iter,2121.225515199026
+20,62,New deaths,"Korea, South",online,1.3532761356726353
+20,62,New deaths,China,online,3477.2973022252654
+20,62,New deaths,US,online,629.8621318882624
+20,62,New deaths,Italy,online,146.9274733483693
+20,62,New deaths,Germany,online,85.56570731160967
+20,62,New deaths,Spain,online,197.91755475607476
+20,62,New deaths,"Korea, South",iter,1.7896322333878858
+20,62,New deaths,China,iter,235.8541873467092
+20,62,New deaths,US,iter,637.5488673266644
+20,62,New deaths,Italy,iter,96.3937366491412
+20,62,New deaths,Germany,iter,81.6614508134497
+20,62,New deaths,Spain,iter,297.20224933200393
+20,62,New recovered,"Korea, South",online,61.80398177869667
+20,62,New recovered,China,online,133.5241977030251
+20,62,New recovered,US,online,7175.821137677347
+20,62,New recovered,Italy,online,1480.5055023621767
+20,62,New recovered,Germany,online,1429.9132396234177
+20,62,New recovered,Spain,online,1442.4756302210715
+20,62,New recovered,"Korea, South",iter,81.97600835244548
+20,62,New recovered,China,iter,112.17151693865554
+20,62,New recovered,US,iter,7889.8161198521275
+20,62,New recovered,Italy,iter,2114.4860365088593
+20,62,New recovered,Germany,iter,1616.24639129002
+20,62,New recovered,Spain,iter,1370.053289869705
+21,63,New cases,"Korea, South",online,31.215472565790144
+21,63,New cases,China,online,92.37347055216148
+21,63,New cases,US,online,4389.425554510609
+21,63,New cases,Italy,online,804.1979695725961
+21,63,New cases,Germany,online,1027.9419533823068
+21,63,New cases,Spain,online,1987.7479030269515
+21,63,New cases,"Korea, South",iter,38.45226163229186
+21,63,New cases,China,iter,63.55273713923356
+21,63,New cases,US,iter,9377.281726104991
+21,63,New cases,Italy,iter,573.3228890237433
+21,63,New cases,Germany,iter,1095.0493274571204
+21,63,New cases,Spain,iter,1949.0318506312494
+21,63,New deaths,"Korea, South",online,0.9389641538642844
+21,63,New deaths,China,online,260.07384009665896
+21,63,New deaths,US,online,532.0654611075669
+21,63,New deaths,Italy,online,123.25363756498098
+21,63,New deaths,Germany,online,78.1943067935344
+21,63,New deaths,Spain,online,195.46805935794436
+21,63,New deaths,"Korea, South",iter,1.8542972997076004
+21,63,New deaths,China,iter,235.93517553047533
+21,63,New deaths,US,iter,572.755759035455
+21,63,New deaths,Italy,iter,98.30007472908518
+21,63,New deaths,Germany,iter,79.63484110952494
+21,63,New deaths,Spain,iter,198.39234672311645
+21,63,New recovered,"Korea, South",online,54.92521555597543
+21,63,New recovered,China,online,137.2019616145392
+21,63,New recovered,US,online,7139.336345617924
+21,63,New recovered,Italy,online,1546.2257628831528
+21,63,New recovered,Germany,online,1338.7025534948232
+21,63,New recovered,Spain,online,1358.3490838524947
+21,63,New recovered,"Korea, South",iter,61.73109598840743
+21,63,New recovered,China,iter,127.56747255065031
+21,63,New recovered,US,iter,7976.105527010477
+21,63,New recovered,Italy,iter,1881.6763661195523
+21,63,New recovered,Germany,iter,1370.3978383863769
+21,63,New recovered,Spain,iter,1355.3720272852004
+22,64,New cases,"Korea, South",online,31.048055417685774
+22,64,New cases,China,online,78.23976821750625
+22,64,New cases,US,online,5081.78306644339
+22,64,New cases,Italy,online,783.7685399239169
+22,64,New cases,Germany,online,1084.7482192714144
+22,64,New cases,Spain,online,2038.3051474602983
+22,64,New cases,"Korea, South",iter,37.90593264926553
+22,64,New cases,China,iter,65.47944928035568
+22,64,New cases,US,iter,9646.93584623252
+22,64,New cases,Italy,iter,565.5894834511554
+22,64,New cases,Germany,iter,1113.868428015627
+22,64,New cases,Spain,iter,2156.0461543944334
+22,64,New deaths,"Korea, South",online,1.1499000671648931
+22,64,New deaths,China,online,239.23781293732148
+22,64,New deaths,US,online,504.3247053410902
+22,64,New deaths,Italy,online,125.64994704605992
+22,64,New deaths,Germany,online,82.58203400163548
+22,64,New deaths,Spain,online,215.58134182974945
+22,64,New deaths,"Korea, South",iter,1.9382133271609443
+22,64,New deaths,China,iter,235.90229120397444
+22,64,New deaths,US,iter,684.6561460432288
+22,64,New deaths,Italy,iter,127.1621096468356
+22,64,New deaths,Germany,iter,88.88506571103011
+22,64,New deaths,Spain,iter,266.06539813095316
+22,64,New recovered,"Korea, South",online,63.14451937018253
+22,64,New recovered,China,online,145.3795589799803
+22,64,New recovered,US,online,7403.8529197470425
+22,64,New recovered,Italy,online,1604.2089536187232
+22,64,New recovered,Germany,online,1666.99574521106
+22,64,New recovered,Spain,online,1332.71497678889
+22,64,New recovered,"Korea, South",iter,72.09369220274954
+22,64,New recovered,China,iter,135.32613895396028
+22,64,New recovered,US,iter,8264.189206242922
+22,64,New recovered,Italy,iter,1913.7312847534454
+22,64,New recovered,Germany,iter,1831.778802181401
+22,64,New recovered,Spain,iter,1334.3788014889815
+23,65,New cases,"Korea, South",online,34.850100330736815
+23,65,New cases,China,online,80.436193993959
+23,65,New cases,US,online,5830.424071768097
+23,65,New cases,Italy,online,745.6585596198671
+23,65,New cases,Germany,online,1129.9580448943263
+23,65,New cases,Spain,online,2100.8926280124456
+23,65,New cases,"Korea, South",iter,38.18656760302433
+23,65,New cases,China,iter,63.285183968932394
+23,65,New cases,US,iter,13388.914411054167
+23,65,New cases,Italy,iter,418.31811953719273
+23,65,New cases,Germany,iter,830.8283719714532
+23,65,New cases,Spain,iter,1668.9338897663115
+23,65,New deaths,"Korea, South",online,0.9369405260814726
+23,65,New deaths,China,online,241.94193586186336
+23,65,New deaths,US,online,571.0731968539336
+23,65,New deaths,Italy,online,125.9575883721926
+23,65,New deaths,Germany,online,89.68209461673862
+23,65,New deaths,Spain,online,193.54691121736715
+23,65,New deaths,"Korea, South",iter,1.6857528866965572
+23,65,New deaths,China,iter,235.94519220898624
+23,65,New deaths,US,iter,699.2050771311611
+23,65,New deaths,Italy,iter,62.64262557259546
+23,65,New deaths,Germany,iter,71.71451655787929
+23,65,New deaths,Spain,iter,187.67813281472905
+23,65,New recovered,"Korea, South",online,51.74584834779328
+23,65,New recovered,China,online,132.38573765960223
+23,65,New recovered,US,online,7426.832886737703
+23,65,New recovered,Italy,online,1548.5454360488568
+23,65,New recovered,Germany,online,1523.2826302697088
+23,65,New recovered,Spain,online,1376.018970056854
+23,65,New recovered,"Korea, South",iter,51.2031282631306
+23,65,New recovered,China,iter,124.19800862461064
+23,65,New recovered,US,iter,7702.022461963357
+23,65,New recovered,Italy,iter,2134.4504133459773
+23,65,New recovered,Germany,iter,2834.2032291822707
+23,65,New recovered,Spain,iter,1441.3664792779782
+24,66,New cases,"Korea, South",online,28.714998354242844
+24,66,New cases,China,online,100.03803778227332
+24,66,New cases,US,online,4752.329708611869
+24,66,New cases,Italy,online,807.2685683895708
+24,66,New cases,Germany,online,945.2418229992279
+24,66,New cases,Spain,online,1999.3700618156754
+24,66,New cases,"Korea, South",iter,32.18574860457815
+24,66,New cases,China,iter,73.1531993836189
+24,66,New cases,US,iter,11863.151715011321
+24,66,New cases,Italy,iter,405.28680931288454
+24,66,New cases,Germany,iter,952.4307771883595
+24,66,New cases,Spain,iter,1755.3602724768416
+24,66,New deaths,"Korea, South",online,0.9067846826032425
+24,66,New deaths,China,online,1018.9349033376931
+24,66,New deaths,US,online,568.6541527824686
+24,66,New deaths,Italy,online,140.5132361638785
+24,66,New deaths,Germany,online,100.20850323052103
+24,66,New deaths,Spain,online,196.14475563662637
+24,66,New deaths,"Korea, South",iter,1.6740684115261455
+24,66,New deaths,China,iter,235.7694703455424
+24,66,New deaths,US,iter,674.4231496687393
+24,66,New deaths,Italy,iter,71.0617431508883
+24,66,New deaths,Germany,iter,83.30097040760266
+24,66,New deaths,Spain,iter,205.90924227989515
+24,66,New recovered,"Korea, South",online,62.64764719659056
+24,66,New recovered,China,online,118.03771790052888
+24,66,New recovered,US,online,6992.865272263451
+24,66,New recovered,Italy,online,1483.3060548249148
+24,66,New recovered,Germany,online,1813.1355581101159
+24,66,New recovered,Spain,online,1454.2198227162496
+24,66,New recovered,"Korea, South",iter,68.13955204794676
+24,66,New recovered,China,iter,104.02711511728238
+24,66,New recovered,US,iter,7903.41733673139
+24,66,New recovered,Italy,iter,2018.5340131204462
+24,66,New recovered,Germany,iter,1608.1227322532202
+24,66,New recovered,Spain,iter,1365.5697308439915
+25,67,New cases,"Korea, South",online,31.01208951860564
+25,67,New cases,China,online,89.8375183900478
+25,67,New cases,US,online,5205.913829805668
+25,67,New cases,Italy,online,738.8288132918503
+25,67,New cases,Germany,online,983.609175744982
+25,67,New cases,Spain,online,1999.0980594336538
+25,67,New cases,"Korea, South",iter,37.07870992323795
+25,67,New cases,China,iter,65.2100135191111
+25,67,New cases,US,iter,13369.98885082607
+25,67,New cases,Italy,iter,372.73133677834875
+25,67,New cases,Germany,iter,765.594573087902
+25,67,New cases,Spain,iter,1601.1489697530694
+25,67,New deaths,"Korea, South",online,1.0736918593482159
+25,67,New deaths,China,online,1856.267826891618
+25,67,New deaths,US,online,530.5618015340922
+25,67,New deaths,Italy,online,113.73299366205849
+25,67,New deaths,Germany,online,93.4928797781996
+25,67,New deaths,Spain,online,190.19322381177705
+25,67,New deaths,"Korea, South",iter,1.6113235440402738
+25,67,New deaths,China,iter,235.8784487800086
+25,67,New deaths,US,iter,772.4952989853703
+25,67,New deaths,Italy,iter,60.787965543356556
+25,67,New deaths,Germany,iter,74.30113572561038
+25,67,New deaths,Spain,iter,163.45815394463875
+25,67,New recovered,"Korea, South",online,51.34480680819375
+25,67,New recovered,China,online,136.18010014991398
+25,67,New recovered,US,online,7188.49257019414
+25,67,New recovered,Italy,online,1602.873959486985
+25,67,New recovered,Germany,online,1502.7804143310539
+25,67,New recovered,Spain,online,1442.2633966364135
+25,67,New recovered,"Korea, South",iter,51.037786442786235
+25,67,New recovered,China,iter,132.3476243723535
+25,67,New recovered,US,iter,8043.978814153303
+25,67,New recovered,Italy,iter,2106.3487111790473
+25,67,New recovered,Germany,iter,1336.1326847602759
+25,67,New recovered,Spain,iter,1510.189081098005
+26,68,New cases,"Korea, South",online,32.1891312854881
+26,68,New cases,China,online,90.52914773803616
+26,68,New cases,US,online,6147.2729390318755
+26,68,New cases,Italy,online,771.4820148226096
+26,68,New cases,Germany,online,1004.5502567488893
+26,68,New cases,Spain,online,1940.339447582533
+26,68,New cases,"Korea, South",iter,37.45007057925615
+26,68,New cases,China,iter,63.24550543640718
+26,68,New cases,US,iter,12019.106806713575
+26,68,New cases,Italy,iter,385.28551136803566
+26,68,New cases,Germany,iter,939.7858940778198
+26,68,New cases,Spain,iter,1724.4584899724912
+26,68,New deaths,"Korea, South",online,1.3341753243814765
+26,68,New deaths,China,online,344.9419889383345
+26,68,New deaths,US,online,484.0528410928368
+26,68,New deaths,Italy,online,122.93671480233428
+26,68,New deaths,Germany,online,79.20003107990055
+26,68,New deaths,Spain,online,196.3849626876294
+26,68,New deaths,"Korea, South",iter,1.487776065605606
+26,68,New deaths,China,iter,235.91649635010168
+26,68,New deaths,US,iter,755.2157067798857
+26,68,New deaths,Italy,iter,69.23400243873573
+26,68,New deaths,Germany,iter,74.04720543655925
+26,68,New deaths,Spain,iter,173.92083762465626
+26,68,New recovered,"Korea, South",online,60.99730447351821
+26,68,New recovered,China,online,146.06860173680326
+26,68,New recovered,US,online,7108.8889009838
+26,68,New recovered,Italy,online,1447.1554341629453
+26,68,New recovered,Germany,online,1616.149333903792
+26,68,New recovered,Spain,online,1381.7597133446604
+26,68,New recovered,"Korea, South",iter,58.917506320220326
+26,68,New recovered,China,iter,116.19731491764102
+26,68,New recovered,US,iter,7955.976439580073
+26,68,New recovered,Italy,iter,2125.4037377248537
+26,68,New recovered,Germany,iter,1321.9750493215724
+26,68,New recovered,Spain,iter,1454.7779677207893
+27,69,New cases,"Korea, South",online,32.74046765288015
+27,69,New cases,China,online,86.70776355244057
+27,69,New cases,US,online,5402.8651031883255
+27,69,New cases,Italy,online,951.6135345715128
+27,69,New cases,Germany,online,1166.1594664097368
+27,69,New cases,Spain,online,2266.5638166192102
+27,69,New cases,"Korea, South",iter,40.12053970887952
+27,69,New cases,China,iter,63.34681720821397
+27,69,New cases,US,iter,7293.490938630134
+27,69,New cases,Italy,iter,770.3680203168896
+27,69,New cases,Germany,iter,1670.4120286183884
+27,69,New cases,Spain,iter,2559.52178024879
+27,69,New deaths,"Korea, South",online,1.3275112348083489
+27,69,New deaths,China,online,679.5471842201036
+27,69,New deaths,US,online,598.8123271714661
+27,69,New deaths,Italy,online,159.03370453550122
+27,69,New deaths,Germany,online,83.29573681804925
+27,69,New deaths,Spain,online,206.20198770448835
+27,69,New deaths,"Korea, South",iter,1.7597709235597236
+27,69,New deaths,China,iter,235.89166794143682
+27,69,New deaths,US,iter,541.3474756641605
+27,69,New deaths,Italy,iter,156.5328027853036
+27,69,New deaths,Germany,iter,80.88852171665596
+27,69,New deaths,Spain,iter,285.8512801394033
+27,69,New recovered,"Korea, South",online,67.78227688528145
+27,69,New recovered,China,online,127.64562228476964
+27,69,New recovered,US,online,7080.506255053284
+27,69,New recovered,Italy,online,1414.4770892212848
+27,69,New recovered,Germany,online,1404.8022935729266
+27,69,New recovered,Spain,online,1444.5147765468844
+27,69,New recovered,"Korea, South",iter,77.3889961972472
+27,69,New recovered,China,iter,131.30097877673487
+27,69,New recovered,US,iter,7711.715870301654
+27,69,New recovered,Italy,iter,1820.39456695282
+27,69,New recovered,Germany,iter,1653.75638931803
+27,69,New recovered,Spain,iter,1333.6203159089093
+28,70,New cases,"Korea, South",online,30.778049183639883
+28,70,New cases,China,online,88.09151596553237
+28,70,New cases,US,online,5558.824834906343
+28,70,New cases,Italy,online,794.0369772607689
+28,70,New cases,Germany,online,1060.7821373218114
+28,70,New cases,Spain,online,2050.917335770892
+28,70,New cases,"Korea, South",iter,38.602315517255505
+28,70,New cases,China,iter,64.64116585380924
+28,70,New cases,US,iter,11609.608064035518
+28,70,New cases,Italy,iter,375.61556472435797
+28,70,New cases,Germany,iter,1056.6985679459644
+28,70,New cases,Spain,iter,1855.7943773564318
+28,70,New deaths,"Korea, South",online,1.2033074059764026
+28,70,New deaths,China,online,244.91766147047198
+28,70,New deaths,US,online,594.1807620009247
+28,70,New deaths,Italy,online,132.9494121839453
+28,70,New deaths,Germany,online,82.55178219484158
+28,70,New deaths,Spain,online,222.26556060370334
+28,70,New deaths,"Korea, South",iter,1.6761567411456166
+28,70,New deaths,China,iter,235.89225222037402
+28,70,New deaths,US,iter,735.6391581081449
+28,70,New deaths,Italy,iter,81.95235900528428
+28,70,New deaths,Germany,iter,80.29521533221876
+28,70,New deaths,Spain,iter,224.01088008065972
+28,70,New recovered,"Korea, South",online,74.59158725385069
+28,70,New recovered,China,online,143.2677262009094
+28,70,New recovered,US,online,7302.315915400341
+28,70,New recovered,Italy,online,1576.7245708966766
+28,70,New recovered,Germany,online,1455.846561703185
+28,70,New recovered,Spain,online,1376.383282216475
+28,70,New recovered,"Korea, South",iter,74.94619470224043
+28,70,New recovered,China,iter,125.41417265190321
+28,70,New recovered,US,iter,8086.673388409749
+28,70,New recovered,Italy,iter,2157.5094513622685
+28,70,New recovered,Germany,iter,1293.1903307977627
+28,70,New recovered,Spain,iter,1382.4207365158727
+29,71,New cases,"Korea, South",online,32.42715265524877
+29,71,New cases,China,online,86.70820116033254
+29,71,New cases,US,online,5434.144317364013
+29,71,New cases,Italy,online,678.6508733759188
+29,71,New cases,Germany,online,1095.320128106508
+29,71,New cases,Spain,online,1944.5186622473109
+29,71,New cases,"Korea, South",iter,34.02157787166996
+29,71,New cases,China,iter,64.70507554155401
+29,71,New cases,US,iter,13300.643582421297
+29,71,New cases,Italy,iter,524.9326585969828
+29,71,New cases,Germany,iter,853.2714108307101
+29,71,New cases,Spain,iter,1663.104040345225
+29,71,New deaths,"Korea, South",online,1.1792722860338887
+29,71,New deaths,China,online,242.05335753119334
+29,71,New deaths,US,online,540.1920914497628
+29,71,New deaths,Italy,online,122.11532629857196
+29,71,New deaths,Germany,online,78.47046475697528
+29,71,New deaths,Spain,online,217.01609911906894
+29,71,New deaths,"Korea, South",iter,1.6422515906344899
+29,71,New deaths,China,iter,235.90248846423455
+29,71,New deaths,US,iter,700.7312435942283
+29,71,New deaths,Italy,iter,60.23063847534043
+29,71,New deaths,Germany,iter,73.08305251433066
+29,71,New deaths,Spain,iter,204.87743383175723
+29,71,New recovered,"Korea, South",online,78.55936159088262
+29,71,New recovered,China,online,150.07764687336413
+29,71,New recovered,US,online,7226.123008343036
+29,71,New recovered,Italy,online,1561.9969286391129
+29,71,New recovered,Germany,online,1618.0647492517714
+29,71,New recovered,Spain,online,1365.234577787919
+29,71,New recovered,"Korea, South",iter,59.5210312916404
+29,71,New recovered,China,iter,117.24513529725492
+29,71,New recovered,US,iter,7488.476090839828
+29,71,New recovered,Italy,iter,2231.769249549051
+29,71,New recovered,Germany,iter,1490.8850898051712
+29,71,New recovered,Spain,iter,1476.209697185223
+30,72,New cases,"Korea, South",online,31.98484770584005
+30,72,New cases,China,online,98.2262047389578
+30,72,New cases,US,online,4789.2875233560635
+30,72,New cases,Italy,online,812.6909091896564
+30,72,New cases,Germany,online,1040.058834181845
+30,72,New cases,Spain,online,2014.1795048718654
+30,72,New cases,"Korea, South",iter,39.05118330865157
+30,72,New cases,China,iter,64.43989525992676
+30,72,New cases,US,iter,9221.494901903867
+30,72,New cases,Italy,iter,679.6373872351961
+30,72,New cases,Germany,iter,1162.757389529276
+30,72,New cases,Spain,iter,1980.484628582125
+30,72,New deaths,"Korea, South",online,1.3065409070354737
+30,72,New deaths,China,online,280.79556427036493
+30,72,New deaths,US,online,544.4930315840119
+30,72,New deaths,Italy,online,116.7380685931546
+30,72,New deaths,Germany,online,83.011974391793
+30,72,New deaths,Spain,online,196.64653025876234
+30,72,New deaths,"Korea, South",iter,1.9823973202043543
+30,72,New deaths,China,iter,235.88574101036838
+30,72,New deaths,US,iter,716.6464542154786
+30,72,New deaths,Italy,iter,105.87106841080937
+30,72,New deaths,Germany,iter,79.4845755554728
+30,72,New deaths,Spain,iter,242.8976958555946
+30,72,New recovered,"Korea, South",online,64.42203661178027
+30,72,New recovered,China,online,156.9312637387387
+30,72,New recovered,US,online,7148.743839158438
+30,72,New recovered,Italy,online,1531.1652956119124
+30,72,New recovered,Germany,online,1445.0367423451912
+30,72,New recovered,Spain,online,1380.9613342909556
+30,72,New recovered,"Korea, South",iter,67.02140708583188
+30,72,New recovered,China,iter,137.93903921521922
+30,72,New recovered,US,iter,8053.59483221194
+30,72,New recovered,Italy,iter,1945.781306320025
+30,72,New recovered,Germany,iter,1320.3987346016297
+30,72,New recovered,Spain,iter,1429.391945596329
+31,73,New cases,"Korea, South",online,32.72418119220745
+31,73,New cases,China,online,86.39948681346706
+31,73,New cases,US,online,5861.914502277384
+31,73,New cases,Italy,online,724.4124135684349
+31,73,New cases,Germany,online,1252.8816579723118
+31,73,New cases,Spain,online,2026.3698824624619
+31,73,New cases,"Korea, South",iter,36.202999803680605
+31,73,New cases,China,iter,71.24417306457383
+31,73,New cases,US,iter,9675.77152902415
+31,73,New cases,Italy,iter,382.35969180294626
+31,73,New cases,Germany,iter,1286.7897624407613
+31,73,New cases,Spain,iter,1877.522491998639
+31,73,New deaths,"Korea, South",online,1.206871678050674
+31,73,New deaths,China,online,248.52369319176177
+31,73,New deaths,US,online,541.9318389684561
+31,73,New deaths,Italy,online,116.66634960575892
+31,73,New deaths,Germany,online,82.78569112247517
+31,73,New deaths,Spain,online,190.12287547174066
+31,73,New deaths,"Korea, South",iter,2.3548520560625525
+31,73,New deaths,China,iter,235.91532687197838
+31,73,New deaths,US,iter,469.45511672313927
+31,73,New deaths,Italy,iter,82.21765088182711
+31,73,New deaths,Germany,iter,116.44414964544553
+31,73,New deaths,Spain,iter,207.81865837151108
+31,73,New recovered,"Korea, South",online,54.6314161407732
+31,73,New recovered,China,online,143.0837217590016
+31,73,New recovered,US,online,7181.238127130978
+31,73,New recovered,Italy,online,1542.8419636736312
+31,73,New recovered,Germany,online,2018.8196476526439
+31,73,New recovered,Spain,online,1332.8059758323582
+31,73,New recovered,"Korea, South",iter,69.17988567812648
+31,73,New recovered,China,iter,128.47167807789745
+31,73,New recovered,US,iter,6853.4541056596445
+31,73,New recovered,Italy,iter,1960.4951706353827
+31,73,New recovered,Germany,iter,4501.196774466493
+31,73,New recovered,Spain,iter,1463.3144697574753
+32,74,New cases,"Korea, South",online,30.29671229777311
+32,74,New cases,China,online,91.12219292701144
+32,74,New cases,US,online,5926.9380352800345
+32,74,New cases,Italy,online,735.0116983594718
+32,74,New cases,Germany,online,1091.581551111548
+32,74,New cases,Spain,online,2060.1096612174388
+32,74,New cases,"Korea, South",iter,31.793286683765682
+32,74,New cases,China,iter,63.93128916083921
+32,74,New cases,US,iter,13358.484169104537
+32,74,New cases,Italy,iter,428.23057212138787
+32,74,New cases,Germany,iter,879.6247962960359
+32,74,New cases,Spain,iter,1659.615000388646
+32,74,New deaths,"Korea, South",online,0.9194843914864294
+32,74,New deaths,China,online,249.13537018616532
+32,74,New deaths,US,online,578.8634458359949
+32,74,New deaths,Italy,online,124.41738053010063
+32,74,New deaths,Germany,online,77.41818765772135
+32,74,New deaths,Spain,online,184.68944075270196
+32,74,New deaths,"Korea, South",iter,1.4501934737957114
+32,74,New deaths,China,iter,235.87990756343154
+32,74,New deaths,US,iter,689.5766662574181
+32,74,New deaths,Italy,iter,64.57347632278328
+32,74,New deaths,Germany,iter,72.55943183052926
+32,74,New deaths,Spain,iter,184.69590734524525
+32,74,New recovered,"Korea, South",online,64.21580340812922
+32,74,New recovered,China,online,144.03316343675425
+32,74,New recovered,US,online,7380.301345206734
+32,74,New recovered,Italy,online,1536.902623060922
+32,74,New recovered,Germany,online,1568.0863890158475
+32,74,New recovered,Spain,online,1356.1611941194424
+32,74,New recovered,"Korea, South",iter,59.42041794040294
+32,74,New recovered,China,iter,109.51191279074939
+32,74,New recovered,US,iter,7998.370032971084
+32,74,New recovered,Italy,iter,2125.3353920428976
+32,74,New recovered,Germany,iter,1337.3781343237617
+32,74,New recovered,Spain,iter,1466.7172968072282
+33,75,New cases,"Korea, South",online,32.96125123107554
+33,75,New cases,China,online,80.38853906186978
+33,75,New cases,US,online,6609.134267999554
+33,75,New cases,Italy,online,852.7103037823613
+33,75,New cases,Germany,online,988.2869986079571
+33,75,New cases,Spain,online,1922.7085284977597
+33,75,New cases,"Korea, South",iter,34.46640999829459
+33,75,New cases,China,iter,64.5546591358214
+33,75,New cases,US,iter,10579.522808635924
+33,75,New cases,Italy,iter,459.26249133666045
+33,75,New cases,Germany,iter,1055.1649847807637
+33,75,New cases,Spain,iter,1877.3835974659023
+33,75,New deaths,"Korea, South",online,1.109935811930633
+33,75,New deaths,China,online,238.72486698438368
+33,75,New deaths,US,online,581.4413823788664
+33,75,New deaths,Italy,online,132.2262350019651
+33,75,New deaths,Germany,online,73.83173965018936
+33,75,New deaths,Spain,online,194.29711613045185
+33,75,New deaths,"Korea, South",iter,1.6680174783420358
+33,75,New deaths,China,iter,235.9337197686942
+33,75,New deaths,US,iter,660.1433787579095
+33,75,New deaths,Italy,iter,90.20644144664325
+33,75,New deaths,Germany,iter,84.00192623774865
+33,75,New deaths,Spain,iter,220.39662035738021
+33,75,New recovered,"Korea, South",online,60.81618122094275
+33,75,New recovered,China,online,153.35494383153144
+33,75,New recovered,US,online,7406.306294983157
+33,75,New recovered,Italy,online,1508.1783252810992
+33,75,New recovered,Germany,online,1350.7700587981078
+33,75,New recovered,Spain,online,1371.8914968076658
+33,75,New recovered,"Korea, South",iter,64.95959592516161
+33,75,New recovered,China,iter,128.5586017484702
+33,75,New recovered,US,iter,8154.345672226794
+33,75,New recovered,Italy,iter,1979.4058623681876
+33,75,New recovered,Germany,iter,1236.5246827101246
+33,75,New recovered,Spain,iter,1396.1816914985416
+34,76,New cases,"Korea, South",online,31.447370389413194
+34,76,New cases,China,online,81.0135448154303
+34,76,New cases,US,online,6005.447389342665
+34,76,New cases,Italy,online,716.2344123741324
+34,76,New cases,Germany,online,1083.0147409458718
+34,76,New cases,Spain,online,2096.8433956086315
+34,76,New cases,"Korea, South",iter,36.6473795691561
+34,76,New cases,China,iter,63.42470456151074
+34,76,New cases,US,iter,13313.047046225158
+34,76,New cases,Italy,iter,430.677537504687
+34,76,New cases,Germany,iter,850.4984956562508
+34,76,New cases,Spain,iter,1618.4945153500614
+34,76,New deaths,"Korea, South",online,1.0707996748962503
+34,76,New deaths,China,online,243.28962920462908
+34,76,New deaths,US,online,532.8006881599678
+34,76,New deaths,Italy,online,134.0030710197399
+34,76,New deaths,Germany,online,81.0969239218147
+34,76,New deaths,Spain,online,225.8670749315016
+34,76,New deaths,"Korea, South",iter,1.5898632260402399
+34,76,New deaths,China,iter,235.88542332179662
+34,76,New deaths,US,iter,734.3411508172263
+34,76,New deaths,Italy,iter,59.3319058777206
+34,76,New deaths,Germany,iter,73.97546903536517
+34,76,New deaths,Spain,iter,195.88666917754807
+34,76,New recovered,"Korea, South",online,74.29823219892621
+34,76,New recovered,China,online,153.30748221994534
+34,76,New recovered,US,online,7201.204714334221
+34,76,New recovered,Italy,online,1644.374748163812
+34,76,New recovered,Germany,online,1859.594033543326
+34,76,New recovered,Spain,online,1314.1965103327263
+34,76,New recovered,"Korea, South",iter,59.11843976874485
+34,76,New recovered,China,iter,125.20103927621686
+34,76,New recovered,US,iter,7708.557296027936
+34,76,New recovered,Italy,iter,2234.143383197772
+34,76,New recovered,Germany,iter,1337.114201874005
+34,76,New recovered,Spain,iter,1506.6413000941677
+35,77,New cases,"Korea, South",online,32.24135411211786
+35,77,New cases,China,online,85.76236256621712
+35,77,New cases,US,online,6457.4137436385845
+35,77,New cases,Italy,online,821.9587107261858
+35,77,New cases,Germany,online,1104.6178684594252
+35,77,New cases,Spain,online,2021.584493807482
+35,77,New cases,"Korea, South",iter,38.186137374726606
+35,77,New cases,China,iter,65.4822692969255
+35,77,New cases,US,iter,11597.552473109436
+35,77,New cases,Italy,iter,470.49185062330105
+35,77,New cases,Germany,iter,987.111872002211
+35,77,New cases,Spain,iter,1787.6621601795266
+35,77,New deaths,"Korea, South",online,1.048584238077931
+35,77,New deaths,China,online,240.46816406495313
+35,77,New deaths,US,online,527.9791093495804
+35,77,New deaths,Italy,online,123.7899349539039
+35,77,New deaths,Germany,online,78.39411011791925
+35,77,New deaths,Spain,online,214.7949929509578
+35,77,New deaths,"Korea, South",iter,1.5556356118592936
+35,77,New deaths,China,iter,235.92014046190263
+35,77,New deaths,US,iter,735.2727670378916
+35,77,New deaths,Italy,iter,81.62228292507787
+35,77,New deaths,Germany,iter,73.78638421810784
+35,77,New deaths,Spain,iter,193.85832978277222
+35,77,New recovered,"Korea, South",online,52.61899397753157
+35,77,New recovered,China,online,140.07600290926132
+35,77,New recovered,US,online,7451.063000626207
+35,77,New recovered,Italy,online,1615.2531913681646
+35,77,New recovered,Germany,online,1349.2219362688002
+35,77,New recovered,Spain,online,1402.6297563126088
+35,77,New recovered,"Korea, South",iter,57.91157844625104
+35,77,New recovered,China,iter,141.1220381333551
+35,77,New recovered,US,iter,7944.7027864306665
+35,77,New recovered,Italy,iter,2017.1734186016276
+35,77,New recovered,Germany,iter,1271.1214792226688
+35,77,New recovered,Spain,iter,1444.7753654439443
+36,78,New cases,"Korea, South",online,29.781935549983874
+36,78,New cases,China,online,82.35034078707741
+36,78,New cases,US,online,4983.258211552442
+36,78,New cases,Italy,online,827.9045654680771
+36,78,New cases,Germany,online,1022.6330673031209
+36,78,New cases,Spain,online,1985.3127357294566
+36,78,New cases,"Korea, South",iter,34.71461985905653
+36,78,New cases,China,iter,67.5244379565891
+36,78,New cases,US,iter,13794.13143889763
+36,78,New cases,Italy,iter,535.458795275845
+36,78,New cases,Germany,iter,723.8198091897472
+36,78,New cases,Spain,iter,1596.6493732169527
+36,78,New deaths,"Korea, South",online,1.2049135551198609
+36,78,New deaths,China,online,268.6061256518312
+36,78,New deaths,US,online,575.8559617993402
+36,78,New deaths,Italy,online,124.68681382410477
+36,78,New deaths,Germany,online,83.35886750065329
+36,78,New deaths,Spain,online,192.1515889262353
+36,78,New deaths,"Korea, South",iter,1.748611395345494
+36,78,New deaths,China,iter,235.87620595695088
+36,78,New deaths,US,iter,761.5613289525381
+36,78,New deaths,Italy,iter,61.244857081864794
+36,78,New deaths,Germany,iter,66.18104083126572
+36,78,New deaths,Spain,iter,160.85649049474935
+36,78,New recovered,"Korea, South",online,67.22716571290287
+36,78,New recovered,China,online,133.64411960448487
+36,78,New recovered,US,online,7138.6972007737
+36,78,New recovered,Italy,online,1413.3358727421437
+36,78,New recovered,Germany,online,1701.5395798452312
+36,78,New recovered,Spain,online,1413.6586512078045
+36,78,New recovered,"Korea, South",iter,47.48642494764076
+36,78,New recovered,China,iter,117.12089212074513
+36,78,New recovered,US,iter,7754.007743075253
+36,78,New recovered,Italy,iter,2206.3025056345127
+36,78,New recovered,Germany,iter,2775.9964035866183
+36,78,New recovered,Spain,iter,1522.9527823078613
+37,79,New cases,"Korea, South",online,28.298149865997885
+37,79,New cases,China,online,95.77868243572193
+37,79,New cases,US,online,6044.761370528475
+37,79,New cases,Italy,online,815.1020567906852
+37,79,New cases,Germany,online,957.6656899624847
+37,79,New cases,Spain,online,1931.8370767903273
+37,79,New cases,"Korea, South",iter,32.38735892612303
+37,79,New cases,China,iter,66.13677735205326
+37,79,New cases,US,iter,13417.224614346098
+37,79,New cases,Italy,iter,418.0990419513935
+37,79,New cases,Germany,iter,751.7776054724313
+37,79,New cases,Spain,iter,1548.0441646992078
+37,79,New deaths,"Korea, South",online,1.3330920622384752
+37,79,New deaths,China,online,493.5701025740856
+37,79,New deaths,US,online,578.9927580468874
+37,79,New deaths,Italy,online,147.60072574379015
+37,79,New deaths,Germany,online,83.60830882420822
+37,79,New deaths,Spain,online,204.60093668364024
+37,79,New deaths,"Korea, South",iter,1.6851075746701432
+37,79,New deaths,China,iter,235.8232186225492
+37,79,New deaths,US,iter,692.6551553228201
+37,79,New deaths,Italy,iter,59.391382489485665
+37,79,New deaths,Germany,iter,67.95207860328996
+37,79,New deaths,Spain,iter,166.56442665653674
+37,79,New recovered,"Korea, South",online,56.84080921826542
+37,79,New recovered,China,online,133.1230121148703
+37,79,New recovered,US,online,7203.961166006691
+37,79,New recovered,Italy,online,1447.6224736095016
+37,79,New recovered,Germany,online,1392.2999180933928
+37,79,New recovered,Spain,online,1372.623982878744
+37,79,New recovered,"Korea, South",iter,51.413996281697834
+37,79,New recovered,China,iter,131.64878174635243
+37,79,New recovered,US,iter,8108.45527607061
+37,79,New recovered,Italy,iter,2076.795413503941
+37,79,New recovered,Germany,iter,1363.1155532060734
+37,79,New recovered,Spain,iter,1465.5427703806174
+38,80,New cases,"Korea, South",online,34.46701915017474
+38,80,New cases,China,online,72.27478216563162
+38,80,New cases,US,online,5461.0748983355425
+38,80,New cases,Italy,online,862.6069968247235
+38,80,New cases,Germany,online,1068.6725586019593
+38,80,New cases,Spain,online,1915.1732191827336
+38,80,New cases,"Korea, South",iter,40.307819737476834
+38,80,New cases,China,iter,63.39889763799383
+38,80,New cases,US,iter,11249.630011700703
+38,80,New cases,Italy,iter,412.79647913080873
+38,80,New cases,Germany,iter,1026.916582984478
+38,80,New cases,Spain,iter,1848.9820241567656
+38,80,New deaths,"Korea, South",online,1.7773041091446895
+38,80,New deaths,China,online,237.49183821833415
+38,80,New deaths,US,online,527.1614443608727
+38,80,New deaths,Italy,online,130.905397760867
+38,80,New deaths,Germany,online,79.98191786492237
+38,80,New deaths,Spain,online,186.12130761197477
+38,80,New deaths,"Korea, South",iter,2.0363386878392244
+38,80,New deaths,China,iter,235.88070731088632
+38,80,New deaths,US,iter,575.177246372334
+38,80,New deaths,Italy,iter,88.38192653273632
+38,80,New deaths,Germany,iter,90.1947795823254
+38,80,New deaths,Spain,iter,223.0040870844312
+38,80,New recovered,"Korea, South",online,73.20763477245924
+38,80,New recovered,China,online,158.30309874906638
+38,80,New recovered,US,online,7404.318799962308
+38,80,New recovered,Italy,online,1517.9383908445238
+38,80,New recovered,Germany,online,2975.6489393126035
+38,80,New recovered,Spain,online,1353.273772096403
+38,80,New recovered,"Korea, South",iter,72.07663526379456
+38,80,New recovered,China,iter,117.02989268125005
+38,80,New recovered,US,iter,7203.721221310626
+38,80,New recovered,Italy,iter,2096.7848835947225
+38,80,New recovered,Germany,iter,5278.605844771939
+38,80,New recovered,Spain,iter,1318.8514304001496
+39,81,New cases,"Korea, South",online,32.64492974728036
+39,81,New cases,China,online,92.85267279774813
+39,81,New cases,US,online,5092.413798191274
+39,81,New cases,Italy,online,766.8450723121998
+39,81,New cases,Germany,online,1131.8358091913071
+39,81,New cases,Spain,online,2129.9706435194184
+39,81,New cases,"Korea, South",iter,46.45798359619219
+39,81,New cases,China,iter,70.17404353108898
+39,81,New cases,US,iter,8683.172888104726
+39,81,New cases,Italy,iter,639.5393293623083
+39,81,New cases,Germany,iter,1362.308420398704
+39,81,New cases,Spain,iter,2123.285084093157
+39,81,New deaths,"Korea, South",online,1.057173752762327
+39,81,New deaths,China,online,244.9541328437224
+39,81,New deaths,US,online,529.8841495154749
+39,81,New deaths,Italy,online,119.29252523537231
+39,81,New deaths,Germany,online,97.08754147219268
+39,81,New deaths,Spain,online,203.64773200515077
+39,81,New deaths,"Korea, South",iter,1.7753726061076092
+39,81,New deaths,China,iter,235.8591883816953
+39,81,New deaths,US,iter,535.3334716649275
+39,81,New deaths,Italy,iter,105.78122280300607
+39,81,New deaths,Germany,iter,79.02278893875008
+39,81,New deaths,Spain,iter,228.23948512081165
+39,81,New recovered,"Korea, South",online,54.015796450148365
+39,81,New recovered,China,online,176.1684093029244
+39,81,New recovered,US,online,7463.274854565587
+39,81,New recovered,Italy,online,1537.6557492994139
+39,81,New recovered,Germany,online,2234.530283767578
+39,81,New recovered,Spain,online,1404.2751332191333
+39,81,New recovered,"Korea, South",iter,63.27841477946992
+39,81,New recovered,China,iter,172.438958194198
+39,81,New recovered,US,iter,7895.013982462578
+39,81,New recovered,Italy,iter,1961.70702725693
+39,81,New recovered,Germany,iter,1965.1872533282528
+39,81,New recovered,Spain,iter,1357.6399448630643
+40,82,New cases,"Korea, South",online,32.26264468391749
+40,82,New cases,China,online,76.77000823372234
+40,82,New cases,US,online,5623.848790010669
+40,82,New cases,Italy,online,843.492896795608
+40,82,New cases,Germany,online,1149.8036741978904
+40,82,New cases,Spain,online,2069.3441322027115
+40,82,New cases,"Korea, South",iter,43.641197149849056
+40,82,New cases,China,iter,65.65279716749184
+40,82,New cases,US,iter,10326.250075858214
+40,82,New cases,Italy,iter,620.3731006789003
+40,82,New cases,Germany,iter,1208.5970621653573
+40,82,New cases,Spain,iter,1940.8994802951406
+40,82,New deaths,"Korea, South",online,1.075253815367807
+40,82,New deaths,China,online,237.16808543075717
+40,82,New deaths,US,online,533.5085450217108
+40,82,New deaths,Italy,online,128.09158350431787
+40,82,New deaths,Germany,online,76.34657703084062
+40,82,New deaths,Spain,online,192.01982691121083
+40,82,New deaths,"Korea, South",iter,1.8687264686979217
+40,82,New deaths,China,iter,235.87094860347221
+40,82,New deaths,US,iter,660.7027728439741
+40,82,New deaths,Italy,iter,102.83563689178959
+40,82,New deaths,Germany,iter,76.49567080398025
+40,82,New deaths,Spain,iter,213.76211435689598
+40,82,New recovered,"Korea, South",online,71.55582463002459
+40,82,New recovered,China,online,173.42177027160847
+40,82,New recovered,US,online,7370.025341074138
+40,82,New recovered,Italy,online,1601.078169057158
+40,82,New recovered,Germany,online,1299.365543820442
+40,82,New recovered,Spain,online,1337.9893834013162
+40,82,New recovered,"Korea, South",iter,74.22539222813968
+40,82,New recovered,China,iter,152.8007426672101
+40,82,New recovered,US,iter,8113.842753759197
+40,82,New recovered,Italy,iter,2033.4415916895757
+40,82,New recovered,Germany,iter,1264.113843136934
+40,82,New recovered,Spain,iter,1394.440813648498
+41,83,New cases,"Korea, South",online,31.328100289071113
+41,83,New cases,China,online,91.54914189462059
+41,83,New cases,US,online,5398.721591505861
+41,83,New cases,Italy,online,787.7165663933617
+41,83,New cases,Germany,online,1008.9960622843315
+41,83,New cases,Spain,online,2167.660416750433
+41,83,New cases,"Korea, South",iter,37.931350336322765
+41,83,New cases,China,iter,62.848671986758696
+41,83,New cases,US,iter,10388.192528279562
+41,83,New cases,Italy,iter,484.29863557683495
+41,83,New cases,Germany,iter,1192.1795169126065
+41,83,New cases,Spain,iter,1982.0527311484877
+41,83,New deaths,"Korea, South",online,0.9538342514886989
+41,83,New deaths,China,online,258.65008053404927
+41,83,New deaths,US,online,530.1127745849957
+41,83,New deaths,Italy,online,118.64164424957819
+41,83,New deaths,Germany,online,82.15814641374138
+41,83,New deaths,Spain,online,181.28801352695805
+41,83,New deaths,"Korea, South",iter,1.745399949800556
+41,83,New deaths,China,iter,235.9178181809537
+41,83,New deaths,US,iter,683.5737745958138
+41,83,New deaths,Italy,iter,94.11929031790339
+41,83,New deaths,Germany,iter,77.59447632972473
+41,83,New deaths,Spain,iter,224.3782497794438
+41,83,New recovered,"Korea, South",online,56.385877952599955
+41,83,New recovered,China,online,147.5777693348442
+41,83,New recovered,US,online,7213.355374779051
+41,83,New recovered,Italy,online,1517.8567712181152
+41,83,New recovered,Germany,online,1413.481175601852
+41,83,New recovered,Spain,online,1378.8153460055614
+41,83,New recovered,"Korea, South",iter,64.8580020760053
+41,83,New recovered,China,iter,115.70729478398633
+41,83,New recovered,US,iter,8143.135682277389
+41,83,New recovered,Italy,iter,2020.5049754007387
+41,83,New recovered,Germany,iter,1323.9121135038965
+41,83,New recovered,Spain,iter,1384.1217306514634
+42,84,New cases,"Korea, South",online,30.248723721773427
+42,84,New cases,China,online,80.43533035422472
+42,84,New cases,US,online,5126.365504968341
+42,84,New cases,Italy,online,654.0076743107103
+42,84,New cases,Germany,online,997.5254314126695
+42,84,New cases,Spain,online,1984.847188469594
+42,84,New cases,"Korea, South",iter,34.85045209204482
+42,84,New cases,China,iter,66.62291897630136
+42,84,New cases,US,iter,12775.744067543792
+42,84,New cases,Italy,iter,409.466489218597
+42,84,New cases,Germany,iter,849.3286960666229
+42,84,New cases,Spain,iter,1589.4849636528138
+42,84,New deaths,"Korea, South",online,1.116735463552501
+42,84,New deaths,China,online,248.3671375103355
+42,84,New deaths,US,online,530.8055808754287
+42,84,New deaths,Italy,online,128.48192083239675
+42,84,New deaths,Germany,online,77.35058184044516
+42,84,New deaths,Spain,online,213.26014504205625
+42,84,New deaths,"Korea, South",iter,1.6701963398488588
+42,84,New deaths,China,iter,235.94022675390735
+42,84,New deaths,US,iter,684.6931930278442
+42,84,New deaths,Italy,iter,59.51520431850844
+42,84,New deaths,Germany,iter,69.92239474485221
+42,84,New deaths,Spain,iter,165.8699661185642
+42,84,New recovered,"Korea, South",online,59.23051661492998
+42,84,New recovered,China,online,125.4716754001795
+42,84,New recovered,US,online,7083.339025716479
+42,84,New recovered,Italy,online,1476.2317406867746
+42,84,New recovered,Germany,online,1667.0123680598408
+42,84,New recovered,Spain,online,1308.289257168507
+42,84,New recovered,"Korea, South",iter,52.541101455301146
+42,84,New recovered,China,iter,118.11774678892793
+42,84,New recovered,US,iter,7641.801634232595
+42,84,New recovered,Italy,iter,2106.266851372501
+42,84,New recovered,Germany,iter,1379.1899991879714
+42,84,New recovered,Spain,iter,1413.278227444938
+43,85,New cases,"Korea, South",online,29.90667079538381
+43,85,New cases,China,online,79.89872912820805
+43,85,New cases,US,online,5969.07173769392
+43,85,New cases,Italy,online,699.1268181823613
+43,85,New cases,Germany,online,1025.9437605687478
+43,85,New cases,Spain,online,1873.0432237013008
+43,85,New cases,"Korea, South",iter,33.920904048063775
+43,85,New cases,China,iter,65.52812557548792
+43,85,New cases,US,iter,13400.58987667098
+43,85,New cases,Italy,iter,463.7879406965813
+43,85,New cases,Germany,iter,694.3638522386011
+43,85,New cases,Spain,iter,1537.7113840204331
+43,85,New deaths,"Korea, South",online,0.9672679947464295
+43,85,New deaths,China,online,236.83453005109928
+43,85,New deaths,US,online,635.3856467229472
+43,85,New deaths,Italy,online,123.60814465784465
+43,85,New deaths,Germany,online,85.79443062767274
+43,85,New deaths,Spain,online,194.6428435336177
+43,85,New deaths,"Korea, South",iter,1.6530055050712473
+43,85,New deaths,China,iter,235.87276082039435
+43,85,New deaths,US,iter,794.0818698124468
+43,85,New deaths,Italy,iter,58.95514274640506
+43,85,New deaths,Germany,iter,66.63519446511519
+43,85,New deaths,Spain,iter,153.1380492490988
+43,85,New recovered,"Korea, South",online,71.48129675009014
+43,85,New recovered,China,online,147.5470844997953
+43,85,New recovered,US,online,6994.949993006507
+43,85,New recovered,Italy,online,1575.8263423580388
+43,85,New recovered,Germany,online,1773.8716522237848
+43,85,New recovered,Spain,online,1365.9608839969696
+43,85,New recovered,"Korea, South",iter,58.38791034740345
+43,85,New recovered,China,iter,125.17338180294364
+43,85,New recovered,US,iter,7573.623126183215
+43,85,New recovered,Italy,iter,2155.8785473378152
+43,85,New recovered,Germany,iter,1478.21558569632
+43,85,New recovered,Spain,iter,1551.9882378836362
+44,86,New cases,"Korea, South",online,32.35047066394583
+44,86,New cases,China,online,103.82361746676551
+44,86,New cases,US,online,6486.859389905915
+44,86,New cases,Italy,online,744.2912332812693
+44,86,New cases,Germany,online,1021.4441842249468
+44,86,New cases,Spain,online,2108.672153325563
+44,86,New cases,"Korea, South",iter,34.473129234264235
+44,86,New cases,China,iter,64.21270256750952
+44,86,New cases,US,iter,12805.484393029148
+44,86,New cases,Italy,iter,488.38823066948737
+44,86,New cases,Germany,iter,837.7841545557202
+44,86,New cases,Spain,iter,1717.184159347274
+44,86,New deaths,"Korea, South",online,1.0110029632587076
+44,86,New deaths,China,online,237.57892542927328
+44,86,New deaths,US,online,564.358746788763
+44,86,New deaths,Italy,online,132.22412483375652
+44,86,New deaths,Germany,online,86.64137316830767
+44,86,New deaths,Spain,online,210.5213088525796
+44,86,New deaths,"Korea, South",iter,1.6439385604775372
+44,86,New deaths,China,iter,235.87744426834038
+44,86,New deaths,US,iter,630.5592415657937
+44,86,New deaths,Italy,iter,63.252116883542854
+44,86,New deaths,Germany,iter,73.29074018525972
+44,86,New deaths,Spain,iter,262.69550411263623
+44,86,New recovered,"Korea, South",online,63.50582701030894
+44,86,New recovered,China,online,144.09379878652527
+44,86,New recovered,US,online,7348.152263628011
+44,86,New recovered,Italy,online,1550.974719879397
+44,86,New recovered,Germany,online,2221.580106519065
+44,86,New recovered,Spain,online,1334.2501418315398
+44,86,New recovered,"Korea, South",iter,67.01483321183433
+44,86,New recovered,China,iter,118.4632781631822
+44,86,New recovered,US,iter,7847.051185396235
+44,86,New recovered,Italy,iter,2191.174470210555
+44,86,New recovered,Germany,iter,4874.696739339769
+44,86,New recovered,Spain,iter,1368.2289592537813
+45,87,New cases,"Korea, South",online,31.315538873441913
+45,87,New cases,China,online,74.18642614027523
+45,87,New cases,US,online,5368.007265130218
+45,87,New cases,Italy,online,711.5123042895605
+45,87,New cases,Germany,online,982.7464648015826
+45,87,New cases,Spain,online,1919.9621890417766
+45,87,New cases,"Korea, South",iter,39.05026950766879
+45,87,New cases,China,iter,64.36250591027313
+45,87,New cases,US,iter,13353.62241132868
+45,87,New cases,Italy,iter,385.56540830264186
+45,87,New cases,Germany,iter,846.2424152242719
+45,87,New cases,Spain,iter,1621.2039137081026
+45,87,New deaths,"Korea, South",online,0.9519418356140072
+45,87,New deaths,China,online,237.25709351906758
+45,87,New deaths,US,online,548.319869513933
+45,87,New deaths,Italy,online,108.69123307490565
+45,87,New deaths,Germany,online,81.72902449395366
+45,87,New deaths,Spain,online,188.2823747189483
+45,87,New deaths,"Korea, South",iter,1.6642555007414912
+45,87,New deaths,China,iter,235.94753241589996
+45,87,New deaths,US,iter,699.304340580159
+45,87,New deaths,Italy,iter,60.13815724294241
+45,87,New deaths,Germany,iter,67.31124430671808
+45,87,New deaths,Spain,iter,166.91744881559273
+45,87,New recovered,"Korea, South",online,53.74479333614728
+45,87,New recovered,China,online,152.40700709052268
+45,87,New recovered,US,online,7235.679679962606
+45,87,New recovered,Italy,online,1568.337751825261
+45,87,New recovered,Germany,online,1412.3322457120564
+45,87,New recovered,Spain,online,1367.4872584869518
+45,87,New recovered,"Korea, South",iter,47.0949109204303
+45,87,New recovered,China,iter,132.01196467370872
+45,87,New recovered,US,iter,7928.002777222445
+45,87,New recovered,Italy,iter,2112.8247817534298
+45,87,New recovered,Germany,iter,1272.746458504865
+45,87,New recovered,Spain,iter,1486.6971336395281
+46,88,New cases,"Korea, South",online,30.43399575166212
+46,88,New cases,China,online,85.75923525511585
+46,88,New cases,US,online,5225.148614971011
+46,88,New cases,Italy,online,707.5459623926137
+46,88,New cases,Germany,online,1158.6275413105643
+46,88,New cases,Spain,online,2079.27764988127
+46,88,New cases,"Korea, South",iter,34.868464375661105
+46,88,New cases,China,iter,63.196178086963606
+46,88,New cases,US,iter,9390.01169455282
+46,88,New cases,Italy,iter,403.61423670485243
+46,88,New cases,Germany,iter,1219.2290374439212
+46,88,New cases,Spain,iter,1994.5438395522135
+46,88,New deaths,"Korea, South",online,0.9582958474748018
+46,88,New deaths,China,online,243.0743979962598
+46,88,New deaths,US,online,557.827612510602
+46,88,New deaths,Italy,online,132.45291400441334
+46,88,New deaths,Germany,online,85.9575405024803
+46,88,New deaths,Spain,online,211.20127790318307
+46,88,New deaths,"Korea, South",iter,1.8478687932567726
+46,88,New deaths,China,iter,235.9387733794533
+46,88,New deaths,US,iter,509.8410126599339
+46,88,New deaths,Italy,iter,99.67843728822406
+46,88,New deaths,Germany,iter,79.74552592829515
+46,88,New deaths,Spain,iter,253.2476203232103
+46,88,New recovered,"Korea, South",online,67.1636777924233
+46,88,New recovered,China,online,137.94765518481606
+46,88,New recovered,US,online,7238.518009763367
+46,88,New recovered,Italy,online,1613.0441678777559
+46,88,New recovered,Germany,online,1253.0808986033649
+46,88,New recovered,Spain,online,1446.8575682047344
+46,88,New recovered,"Korea, South",iter,72.48732098275403
+46,88,New recovered,China,iter,119.27298783652532
+46,88,New recovered,US,iter,7069.846143693753
+46,88,New recovered,Italy,iter,1956.81199505743
+46,88,New recovered,Germany,iter,2814.7424414117095
+46,88,New recovered,Spain,iter,1584.2290830827903
+47,89,New cases,"Korea, South",online,31.270883735643853
+47,89,New cases,China,online,83.42269726689918
+47,89,New cases,US,online,7406.859816038612
+47,89,New cases,Italy,online,566.4378020071804
+47,89,New cases,Germany,online,1126.8400582725246
+47,89,New cases,Spain,online,2130.4151509198996
+47,89,New cases,"Korea, South",iter,31.943498901178604
+47,89,New cases,China,iter,66.12382353245384
+47,89,New cases,US,iter,12209.371869751805
+47,89,New cases,Italy,iter,441.97958503908893
+47,89,New cases,Germany,iter,940.9663729085138
+47,89,New cases,Spain,iter,1798.530279281357
+47,89,New deaths,"Korea, South",online,1.028960251889893
+47,89,New deaths,China,online,238.99080108093185
+47,89,New deaths,US,online,618.98063846091
+47,89,New deaths,Italy,online,133.7984042147315
+47,89,New deaths,Germany,online,81.2017820431983
+47,89,New deaths,Spain,online,178.45223028446148
+47,89,New deaths,"Korea, South",iter,1.7074413159049544
+47,89,New deaths,China,iter,235.81751242124162
+47,89,New deaths,US,iter,701.8079815926816
+47,89,New deaths,Italy,iter,75.8991518896913
+47,89,New deaths,Germany,iter,69.8847406096145
+47,89,New deaths,Spain,iter,207.8831771628112
+47,89,New recovered,"Korea, South",online,56.619749358328335
+47,89,New recovered,China,online,132.8188291856204
+47,89,New recovered,US,online,7203.056101204706
+47,89,New recovered,Italy,online,1626.3997755100736
+47,89,New recovered,Germany,online,1465.267130760358
+47,89,New recovered,Spain,online,1369.2008340091093
+47,89,New recovered,"Korea, South",iter,63.45224787371888
+47,89,New recovered,China,iter,107.88502181360865
+47,89,New recovered,US,iter,8029.533512289023
+47,89,New recovered,Italy,iter,2113.8051370036205
+47,89,New recovered,Germany,iter,1409.5724497036776
+47,89,New recovered,Spain,iter,1416.571972063114
+48,90,New cases,"Korea, South",online,30.224206805545737
+48,90,New cases,China,online,106.02759687494473
+48,90,New cases,US,online,4888.011288357483
+48,90,New cases,Italy,online,676.1451586497082
+48,90,New cases,Germany,online,950.9718102757193
+48,90,New cases,Spain,online,1961.6519837987155
+48,90,New cases,"Korea, South",iter,39.00065567662014
+48,90,New cases,China,iter,67.4129745714095
+48,90,New cases,US,iter,11682.407699197056
+48,90,New cases,Italy,iter,430.5175430598165
+48,90,New cases,Germany,iter,875.9321377214847
+48,90,New cases,Spain,iter,1633.889796224034
+48,90,New deaths,"Korea, South",online,1.1962843627045234
+48,90,New deaths,China,online,304.10215850192054
+48,90,New deaths,US,online,620.0071821246975
+48,90,New deaths,Italy,online,116.38999711914424
+48,90,New deaths,Germany,online,87.55055525699447
+48,90,New deaths,Spain,online,203.94243694648415
+48,90,New deaths,"Korea, South",iter,1.6086187945010646
+48,90,New deaths,China,iter,235.8379549346222
+48,90,New deaths,US,iter,872.9955155180875
+48,90,New deaths,Italy,iter,69.58598930216488
+48,90,New deaths,Germany,iter,87.90623383839048
+48,90,New deaths,Spain,iter,165.80954039317032
+48,90,New recovered,"Korea, South",online,55.259044363983804
+48,90,New recovered,China,online,154.77297046727008
+48,90,New recovered,US,online,7322.82656140114
+48,90,New recovered,Italy,online,1547.7034658979887
+48,90,New recovered,Germany,online,1585.7652505035344
+48,90,New recovered,Spain,online,1488.1606222691255
+48,90,New recovered,"Korea, South",iter,54.165649068873236
+48,90,New recovered,China,iter,153.6548193281559
+48,90,New recovered,US,iter,8371.517854110949
+48,90,New recovered,Italy,iter,2052.7019463630754
+48,90,New recovered,Germany,iter,1572.0971082228289
+48,90,New recovered,Spain,iter,1477.059796407091
+49,91,New cases,"Korea, South",online,31.334194880145706
+49,91,New cases,China,online,85.541079717743
+49,91,New cases,US,online,4720.586889034734
+49,91,New cases,Italy,online,745.8671538089097
+49,91,New cases,Germany,online,1153.5830946487333
+49,91,New cases,Spain,online,2020.5671026777093
+49,91,New cases,"Korea, South",iter,40.23630257699506
+49,91,New cases,China,iter,68.64011815394012
+49,91,New cases,US,iter,10372.69945229711
+49,91,New cases,Italy,iter,526.377162999741
+49,91,New cases,Germany,iter,1183.9513858989837
+49,91,New cases,Spain,iter,1897.4131974371776
+49,91,New deaths,"Korea, South",online,0.9897960642828723
+49,91,New deaths,China,online,239.9162446918867
+49,91,New deaths,US,online,610.5674640464999
+49,91,New deaths,Italy,online,113.31938661783762
+49,91,New deaths,Germany,online,82.2572901743357
+49,91,New deaths,Spain,online,200.2874525672601
+49,91,New deaths,"Korea, South",iter,1.4640547341231422
+49,91,New deaths,China,iter,235.8618141664637
+49,91,New deaths,US,iter,670.2145176741883
+49,91,New deaths,Italy,iter,94.36435474537195
+49,91,New deaths,Germany,iter,78.54744707539113
+49,91,New deaths,Spain,iter,216.22586713341406
+49,91,New recovered,"Korea, South",online,61.589526072662515
+49,91,New recovered,China,online,172.12062485124557
+49,91,New recovered,US,online,7515.182612990725
+49,91,New recovered,Italy,online,1516.414971768886
+49,91,New recovered,Germany,online,1472.6885829006742
+49,91,New recovered,Spain,online,1382.577446231501
+49,91,New recovered,"Korea, South",iter,69.74751199588594
+49,91,New recovered,China,iter,158.7153876511704
+49,91,New recovered,US,iter,7880.248375736859
+49,91,New recovered,Italy,iter,2015.5264361687668
+49,91,New recovered,Germany,iter,1374.6785149559953
+49,91,New recovered,Spain,iter,1355.539786786861
+50,92,New cases,"Korea, South",online,39.71631236519995
+50,92,New cases,China,online,89.46644228335238
+50,92,New cases,US,online,4578.961657781364
+50,92,New cases,Italy,online,1047.4077374095014
+50,92,New cases,Germany,online,1299.8596128662718
+50,92,New cases,Spain,online,2202.555172703589
+50,92,New cases,"Korea, South",iter,77.11751939567527
+50,92,New cases,China,iter,95.20494816688661
+50,92,New cases,US,iter,5711.515344851961
+50,92,New cases,Italy,iter,2984.8654758760354
+50,92,New cases,Germany,iter,3287.8688166258353
+50,92,New cases,Spain,iter,4576.698696064975
+50,92,New deaths,"Korea, South",online,1.0622129824550477
+50,92,New deaths,China,online,240.8665040947037
+50,92,New deaths,US,online,586.8437465725525
+50,92,New deaths,Italy,online,153.02876278095835
+50,92,New deaths,Germany,online,76.84366435333291
+50,92,New deaths,Spain,online,214.2086153542824
+50,92,New deaths,"Korea, South",iter,2.040228837507528
+50,92,New deaths,China,iter,235.6954064161281
+50,92,New deaths,US,iter,692.4297983821242
+50,92,New deaths,Italy,iter,356.7093560949526
+50,92,New deaths,Germany,iter,85.6714090296753
+50,92,New deaths,Spain,iter,411.9730092824631
+50,92,New recovered,"Korea, South",online,62.47338509775777
+50,92,New recovered,China,online,180.24521069521296
+50,92,New recovered,US,online,7324.595973574203
+50,92,New recovered,Italy,online,1525.1453706499392
+50,92,New recovered,Germany,online,1592.5041176059635
+50,92,New recovered,Spain,online,1363.4574084218318
+50,92,New recovered,"Korea, South",iter,127.4898727799675
+50,92,New recovered,China,iter,359.1157036394288
+50,92,New recovered,US,iter,8107.182585527799
+50,92,New recovered,Italy,iter,1636.5970884148094
+50,92,New recovered,Germany,iter,1672.5477369801454
+50,92,New recovered,Spain,iter,1457.8535787483966
+51,93,New cases,"Korea, South",online,34.6957322146339
+51,93,New cases,China,online,77.0992112219851
+51,93,New cases,US,online,6011.111559942188
+51,93,New cases,Italy,online,763.9602823582825
+51,93,New cases,Germany,online,1055.7421391773821
+51,93,New cases,Spain,online,2019.5660962365491
+51,93,New cases,"Korea, South",iter,42.56104091449815
+51,93,New cases,China,iter,63.65770485103634
+51,93,New cases,US,iter,9597.306988461465
+51,93,New cases,Italy,iter,513.2230650688499
+51,93,New cases,Germany,iter,1236.1698178793465
+51,93,New cases,Spain,iter,1931.1045210604968
+51,93,New deaths,"Korea, South",online,1.0384498283622405
+51,93,New deaths,China,online,238.88958480717594
+51,93,New deaths,US,online,570.2399930440679
+51,93,New deaths,Italy,online,119.62558039483744
+51,93,New deaths,Germany,online,92.80271443198349
+51,93,New deaths,Spain,online,192.9001861299301
+51,93,New deaths,"Korea, South",iter,1.7624163477800672
+51,93,New deaths,China,iter,235.8997096710767
+51,93,New deaths,US,iter,559.5858225590697
+51,93,New deaths,Italy,iter,94.34806623621282
+51,93,New deaths,Germany,iter,75.62009358084796
+51,93,New deaths,Spain,iter,231.485434762029
+51,93,New recovered,"Korea, South",online,79.84974988937066
+51,93,New recovered,China,online,146.12735813953233
+51,93,New recovered,US,online,7154.478054900363
+51,93,New recovered,Italy,online,1621.1604153122826
+51,93,New recovered,Germany,online,3393.5604128569003
+51,93,New recovered,Spain,online,1422.202117047235
+51,93,New recovered,"Korea, South",iter,74.99020922502469
+51,93,New recovered,China,iter,133.53192811780843
+51,93,New recovered,US,iter,7746.85972603708
+51,93,New recovered,Italy,iter,2027.4230033869087
+51,93,New recovered,Germany,iter,1829.3157497380557
+51,93,New recovered,Spain,iter,1346.6606882544033
+52,94,New cases,"Korea, South",online,28.93949086882413
+52,94,New cases,China,online,88.72610471560176
+52,94,New cases,US,online,5670.541303371377
+52,94,New cases,Italy,online,626.7880393169816
+52,94,New cases,Germany,online,1241.262265857018
+52,94,New cases,Spain,online,2077.3833753295057
+52,94,New cases,"Korea, South",iter,29.156368196563548
+52,94,New cases,China,iter,67.62682025299446
+52,94,New cases,US,iter,12403.875057432746
+52,94,New cases,Italy,iter,583.7845518229046
+52,94,New cases,Germany,iter,899.7298973949995
+52,94,New cases,Spain,iter,1672.618403509339
+52,94,New deaths,"Korea, South",online,1.21918011073781
+52,94,New deaths,China,online,243.07107541250198
+52,94,New deaths,US,online,618.7068866536056
+52,94,New deaths,Italy,online,135.9762220031346
+52,94,New deaths,Germany,online,93.11276298364504
+52,94,New deaths,Spain,online,202.4306909967245
+52,94,New deaths,"Korea, South",iter,1.7657307861962075
+52,94,New deaths,China,iter,235.8538482286144
+52,94,New deaths,US,iter,597.401960076998
+52,94,New deaths,Italy,iter,61.07391475351238
+52,94,New deaths,Germany,iter,76.06176081223583
+52,94,New deaths,Spain,iter,219.97665065551183
+52,94,New recovered,"Korea, South",online,52.927189647432996
+52,94,New recovered,China,online,128.301042206951
+52,94,New recovered,US,online,7139.836329322167
+52,94,New recovered,Italy,online,1540.7865233026007
+52,94,New recovered,Germany,online,1766.6067158148162
+52,94,New recovered,Spain,online,1402.1864600043205
+52,94,New recovered,"Korea, South",iter,55.2064018534044
+52,94,New recovered,China,iter,113.99179359325264
+52,94,New recovered,US,iter,7735.734258692962
+52,94,New recovered,Italy,iter,2178.5366841018313
+52,94,New recovered,Germany,iter,1824.1942344234035
+52,94,New recovered,Spain,iter,1382.7976678420807
+53,95,New cases,"Korea, South",online,31.194356798556104
+53,95,New cases,China,online,115.2217015430004
+53,95,New cases,US,online,4639.652254204933
+53,95,New cases,Italy,online,890.827306945113
+53,95,New cases,Germany,online,1036.8846407466342
+53,95,New cases,Spain,online,2087.1065324594915
+53,95,New cases,"Korea, South",iter,37.11407946895854
+53,95,New cases,China,iter,65.13047405986472
+53,95,New cases,US,iter,12009.176379459785
+53,95,New cases,Italy,iter,399.19700208195417
+53,95,New cases,Germany,iter,974.8002143059955
+53,95,New cases,Spain,iter,1701.5074945245988
+53,95,New deaths,"Korea, South",online,1.021980590582699
+53,95,New deaths,China,online,719.5032087612506
+53,95,New deaths,US,online,541.4504688303831
+53,95,New deaths,Italy,online,124.7506289042719
+53,95,New deaths,Germany,online,78.94992321588562
+53,95,New deaths,Spain,online,193.3341743978163
+53,95,New deaths,"Korea, South",iter,1.8266077061651518
+53,95,New deaths,China,iter,235.70758043277144
+53,95,New deaths,US,iter,658.0189127095466
+53,95,New deaths,Italy,iter,69.18711858874187
+53,95,New deaths,Germany,iter,71.69160732016843
+53,95,New deaths,Spain,iter,177.74167487732015
+53,95,New recovered,"Korea, South",online,58.45844366538526
+53,95,New recovered,China,online,133.07683970455793
+53,95,New recovered,US,online,6973.243225663882
+53,95,New recovered,Italy,online,1457.6339570892076
+53,95,New recovered,Germany,online,1606.2333212003048
+53,95,New recovered,Spain,online,1465.1531198578052
+53,95,New recovered,"Korea, South",iter,68.05505502131133
+53,95,New recovered,China,iter,114.47570850701882
+53,95,New recovered,US,iter,7445.410855018145
+53,95,New recovered,Italy,iter,2091.9233228686935
+53,95,New recovered,Germany,iter,1538.895203845493
+53,95,New recovered,Spain,iter,1381.5395785685182
+54,96,New cases,"Korea, South",online,29.095207883987236
+54,96,New cases,China,online,102.1921106045061
+54,96,New cases,US,online,5268.328355062876
+54,96,New cases,Italy,online,677.9309286866725
+54,96,New cases,Germany,online,1058.4683563682024
+54,96,New cases,Spain,online,1964.3015863576395
+54,96,New cases,"Korea, South",iter,29.352695360741773
+54,96,New cases,China,iter,69.90699419526642
+54,96,New cases,US,iter,14680.49943603617
+54,96,New cases,Italy,iter,573.9549919236404
+54,96,New cases,Germany,iter,730.5104061270317
+54,96,New cases,Spain,iter,1569.8372338117736
+54,96,New deaths,"Korea, South",online,0.939357465704014
+54,96,New deaths,China,online,241.71204624863572
+54,96,New deaths,US,online,569.7875677712962
+54,96,New deaths,Italy,online,129.92722807597596
+54,96,New deaths,Germany,online,84.92237077911976
+54,96,New deaths,Spain,online,194.15213070358442
+54,96,New deaths,"Korea, South",iter,1.432898037650003
+54,96,New deaths,China,iter,235.80048543421893
+54,96,New deaths,US,iter,885.9201679529808
+54,96,New deaths,Italy,iter,61.28489361860063
+54,96,New deaths,Germany,iter,77.95366754742575
+54,96,New deaths,Spain,iter,179.84001550110557
+54,96,New recovered,"Korea, South",online,59.07595032752154
+54,96,New recovered,China,online,126.25101508917183
+54,96,New recovered,US,online,7322.790966314603
+54,96,New recovered,Italy,online,1576.176463925105
+54,96,New recovered,Germany,online,1439.6662017211465
+54,96,New recovered,Spain,online,1383.0959838877661
+54,96,New recovered,"Korea, South",iter,63.903565727646864
+54,96,New recovered,China,iter,119.2972641168813
+54,96,New recovered,US,iter,8040.727478088418
+54,96,New recovered,Italy,iter,2222.4585444204386
+54,96,New recovered,Germany,iter,1281.7242467829963
+54,96,New recovered,Spain,iter,1508.5845601850465
+55,97,New cases,"Korea, South",online,28.712097587684738
+55,97,New cases,China,online,82.72576239095822
+55,97,New cases,US,online,4282.347304607825
+55,97,New cases,Italy,online,793.0581713026644
+55,97,New cases,Germany,online,1124.8864061636023
+55,97,New cases,Spain,online,2003.9520742260277
+55,97,New cases,"Korea, South",iter,34.474166173839926
+55,97,New cases,China,iter,64.35945052843014
+55,97,New cases,US,iter,10983.973917026391
+55,97,New cases,Italy,iter,380.3742401282364
+55,97,New cases,Germany,iter,1020.0027991749309
+55,97,New cases,Spain,iter,1774.1025578538506
+55,97,New deaths,"Korea, South",online,1.237771155176155
+55,97,New deaths,China,online,247.5800233424909
+55,97,New deaths,US,online,592.1781422413358
+55,97,New deaths,Italy,online,132.37819455108865
+55,97,New deaths,Germany,online,82.09125646394723
+55,97,New deaths,Spain,online,237.92325112221243
+55,97,New deaths,"Korea, South",iter,1.6902158289378388
+55,97,New deaths,China,iter,235.86596118920625
+55,97,New deaths,US,iter,611.0211035634157
+55,97,New deaths,Italy,iter,74.96294749602652
+55,97,New deaths,Germany,iter,75.3750787955615
+55,97,New deaths,Spain,iter,252.8683734933019
+55,97,New recovered,"Korea, South",online,61.37944266716893
+55,97,New recovered,China,online,134.8084348275996
+55,97,New recovered,US,online,7325.473749761934
+55,97,New recovered,Italy,online,1446.1146162778587
+55,97,New recovered,Germany,online,2390.862387806931
+55,97,New recovered,Spain,online,1421.2075679401198
+55,97,New recovered,"Korea, South",iter,61.664216573912356
+55,97,New recovered,China,iter,129.4841073698472
+55,97,New recovered,US,iter,7753.849477072656
+55,97,New recovered,Italy,iter,2078.0697389757092
+55,97,New recovered,Germany,iter,1469.8390188931296
+55,97,New recovered,Spain,iter,1361.681459469865
+56,98,New cases,"Korea, South",online,34.99733282875189
+56,98,New cases,China,online,85.38811918339387
+56,98,New cases,US,online,4013.1252302249754
+56,98,New cases,Italy,online,880.3170171022324
+56,98,New cases,Germany,online,1051.8086897256312
+56,98,New cases,Spain,online,2076.177023802561
+56,98,New cases,"Korea, South",iter,105.06587352460232
+56,98,New cases,China,iter,121.1899940657391
+56,98,New cases,US,iter,15165.855378720784
+56,98,New cases,Italy,iter,2355.2971002670574
+56,98,New cases,Germany,iter,2007.802650930122
+56,98,New cases,Spain,iter,3387.82222391933
+56,98,New deaths,"Korea, South",online,1.0243646401276145
+56,98,New deaths,China,online,261.8349377996213
+56,98,New deaths,US,online,544.4457308702912
+56,98,New deaths,Italy,online,126.31265845487106
+56,98,New deaths,Germany,online,88.92327756343353
+56,98,New deaths,Spain,online,189.28486272446494
+56,98,New deaths,"Korea, South",iter,2.9440753757948825
+56,98,New deaths,China,iter,235.89431798628388
+56,98,New deaths,US,iter,842.9512515526476
+56,98,New deaths,Italy,iter,223.05504142852797
+56,98,New deaths,Germany,iter,305.4210586077149
+56,98,New deaths,Spain,iter,499.45138352452676
+56,98,New recovered,"Korea, South",online,63.4076920598468
+56,98,New recovered,China,online,155.43100702373897
+56,98,New recovered,US,online,7259.750631291197
+56,98,New recovered,Italy,online,1489.640532906574
+56,98,New recovered,Germany,online,5647.138042317281
+56,98,New recovered,Spain,online,1362.188070980004
+56,98,New recovered,"Korea, South",iter,306.91388772971044
+56,98,New recovered,China,iter,388.28792054281683
+56,98,New recovered,US,iter,7083.646105962915
+56,98,New recovered,Italy,iter,1894.1268474112019
+56,98,New recovered,Germany,iter,145344.70702815658
+56,98,New recovered,Spain,iter,1517.9060315682582
+57,99,New cases,"Korea, South",online,30.693363792745966
+57,99,New cases,China,online,83.40637107681884
+57,99,New cases,US,online,5730.536415586912
+57,99,New cases,Italy,online,784.6854302051412
+57,99,New cases,Germany,online,1054.3362768715392
+57,99,New cases,Spain,online,2044.0735030857056
+57,99,New cases,"Korea, South",iter,33.580124470228085
+57,99,New cases,China,iter,63.97991226915256
+57,99,New cases,US,iter,11688.8163706227
+57,99,New cases,Italy,iter,406.30078624310704
+57,99,New cases,Germany,iter,1010.9583572371191
+57,99,New cases,Spain,iter,1757.368196864323
+57,99,New deaths,"Korea, South",online,1.1159355008969807
+57,99,New deaths,China,online,239.30607737144268
+57,99,New deaths,US,online,537.8278427738439
+57,99,New deaths,Italy,online,115.31173409636088
+57,99,New deaths,Germany,online,96.33597992249271
+57,99,New deaths,Spain,online,218.4348005371023
+57,99,New deaths,"Korea, South",iter,1.7613619862873298
+57,99,New deaths,China,iter,236.006691713035
+57,99,New deaths,US,iter,522.5176571190342
+57,99,New deaths,Italy,iter,61.77371574893368
+57,99,New deaths,Germany,iter,83.30932062350256
+57,99,New deaths,Spain,iter,213.14643270265188
+57,99,New recovered,"Korea, South",online,59.74310105502519
+57,99,New recovered,China,online,153.27934182257303
+57,99,New recovered,US,online,7428.934637332951
+57,99,New recovered,Italy,online,1485.4059980917755
+57,99,New recovered,Germany,online,1628.6541162109738
+57,99,New recovered,Spain,online,1370.6893327819555
+57,99,New recovered,"Korea, South",iter,67.32530032306381
+57,99,New recovered,China,iter,116.86765643066802
+57,99,New recovered,US,iter,7680.883425578441
+57,99,New recovered,Italy,iter,2084.4629496818775
+57,99,New recovered,Germany,iter,1924.8634339752114
+57,99,New recovered,Spain,iter,1374.2923846768135
+58,100,New cases,"Korea, South",online,32.96163224210563
+58,100,New cases,China,online,81.51682712507495
+58,100,New cases,US,online,5479.443175221758
+58,100,New cases,Italy,online,682.1533552593442
+58,100,New cases,Germany,online,1036.498505969784
+58,100,New cases,Spain,online,2118.5169233962856
+58,100,New cases,"Korea, South",iter,42.57706328881298
+58,100,New cases,China,iter,65.96744296220666
+58,100,New cases,US,iter,12815.802625736122
+58,100,New cases,Italy,iter,378.21507311278606
+58,100,New cases,Germany,iter,886.9524024153116
+58,100,New cases,Spain,iter,1702.0604634737915
+58,100,New deaths,"Korea, South",online,1.093852912927775
+58,100,New deaths,China,online,242.9419171599771
+58,100,New deaths,US,online,584.9675941170944
+58,100,New deaths,Italy,online,105.10054530834859
+58,100,New deaths,Germany,online,79.81335711467658
+58,100,New deaths,Spain,online,202.00906970374305
+58,100,New deaths,"Korea, South",iter,1.6272321272695847
+58,100,New deaths,China,iter,235.82743273172832
+58,100,New deaths,US,iter,774.6231522584995
+58,100,New deaths,Italy,iter,64.227123476864
+58,100,New deaths,Germany,iter,71.3960396146723
+58,100,New deaths,Spain,iter,188.18419536126706
+58,100,New recovered,"Korea, South",online,60.80367927579786
+58,100,New recovered,China,online,152.32404654662878
+58,100,New recovered,US,online,7160.393777824755
+58,100,New recovered,Italy,online,1647.3601486895045
+58,100,New recovered,Germany,online,1676.3660051416173
+58,100,New recovered,Spain,online,1411.799020643284
+58,100,New recovered,"Korea, South",iter,59.42333900321936
+58,100,New recovered,China,iter,154.58787989075458
+58,100,New recovered,US,iter,7986.116392805129
+58,100,New recovered,Italy,iter,2184.752669261968
+58,100,New recovered,Germany,iter,1264.8577425033147
+58,100,New recovered,Spain,iter,1428.7858992460988
+59,101,New cases,"Korea, South",online,35.48721565818887
+59,101,New cases,China,online,80.8691850871688
+59,101,New cases,US,online,6218.781064774681
+59,101,New cases,Italy,online,1016.0852401128217
+59,101,New cases,Germany,online,1155.794986132775
+59,101,New cases,Spain,online,2150.4527781830307
+59,101,New cases,"Korea, South",iter,64.84263332485972
+59,101,New cases,China,iter,80.13136015851723
+59,101,New cases,US,iter,4378.307648854518
+59,101,New cases,Italy,iter,2303.1347147991437
+59,101,New cases,Germany,iter,2605.7278148053456
+59,101,New cases,Spain,iter,3800.576667824397
+59,101,New deaths,"Korea, South",online,1.146946489669913
+59,101,New deaths,China,online,242.2787267736704
+59,101,New deaths,US,online,672.1894219850808
+59,101,New deaths,Italy,online,135.05362209316115
+59,101,New deaths,Germany,online,87.62135300704816
+59,101,New deaths,Spain,online,202.23903677633305
+59,101,New deaths,"Korea, South",iter,1.9099331509966426
+59,101,New deaths,China,iter,235.83629176086848
+59,101,New deaths,US,iter,655.3436160330405
+59,101,New deaths,Italy,iter,291.46920893451914
+59,101,New deaths,Germany,iter,92.41156920526194
+59,101,New deaths,Spain,iter,354.9368823675242
+59,101,New recovered,"Korea, South",online,66.57091468952193
+59,101,New recovered,China,online,148.6037339433618
+59,101,New recovered,US,online,7357.396408596208
+59,101,New recovered,Italy,online,1560.899289325212
+59,101,New recovered,Germany,online,1458.399032355816
+59,101,New recovered,Spain,online,1417.0286609534937
+59,101,New recovered,"Korea, South",iter,106.37740822083731
+59,101,New recovered,China,iter,253.6367387873574
+59,101,New recovered,US,iter,8034.313905388655
+59,101,New recovered,Italy,iter,1660.4990029144324
+59,101,New recovered,Germany,iter,1757.6727410140797
+59,101,New recovered,Spain,iter,1420.524384967896
+60,102,New cases,"Korea, South",online,31.839264978989466
+60,102,New cases,China,online,102.44672568732119
+60,102,New cases,US,online,4463.983915124696
+60,102,New cases,Italy,online,956.8074033087426
+60,102,New cases,Germany,online,1205.2555473331722
+60,102,New cases,Spain,online,2286.0859662468442
+60,102,New cases,"Korea, South",iter,44.862872438331685
+60,102,New cases,China,iter,69.70792224110117
+60,102,New cases,US,iter,8672.075933717006
+60,102,New cases,Italy,iter,875.2212631286052
+60,102,New cases,Germany,iter,1398.1302016469695
+60,102,New cases,Spain,iter,2340.2402847611165
+60,102,New deaths,"Korea, South",online,0.978637411841599
+60,102,New deaths,China,online,239.4753506563715
+60,102,New deaths,US,online,517.5244104284774
+60,102,New deaths,Italy,online,135.77472368903176
+60,102,New deaths,Germany,online,82.22435575613399
+60,102,New deaths,Spain,online,239.94914257223647
+60,102,New deaths,"Korea, South",iter,1.7979418986177453
+60,102,New deaths,China,iter,235.90940876756812
+60,102,New deaths,US,iter,630.5350547291607
+60,102,New deaths,Italy,iter,136.13963129240636
+60,102,New deaths,Germany,iter,83.05457707200698
+60,102,New deaths,Spain,iter,287.90218355975406
+60,102,New recovered,"Korea, South",online,57.33111868746889
+60,102,New recovered,China,online,152.62011438145618
+60,102,New recovered,US,online,7356.797777642264
+60,102,New recovered,Italy,online,1608.416343311828
+60,102,New recovered,Germany,online,1479.743672769319
+60,102,New recovered,Spain,online,1416.4752512574826
+60,102,New recovered,"Korea, South",iter,74.27041814595111
+60,102,New recovered,China,iter,168.2794921606567
+60,102,New recovered,US,iter,7890.207186470463
+60,102,New recovered,Italy,iter,1959.659564702379
+60,102,New recovered,Germany,iter,1547.7460870396144
+60,102,New recovered,Spain,iter,1360.7843007456252
+61,103,New cases,"Korea, South",online,34.09606427652066
+61,103,New cases,China,online,88.31944564959288
+61,103,New cases,US,online,5133.590483831832
+61,103,New cases,Italy,online,913.6783041587827
+61,103,New cases,Germany,online,1036.9741877318738
+61,103,New cases,Spain,online,2109.4387441576687
+61,103,New cases,"Korea, South",iter,47.48557512490297
+61,103,New cases,China,iter,69.87345555419509
+61,103,New cases,US,iter,10534.505430873223
+61,103,New cases,Italy,iter,633.242572511253
+61,103,New cases,Germany,iter,1197.5018561212053
+61,103,New cases,Spain,iter,1970.663047284018
+61,103,New deaths,"Korea, South",online,0.9662176665984471
+61,103,New deaths,China,online,241.76344708763816
+61,103,New deaths,US,online,554.4906651056843
+61,103,New deaths,Italy,online,129.0524483868164
+61,103,New deaths,Germany,online,80.4389152683444
+61,103,New deaths,Spain,online,185.54001121873748
+61,103,New deaths,"Korea, South",iter,1.6733302453760677
+61,103,New deaths,China,iter,235.84481773657444
+61,103,New deaths,US,iter,715.8700942844953
+61,103,New deaths,Italy,iter,106.98801087493845
+61,103,New deaths,Germany,iter,80.3888403858626
+61,103,New deaths,Spain,iter,218.1373940345074
+61,103,New recovered,"Korea, South",online,58.830229737184304
+61,103,New recovered,China,online,155.43015917558367
+61,103,New recovered,US,online,7215.673762670321
+61,103,New recovered,Italy,online,1540.9144130366328
+61,103,New recovered,Germany,online,1602.6315785371107
+61,103,New recovered,Spain,online,1388.9423759849265
+61,103,New recovered,"Korea, South",iter,73.76250594138826
+61,103,New recovered,China,iter,183.01197741510077
+61,103,New recovered,US,iter,8055.51076916498
+61,103,New recovered,Italy,iter,2072.010622792766
+61,103,New recovered,Germany,iter,1572.3911019059303
+61,103,New recovered,Spain,iter,1384.5230735527264
+62,104,New cases,"Korea, South",online,33.73263889456821
+62,104,New cases,China,online,90.84913627389933
+62,104,New cases,US,online,6104.257710560776
+62,104,New cases,Italy,online,694.3353827326164
+62,104,New cases,Germany,online,1004.0265511011733
+62,104,New cases,Spain,online,1961.1494563172523
+62,104,New cases,"Korea, South",iter,37.911013818227715
+62,104,New cases,China,iter,69.80002888595425
+62,104,New cases,US,iter,12693.28230911806
+62,104,New cases,Italy,iter,393.5949848592709
+62,104,New cases,Germany,iter,812.7035228060943
+62,104,New cases,Spain,iter,1595.223308262146
+62,104,New deaths,"Korea, South",online,1.0505206839502945
+62,104,New deaths,China,online,253.26612405099897
+62,104,New deaths,US,online,576.6228427793212
+62,104,New deaths,Italy,online,111.79921383453282
+62,104,New deaths,Germany,online,83.0289728640861
+62,104,New deaths,Spain,online,189.5703971234991
+62,104,New deaths,"Korea, South",iter,1.537522446887974
+62,104,New deaths,China,iter,235.88785469741293
+62,104,New deaths,US,iter,755.9874889302671
+62,104,New deaths,Italy,iter,64.0885204462088
+62,104,New deaths,Germany,iter,76.58331381724419
+62,104,New deaths,Spain,iter,152.37337128148644
+62,104,New recovered,"Korea, South",online,62.553598230477014
+62,104,New recovered,China,online,153.00430828238873
+62,104,New recovered,US,online,7234.559460879687
+62,104,New recovered,Italy,online,1600.5848970880327
+62,104,New recovered,Germany,online,1452.0858743318224
+62,104,New recovered,Spain,online,1314.850466251222
+62,104,New recovered,"Korea, South",iter,52.31003148529453
+62,104,New recovered,China,iter,150.1394419389515
+62,104,New recovered,US,iter,7958.968829747128
+62,104,New recovered,Italy,iter,2030.3707059343876
+62,104,New recovered,Germany,iter,1278.764823360779
+62,104,New recovered,Spain,iter,1465.6847218677283
+63,105,New cases,"Korea, South",online,27.658206786290965
+63,105,New cases,China,online,98.85695421489838
+63,105,New cases,US,online,4727.104645278375
+63,105,New cases,Italy,online,745.2114563471335
+63,105,New cases,Germany,online,967.0381975809444
+63,105,New cases,Spain,online,2047.5045505676555
+63,105,New cases,"Korea, South",iter,32.85091383422107
+63,105,New cases,China,iter,63.95646256247474
+63,105,New cases,US,iter,10858.827769068927
+63,105,New cases,Italy,iter,384.69865414485105
+63,105,New cases,Germany,iter,951.0433730200053
+63,105,New cases,Spain,iter,1811.5673941222717
+63,105,New deaths,"Korea, South",online,0.9553689529808426
+63,105,New deaths,China,online,242.76559370901947
+63,105,New deaths,US,online,551.9544171450543
+63,105,New deaths,Italy,online,121.10232647643022
+63,105,New deaths,Germany,online,80.23689409213851
+63,105,New deaths,Spain,online,188.25692383470206
+63,105,New deaths,"Korea, South",iter,1.6607934412204401
+63,105,New deaths,China,iter,235.90160290356644
+63,105,New deaths,US,iter,622.4059989632628
+63,105,New deaths,Italy,iter,75.38806277972218
+63,105,New deaths,Germany,iter,77.66096952181317
+63,105,New deaths,Spain,iter,202.74666299256938
+63,105,New recovered,"Korea, South",online,59.246892818272755
+63,105,New recovered,China,online,156.75878039565055
+63,105,New recovered,US,online,7236.05962155754
+63,105,New recovered,Italy,online,1592.4716651368617
+63,105,New recovered,Germany,online,1368.437743779993
+63,105,New recovered,Spain,online,1358.6952223394674
+63,105,New recovered,"Korea, South",iter,63.485955686000345
+63,105,New recovered,China,iter,125.749197565353
+63,105,New recovered,US,iter,7841.5391670629115
+63,105,New recovered,Italy,iter,2020.411149447837
+63,105,New recovered,Germany,iter,1612.3994156527178
+63,105,New recovered,Spain,iter,1386.1983971815787
+64,106,New cases,"Korea, South",online,30.933040947071184
+64,106,New cases,China,online,84.92442819888983
+64,106,New cases,US,online,5225.548132299349
+64,106,New cases,Italy,online,923.2731797621267
+64,106,New cases,Germany,online,1173.7236030956933
+64,106,New cases,Spain,online,2053.938950343267
+64,106,New cases,"Korea, South",iter,37.55728757701533
+64,106,New cases,China,iter,68.51599229556358
+64,106,New cases,US,iter,11827.801692763733
+64,106,New cases,Italy,iter,418.5079370552138
+64,106,New cases,Germany,iter,1019.6787360243391
+64,106,New cases,Spain,iter,1796.3976128474465
+64,106,New deaths,"Korea, South",online,1.0954819827801185
+64,106,New deaths,China,online,241.81076878366508
+64,106,New deaths,US,online,572.6006834322847
+64,106,New deaths,Italy,online,118.89437050923401
+64,106,New deaths,Germany,online,81.25087182640226
+64,106,New deaths,Spain,online,214.76989030281308
+64,106,New deaths,"Korea, South",iter,1.5043762541659023
+64,106,New deaths,China,iter,235.84467947711718
+64,106,New deaths,US,iter,634.2920528775612
+64,106,New deaths,Italy,iter,74.79431121609974
+64,106,New deaths,Germany,iter,84.02388419687571
+64,106,New deaths,Spain,iter,211.0636151402749
+64,106,New recovered,"Korea, South",online,52.723695307306905
+64,106,New recovered,China,online,124.88020831421564
+64,106,New recovered,US,online,7162.8394513458725
+64,106,New recovered,Italy,online,1506.285988782571
+64,106,New recovered,Germany,online,1300.4367420275346
+64,106,New recovered,Spain,online,1366.8049939602688
+64,106,New recovered,"Korea, South",iter,68.78865743789711
+64,106,New recovered,China,iter,112.83997816901292
+64,106,New recovered,US,iter,7557.393762332316
+64,106,New recovered,Italy,iter,2039.5345375028753
+64,106,New recovered,Germany,iter,1623.0680640936166
+64,106,New recovered,Spain,iter,1371.5105405153568
+65,107,New cases,"Korea, South",online,27.873375457226782
+65,107,New cases,China,online,103.69445159739098
+65,107,New cases,US,online,4912.271401273242
+65,107,New cases,Italy,online,778.7251573280221
+65,107,New cases,Germany,online,995.2223836577382
+65,107,New cases,Spain,online,2024.591739090316
+65,107,New cases,"Korea, South",iter,39.98305476424078
+65,107,New cases,China,iter,63.684126600367
+65,107,New cases,US,iter,11432.469673744983
+65,107,New cases,Italy,iter,393.0040277900996
+65,107,New cases,Germany,iter,1020.5340108263493
+65,107,New cases,Spain,iter,1947.630393459529
+65,107,New deaths,"Korea, South",online,1.0282756241587068
+65,107,New deaths,China,online,248.64833666062793
+65,107,New deaths,US,online,589.2962171216581
+65,107,New deaths,Italy,online,122.21288546189744
+65,107,New deaths,Germany,online,87.05620832411981
+65,107,New deaths,Spain,online,193.10579209785192
+65,107,New deaths,"Korea, South",iter,1.4917290442531916
+65,107,New deaths,China,iter,235.84851170798422
+65,107,New deaths,US,iter,751.8706750248394
+65,107,New deaths,Italy,iter,88.04072050883582
+65,107,New deaths,Germany,iter,76.35717936584192
+65,107,New deaths,Spain,iter,237.3756578537745
+65,107,New recovered,"Korea, South",online,53.40463702135696
+65,107,New recovered,China,online,139.4928830260436
+65,107,New recovered,US,online,7255.3777570793645
+65,107,New recovered,Italy,online,1511.9153070489965
+65,107,New recovered,Germany,online,1432.7932824820887
+65,107,New recovered,Spain,online,1424.1141792860574
+65,107,New recovered,"Korea, South",iter,70.93344338121595
+65,107,New recovered,China,iter,122.94415607727387
+65,107,New recovered,US,iter,8081.0003436240895
+65,107,New recovered,Italy,iter,2101.337970489591
+65,107,New recovered,Germany,iter,1266.0798374117733
+65,107,New recovered,Spain,iter,1379.9004359905618
+66,108,New cases,"Korea, South",online,34.08289928605048
+66,108,New cases,China,online,84.69815136344091
+66,108,New cases,US,online,5357.845367942794
+66,108,New cases,Italy,online,940.9938358300294
+66,108,New cases,Germany,online,1165.163345339607
+66,108,New cases,Spain,online,2346.3250768163875
+66,108,New cases,"Korea, South",iter,44.88194330500001
+66,108,New cases,China,iter,66.13075127560725
+66,108,New cases,US,iter,9391.97907087295
+66,108,New cases,Italy,iter,636.0581152548926
+66,108,New cases,Germany,iter,1314.2398888892533
+66,108,New cases,Spain,iter,2173.2309769626895
+66,108,New deaths,"Korea, South",online,1.0444557056316115
+66,108,New deaths,China,online,239.95095358658972
+66,108,New deaths,US,online,533.745548897471
+66,108,New deaths,Italy,online,139.02204633554075
+66,108,New deaths,Germany,online,88.63865383652323
+66,108,New deaths,Spain,online,232.84877488125642
+66,108,New deaths,"Korea, South",iter,1.784421818212353
+66,108,New deaths,China,iter,235.882553373434
+66,108,New deaths,US,iter,632.2019588381515
+66,108,New deaths,Italy,iter,118.31721614230955
+66,108,New deaths,Germany,iter,74.34291959233869
+66,108,New deaths,Spain,iter,278.6646918926985
+66,108,New recovered,"Korea, South",online,61.52675362682381
+66,108,New recovered,China,online,149.91111104970486
+66,108,New recovered,US,online,7367.819349942124
+66,108,New recovered,Italy,online,1497.7913520609472
+66,108,New recovered,Germany,online,1332.0546163593315
+66,108,New recovered,Spain,online,1497.2684809054167
+66,108,New recovered,"Korea, South",iter,72.63700049267858
+66,108,New recovered,China,iter,146.63125985655913
+66,108,New recovered,US,iter,7910.936410112364
+66,108,New recovered,Italy,iter,1989.9645078340236
+66,108,New recovered,Germany,iter,1432.3048626759007
+66,108,New recovered,Spain,iter,1356.1582975024269
+67,109,New cases,"Korea, South",online,34.341582372558605
+67,109,New cases,China,online,99.25277431199429
+67,109,New cases,US,online,6220.99468519596
+67,109,New cases,Italy,online,988.141291199525
+67,109,New cases,Germany,online,1163.6505503935055
+67,109,New cases,Spain,online,2063.7673736129655
+67,109,New cases,"Korea, South",iter,56.87464217406393
+67,109,New cases,China,iter,81.07789736152645
+67,109,New cases,US,iter,6485.493891810222
+67,109,New cases,Italy,iter,1655.84594020754
+67,109,New cases,Germany,iter,1936.8056115403028
+67,109,New cases,Spain,iter,2904.1589985152095
+67,109,New deaths,"Korea, South",online,1.2665424809545207
+67,109,New deaths,China,online,259.75635437315407
+67,109,New deaths,US,online,595.7393460984405
+67,109,New deaths,Italy,online,127.88783677402535
+67,109,New deaths,Germany,online,78.08521200088924
+67,109,New deaths,Spain,online,201.46762846515395
+67,109,New deaths,"Korea, South",iter,1.7779073100442029
+67,109,New deaths,China,iter,235.79909518687262
+67,109,New deaths,US,iter,686.5396464974981
+67,109,New deaths,Italy,iter,200.6905406007404
+67,109,New deaths,Germany,iter,86.46140655555736
+67,109,New deaths,Spain,iter,268.97104672043565
+67,109,New recovered,"Korea, South",online,64.35945517041316
+67,109,New recovered,China,online,157.04508057984108
+67,109,New recovered,US,online,7438.905547015603
+67,109,New recovered,Italy,online,1468.5892795032023
+67,109,New recovered,Germany,online,1411.4137017089795
+67,109,New recovered,Spain,online,1398.1445985050732
+67,109,New recovered,"Korea, South",iter,89.88098832086376
+67,109,New recovered,China,iter,238.76577883695333
+67,109,New recovered,US,iter,8147.73709647353
+67,109,New recovered,Italy,iter,1737.6135233039233
+67,109,New recovered,Germany,iter,1599.1998116787458
+67,109,New recovered,Spain,iter,1339.9838441642737
+68,110,New cases,"Korea, South",online,30.78272095756963
+68,110,New cases,China,online,85.46689666881566
+68,110,New cases,US,online,5511.151932075205
+68,110,New cases,Italy,online,679.7730511847708
+68,110,New cases,Germany,online,1281.594175454082
+68,110,New cases,Spain,online,2045.2878425830413
+68,110,New cases,"Korea, South",iter,34.88902354153239
+68,110,New cases,China,iter,62.670242176527736
+68,110,New cases,US,iter,11788.384096222404
+68,110,New cases,Italy,iter,417.28995767724905
+68,110,New cases,Germany,iter,973.3686721232772
+68,110,New cases,Spain,iter,1624.889105780707
+68,110,New deaths,"Korea, South",online,1.108427861877582
+68,110,New deaths,China,online,255.2844687565605
+68,110,New deaths,US,online,553.4089986506461
+68,110,New deaths,Italy,online,132.34203507906815
+68,110,New deaths,Germany,online,92.37419257215365
+68,110,New deaths,Spain,online,204.5463147933979
+68,110,New deaths,"Korea, South",iter,1.6176306192283
+68,110,New deaths,China,iter,235.93752953312924
+68,110,New deaths,US,iter,626.4679422947742
+68,110,New deaths,Italy,iter,65.06984078161202
+68,110,New deaths,Germany,iter,71.8408535676247
+68,110,New deaths,Spain,iter,182.71335554482164
+68,110,New recovered,"Korea, South",online,50.20494032546055
+68,110,New recovered,China,online,156.9357933079954
+68,110,New recovered,US,online,7192.1557703155995
+68,110,New recovered,Italy,online,1701.6638270279661
+68,110,New recovered,Germany,online,1550.182757136771
+68,110,New recovered,Spain,online,1389.7021105216163
+68,110,New recovered,"Korea, South",iter,45.11025700678444
+68,110,New recovered,China,iter,124.41422487658036
+68,110,New recovered,US,iter,7592.038355692606
+68,110,New recovered,Italy,iter,2142.23596071774
+68,110,New recovered,Germany,iter,1390.6514943408122
+68,110,New recovered,Spain,iter,1389.9461713585024
+69,111,New cases,"Korea, South",online,31.468215240051382
+69,111,New cases,China,online,86.09263022848506
+69,111,New cases,US,online,5849.999982830794
+69,111,New cases,Italy,online,708.1288206202232
+69,111,New cases,Germany,online,1145.5027000761804
+69,111,New cases,Spain,online,1920.3026504233374
+69,111,New cases,"Korea, South",iter,35.05277563197178
+69,111,New cases,China,iter,63.79892402872309
+69,111,New cases,US,iter,12496.384210813043
+69,111,New cases,Italy,iter,403.9715017446601
+69,111,New cases,Germany,iter,847.2933873093646
+69,111,New cases,Spain,iter,1652.446245755632
+69,111,New deaths,"Korea, South",online,0.9331645653444697
+69,111,New deaths,China,online,268.11892506672115
+69,111,New deaths,US,online,544.9544626651594
+69,111,New deaths,Italy,online,134.17380483100825
+69,111,New deaths,Germany,online,78.60233047173287
+69,111,New deaths,Spain,online,212.6661361460929
+69,111,New deaths,"Korea, South",iter,1.5718678172762859
+69,111,New deaths,China,iter,235.9289006043795
+69,111,New deaths,US,iter,696.7535805554902
+69,111,New deaths,Italy,iter,61.3193782793222
+69,111,New deaths,Germany,iter,72.29210660413669
+69,111,New deaths,Spain,iter,204.18538327413077
+69,111,New recovered,"Korea, South",online,53.26861757388579
+69,111,New recovered,China,online,148.556764448023
+69,111,New recovered,US,online,7113.70257074942
+69,111,New recovered,Italy,online,1594.7658362034085
+69,111,New recovered,Germany,online,1469.2141996889181
+69,111,New recovered,Spain,online,1422.6323651204586
+69,111,New recovered,"Korea, South",iter,52.33577841391684
+69,111,New recovered,China,iter,123.76727097321356
+69,111,New recovered,US,iter,7902.988164527047
+69,111,New recovered,Italy,iter,2175.022438275667
+69,111,New recovered,Germany,iter,1268.5463829980506
+69,111,New recovered,Spain,iter,1407.2031138721293
+70,112,New cases,"Korea, South",online,31.35826484712291
+70,112,New cases,China,online,82.44814650411865
+70,112,New cases,US,online,5922.529447899662
+70,112,New cases,Italy,online,682.577335310888
+70,112,New cases,Germany,online,968.0034827326531
+70,112,New cases,Spain,online,1942.3362274950412
+70,112,New cases,"Korea, South",iter,32.31636185702109
+70,112,New cases,China,iter,63.869604282352775
+70,112,New cases,US,iter,13749.139136630827
+70,112,New cases,Italy,iter,464.3735931506581
+70,112,New cases,Germany,iter,637.0843768005362
+70,112,New cases,Spain,iter,1522.8875154828615
+70,112,New deaths,"Korea, South",online,1.0825938951384746
+70,112,New deaths,China,online,239.26080769736518
+70,112,New deaths,US,online,556.4163535507828
+70,112,New deaths,Italy,online,113.32365454388768
+70,112,New deaths,Germany,online,74.98222423113651
+70,112,New deaths,Spain,online,184.83178875697558
+70,112,New deaths,"Korea, South",iter,1.537113376754766
+70,112,New deaths,China,iter,235.91742618836932
+70,112,New deaths,US,iter,792.1445477837982
+70,112,New deaths,Italy,iter,61.15747854556009
+70,112,New deaths,Germany,iter,69.69648151138776
+70,112,New deaths,Spain,iter,154.96244760066793
+70,112,New recovered,"Korea, South",online,68.63294720324551
+70,112,New recovered,China,online,139.28952907599674
+70,112,New recovered,US,online,7281.835561671182
+70,112,New recovered,Italy,online,1653.4913291947669
+70,112,New recovered,Germany,online,1323.386025520256
+70,112,New recovered,Spain,online,1371.7795737009994
+70,112,New recovered,"Korea, South",iter,46.267611432222054
+70,112,New recovered,China,iter,113.25803902438989
+70,112,New recovered,US,iter,8232.419950901682
+70,112,New recovered,Italy,iter,2149.204793699696
+70,112,New recovered,Germany,iter,1357.1103581644873
+70,112,New recovered,Spain,iter,1536.9733782604264
+71,113,New cases,"Korea, South",online,33.71402639448268
+71,113,New cases,China,online,88.89996829472429
+71,113,New cases,US,online,5759.094335264993
+71,113,New cases,Italy,online,723.1913471770984
+71,113,New cases,Germany,online,1150.6857766566184
+71,113,New cases,Spain,online,2073.6027668311845
+71,113,New cases,"Korea, South",iter,40.12041144937478
+71,113,New cases,China,iter,66.25162817233638
+71,113,New cases,US,iter,12354.652242901604
+71,113,New cases,Italy,iter,417.81399878702626
+71,113,New cases,Germany,iter,1001.3825346749833
+71,113,New cases,Spain,iter,1696.8796493626571
+71,113,New deaths,"Korea, South",online,0.9783915729248928
+71,113,New deaths,China,online,237.3431779570715
+71,113,New deaths,US,online,520.4562120819078
+71,113,New deaths,Italy,online,119.49423551924261
+71,113,New deaths,Germany,online,89.74828528184501
+71,113,New deaths,Spain,online,202.94701621600754
+71,113,New deaths,"Korea, South",iter,1.7902482988072121
+71,113,New deaths,China,iter,235.89412289092726
+71,113,New deaths,US,iter,693.5158350522114
+71,113,New deaths,Italy,iter,68.27750031097104
+71,113,New deaths,Germany,iter,69.10660663442596
+71,113,New deaths,Spain,iter,168.58387492132331
+71,113,New recovered,"Korea, South",online,56.05612287896929
+71,113,New recovered,China,online,158.35194763483304
+71,113,New recovered,US,online,7276.939739413325
+71,113,New recovered,Italy,online,1641.8989655187158
+71,113,New recovered,Germany,online,1609.1534355924603
+71,113,New recovered,Spain,online,1425.5717579248324
+71,113,New recovered,"Korea, South",iter,48.74694540916454
+71,113,New recovered,China,iter,140.88949222994677
+71,113,New recovered,US,iter,8133.995076403633
+71,113,New recovered,Italy,iter,2038.9198487906397
+71,113,New recovered,Germany,iter,1259.5425091577076
+71,113,New recovered,Spain,iter,1529.1953010057878
+72,114,New cases,"Korea, South",online,34.5722335201017
+72,114,New cases,China,online,84.1719392289681
+72,114,New cases,US,online,5946.325873285581
+72,114,New cases,Italy,online,705.8173898159127
+72,114,New cases,Germany,online,982.2540817506266
+72,114,New cases,Spain,online,1916.3853691908546
+72,114,New cases,"Korea, South",iter,39.32180767661575
+72,114,New cases,China,iter,65.07755076941332
+72,114,New cases,US,iter,11651.580081199994
+72,114,New cases,Italy,iter,389.4924702430959
+72,114,New cases,Germany,iter,892.4602841631405
+72,114,New cases,Spain,iter,1760.5279177690807
+72,114,New deaths,"Korea, South",online,1.0462321196449456
+72,114,New deaths,China,online,237.3754200457632
+72,114,New deaths,US,online,580.3142556645549
+72,114,New deaths,Italy,online,107.85033012839742
+72,114,New deaths,Germany,online,75.65684644651739
+72,114,New deaths,Spain,online,205.33918513523497
+72,114,New deaths,"Korea, South",iter,1.6435578054000808
+72,114,New deaths,China,iter,235.83846211649924
+72,114,New deaths,US,iter,656.3079712327765
+72,114,New deaths,Italy,iter,71.325867791726
+72,114,New deaths,Germany,iter,73.54294078605679
+72,114,New deaths,Spain,iter,212.89595067468406
+72,114,New recovered,"Korea, South",online,74.60350766388936
+72,114,New recovered,China,online,149.56386636993824
+72,114,New recovered,US,online,7199.06535152671
+72,114,New recovered,Italy,online,1612.1326616965234
+72,114,New recovered,Germany,online,1611.546257515718
+72,114,New recovered,Spain,online,1349.9619396929309
+72,114,New recovered,"Korea, South",iter,72.2497259604051
+72,114,New recovered,China,iter,143.34693300745778
+72,114,New recovered,US,iter,7758.177548168975
+72,114,New recovered,Italy,iter,2093.459669401647
+72,114,New recovered,Germany,iter,1326.7521259454934
+72,114,New recovered,Spain,iter,1412.512423866955
+73,115,New cases,"Korea, South",online,28.27536150062938
+73,115,New cases,China,online,86.75319046595263
+73,115,New cases,US,online,5781.006570900293
+73,115,New cases,Italy,online,702.6558038843258
+73,115,New cases,Germany,online,1017.2832167022892
+73,115,New cases,Spain,online,2003.0726560616363
+73,115,New cases,"Korea, South",iter,35.84189622228882
+73,115,New cases,China,iter,63.94978620759118
+73,115,New cases,US,iter,11960.320388224385
+73,115,New cases,Italy,iter,447.27091728147417
+73,115,New cases,Germany,iter,1080.0838344172034
+73,115,New cases,Spain,iter,1750.7594679644515
+73,115,New deaths,"Korea, South",online,0.9218705080144469
+73,115,New deaths,China,online,275.86447747227515
+73,115,New deaths,US,online,594.5479500214183
+73,115,New deaths,Italy,online,130.86294696551704
+73,115,New deaths,Germany,online,80.77478831334035
+73,115,New deaths,Spain,online,237.39559218329111
+73,115,New deaths,"Korea, South",iter,1.5642745512877299
+73,115,New deaths,China,iter,235.7912157302759
+73,115,New deaths,US,iter,593.7023452429655
+73,115,New deaths,Italy,iter,63.64762108975037
+73,115,New deaths,Germany,iter,92.30967135813998
+73,115,New deaths,Spain,iter,304.462868523322
+73,115,New recovered,"Korea, South",online,71.91908673614314
+73,115,New recovered,China,online,121.25718891066451
+73,115,New recovered,US,online,7500.888293864866
+73,115,New recovered,Italy,online,1543.122792888264
+73,115,New recovered,Germany,online,1680.6942142295277
+73,115,New recovered,Spain,online,1529.2776248928778
+73,115,New recovered,"Korea, South",iter,72.13517458034218
+73,115,New recovered,China,iter,117.1718058753991
+73,115,New recovered,US,iter,7122.363275080874
+73,115,New recovered,Italy,iter,2230.2980251145354
+73,115,New recovered,Germany,iter,3360.640529971326
+73,115,New recovered,Spain,iter,1426.0217970376839
+74,116,New cases,"Korea, South",online,36.49544037870987
+74,116,New cases,China,online,97.7293986827909
+74,116,New cases,US,online,6560.226700732279
+74,116,New cases,Italy,online,833.1740519071741
+74,116,New cases,Germany,online,1090.9604134655642
+74,116,New cases,Spain,online,2092.9767229068943
+74,116,New cases,"Korea, South",iter,53.12487808891896
+74,116,New cases,China,iter,71.82920021085785
+74,116,New cases,US,iter,8927.586330570142
+74,116,New cases,Italy,iter,973.2034962220787
+74,116,New cases,Germany,iter,1555.3505282113542
+74,116,New cases,Spain,iter,2424.7099708706887
+74,116,New deaths,"Korea, South",online,1.272802746147043
+74,116,New deaths,China,online,3875.9594197246442
+74,116,New deaths,US,online,615.1714497163638
+74,116,New deaths,Italy,online,114.4562774179797
+74,116,New deaths,Germany,online,83.64366723828732
+74,116,New deaths,Spain,online,215.41357744174547
+74,116,New deaths,"Korea, South",iter,1.7484005782491958
+74,116,New deaths,China,iter,235.84183819493208
+74,116,New deaths,US,iter,694.4632415095988
+74,116,New deaths,Italy,iter,141.14341588913308
+74,116,New deaths,Germany,iter,74.4991272909476
+74,116,New deaths,Spain,iter,252.8307416574307
+74,116,New recovered,"Korea, South",online,63.15627237177737
+74,116,New recovered,China,online,157.10313082908058
+74,116,New recovered,US,online,7050.316778071924
+74,116,New recovered,Italy,online,1553.1557489283257
+74,116,New recovered,Germany,online,2085.1399176863147
+74,116,New recovered,Spain,online,1382.5231036142368
+74,116,New recovered,"Korea, South",iter,71.58843585714945
+74,116,New recovered,China,iter,194.24960010624852
+74,116,New recovered,US,iter,8128.492285210988
+74,116,New recovered,Italy,iter,1960.5928286958876
+74,116,New recovered,Germany,iter,1467.877568200786
+74,116,New recovered,Spain,iter,1352.981392265106
+75,117,New cases,"Korea, South",online,30.99997525988738
+75,117,New cases,China,online,93.8781449563835
+75,117,New cases,US,online,5247.441595887272
+75,117,New cases,Italy,online,720.0617450092813
+75,117,New cases,Germany,online,1016.6327920695554
+75,117,New cases,Spain,online,2006.848124805319
+75,117,New cases,"Korea, South",iter,40.11454413074593
+75,117,New cases,China,iter,65.22584980524454
+75,117,New cases,US,iter,10504.102845056725
+75,117,New cases,Italy,iter,416.3718603874231
+75,117,New cases,Germany,iter,1088.2866926070858
+75,117,New cases,Spain,iter,2029.8151289686723
+75,117,New deaths,"Korea, South",online,0.916187526076593
+75,117,New deaths,China,online,240.3061038526324
+75,117,New deaths,US,online,561.8286940913338
+75,117,New deaths,Italy,online,119.5938351668597
+75,117,New deaths,Germany,online,76.51789095558253
+75,117,New deaths,Spain,online,201.5547735961163
+75,117,New deaths,"Korea, South",iter,1.709147330958084
+75,117,New deaths,China,iter,235.81775361924036
+75,117,New deaths,US,iter,653.4832551572274
+75,117,New deaths,Italy,iter,92.93624473804941
+75,117,New deaths,Germany,iter,76.83853003016763
+75,117,New deaths,Spain,iter,288.61861104551775
+75,117,New recovered,"Korea, South",online,79.03849894175856
+75,117,New recovered,China,online,154.99585926898826
+75,117,New recovered,US,online,7111.321846444338
+75,117,New recovered,Italy,online,1622.7750247709525
+75,117,New recovered,Germany,online,1406.91216757172
+75,117,New recovered,Spain,online,1440.7157830334856
+75,117,New recovered,"Korea, South",iter,83.18099636089987
+75,117,New recovered,China,iter,145.31777995472112
+75,117,New recovered,US,iter,7900.982113276044
+75,117,New recovered,Italy,iter,2056.4855238008304
+75,117,New recovered,Germany,iter,1984.929423110594
+75,117,New recovered,Spain,iter,1362.520405616074
+76,118,New cases,"Korea, South",online,30.48417972702503
+76,118,New cases,China,online,79.53439749855467
+76,118,New cases,US,online,5990.89245115414
+76,118,New cases,Italy,online,641.3001868428137
+76,118,New cases,Germany,online,1111.2564516722225
+76,118,New cases,Spain,online,2038.0105150052602
+76,118,New cases,"Korea, South",iter,33.282036151052694
+76,118,New cases,China,iter,63.81405560141997
+76,118,New cases,US,iter,12618.699424033135
+76,118,New cases,Italy,iter,488.6454053670235
+76,118,New cases,Germany,iter,863.1326468844134
+76,118,New cases,Spain,iter,1731.793604557986
+76,118,New deaths,"Korea, South",online,0.9827855836688103
+76,118,New deaths,China,online,237.07871848161486
+76,118,New deaths,US,online,608.3603478211803
+76,118,New deaths,Italy,online,123.17181930112343
+76,118,New deaths,Germany,online,85.65516243342108
+76,118,New deaths,Spain,online,188.08112514045368
+76,118,New deaths,"Korea, South",iter,1.3791186109852782
+76,118,New deaths,China,iter,235.85799741446544
+76,118,New deaths,US,iter,646.0849538771196
+76,118,New deaths,Italy,iter,61.00307063648796
+76,118,New deaths,Germany,iter,68.52026056026038
+76,118,New deaths,Spain,iter,238.1991928541257
+76,118,New recovered,"Korea, South",online,58.088088464311596
+76,118,New recovered,China,online,148.1294555895778
+76,118,New recovered,US,online,7169.117006775406
+76,118,New recovered,Italy,online,1589.2691833689066
+76,118,New recovered,Germany,online,1558.2097787330542
+76,118,New recovered,Spain,online,1335.7871009883181
+76,118,New recovered,"Korea, South",iter,67.72410542422014
+76,118,New recovered,China,iter,124.87630749473699
+76,118,New recovered,US,iter,7902.699761458016
+76,118,New recovered,Italy,iter,2221.257975471908
+76,118,New recovered,Germany,iter,1272.5970005517281
+76,118,New recovered,Spain,iter,1413.0947900320277
+77,119,New cases,"Korea, South",online,33.81669048893148
+77,119,New cases,China,online,85.46020644463782
+77,119,New cases,US,online,6534.200196192425
+77,119,New cases,Italy,online,898.8176949267712
+77,119,New cases,Germany,online,1068.119377924136
+77,119,New cases,Spain,online,2125.086535306861
+77,119,New cases,"Korea, South",iter,46.138899901438684
+77,119,New cases,China,iter,66.16271093976398
+77,119,New cases,US,iter,5438.595158534188
+77,119,New cases,Italy,iter,979.7141526064798
+77,119,New cases,Germany,iter,1967.22953416145
+77,119,New cases,Spain,iter,3195.078227708906
+77,119,New deaths,"Korea, South",online,1.1001424666216901
+77,119,New deaths,China,online,244.91477671159382
+77,119,New deaths,US,online,608.3780761678515
+77,119,New deaths,Italy,online,139.77157851515938
+77,119,New deaths,Germany,online,84.78487909099927
+77,119,New deaths,Spain,online,218.03473631037835
+77,119,New deaths,"Korea, South",iter,1.9205878181887432
+77,119,New deaths,China,iter,235.86315456193915
+77,119,New deaths,US,iter,613.5093782681724
+77,119,New deaths,Italy,iter,211.68335249123615
+77,119,New deaths,Germany,iter,82.13215207540445
+77,119,New deaths,Spain,iter,497.01239826640233
+77,119,New recovered,"Korea, South",online,72.15011889329256
+77,119,New recovered,China,online,145.9922786597078
+77,119,New recovered,US,online,7202.231826637043
+77,119,New recovered,Italy,online,1573.1810537494894
+77,119,New recovered,Germany,online,1424.7704019178111
+77,119,New recovered,Spain,online,1355.6982166872035
+77,119,New recovered,"Korea, South",iter,141.67189824051147
+77,119,New recovered,China,iter,156.12240508699492
+77,119,New recovered,US,iter,7804.4807345492445
+77,119,New recovered,Italy,iter,1971.048268104232
+77,119,New recovered,Germany,iter,2967.2655259174885
+77,119,New recovered,Spain,iter,1527.7762767769277
+78,120,New cases,"Korea, South",online,29.330183012743994
+78,120,New cases,China,online,78.71108291331892
+78,120,New cases,US,online,5333.998927953312
+78,120,New cases,Italy,online,709.5818500886045
+78,120,New cases,Germany,online,1168.2107268329573
+78,120,New cases,Spain,online,1970.9194499841997
+78,120,New cases,"Korea, South",iter,29.37308977024607
+78,120,New cases,China,iter,67.84419940830216
+78,120,New cases,US,iter,12174.377187190996
+78,120,New cases,Italy,iter,451.5427008770998
+78,120,New cases,Germany,iter,989.5328484632103
+78,120,New cases,Spain,iter,1767.8127190226232
+78,120,New deaths,"Korea, South",online,1.0672791935717754
+78,120,New deaths,China,online,237.5608335731034
+78,120,New deaths,US,online,651.1835880395088
+78,120,New deaths,Italy,online,130.94199819946826
+78,120,New deaths,Germany,online,87.41819867529802
+78,120,New deaths,Spain,online,183.1001973935225
+78,120,New deaths,"Korea, South",iter,1.6882767620296852
+78,120,New deaths,China,iter,235.8187148515192
+78,120,New deaths,US,iter,769.1379307088308
+78,120,New deaths,Italy,iter,77.9567728548074
+78,120,New deaths,Germany,iter,76.48957564218286
+78,120,New deaths,Spain,iter,231.73822472487785
+78,120,New recovered,"Korea, South",online,63.21509947682874
+78,120,New recovered,China,online,130.79396923241447
+78,120,New recovered,US,online,7378.424338654683
+78,120,New recovered,Italy,online,1559.8081281398652
+78,120,New recovered,Germany,online,1366.220169896226
+78,120,New recovered,Spain,online,1352.7256802957588
+78,120,New recovered,"Korea, South",iter,76.8445394512503
+78,120,New recovered,China,iter,112.87178949400516
+78,120,New recovered,US,iter,8117.448279849368
+78,120,New recovered,Italy,iter,2146.756460803875
+78,120,New recovered,Germany,iter,1445.0253473922742
+78,120,New recovered,Spain,iter,1365.8401279086843
+79,121,New cases,"Korea, South",online,31.669107044772165
+79,121,New cases,China,online,85.43110432286745
+79,121,New cases,US,online,5347.549210328975
+79,121,New cases,Italy,online,627.6907830262408
+79,121,New cases,Germany,online,1004.2120008203183
+79,121,New cases,Spain,online,1902.5925827388253
+79,121,New cases,"Korea, South",iter,35.035333661464705
+79,121,New cases,China,iter,64.69148732218035
+79,121,New cases,US,iter,11344.07238044527
+79,121,New cases,Italy,iter,385.9415566790404
+79,121,New cases,Germany,iter,887.344703944824
+79,121,New cases,Spain,iter,1600.5278751493806
+79,121,New deaths,"Korea, South",online,1.0324270958232447
+79,121,New deaths,China,online,240.12127991069943
+79,121,New deaths,US,online,604.7990936534604
+79,121,New deaths,Italy,online,99.61300706697065
+79,121,New deaths,Germany,online,88.10458193249012
+79,121,New deaths,Spain,online,193.0559536479594
+79,121,New deaths,"Korea, South",iter,1.732430958329423
+79,121,New deaths,China,iter,235.91359950158994
+79,121,New deaths,US,iter,570.5238974732888
+79,121,New deaths,Italy,iter,61.27623914187432
+79,121,New deaths,Germany,iter,68.25183234953009
+79,121,New deaths,Spain,iter,181.85283650447568
+79,121,New recovered,"Korea, South",online,58.350423601996795
+79,121,New recovered,China,online,153.73484863218556
+79,121,New recovered,US,online,7468.478325082466
+79,121,New recovered,Italy,online,1606.2394035770392
+79,121,New recovered,Germany,online,1711.232069064694
+79,121,New recovered,Spain,online,1439.103761002761
+79,121,New recovered,"Korea, South",iter,58.40273627709561
+79,121,New recovered,China,iter,127.0880463720386
+79,121,New recovered,US,iter,7668.108692736569
+79,121,New recovered,Italy,iter,2063.1248292039045
+79,121,New recovered,Germany,iter,1650.5179369026228
+79,121,New recovered,Spain,iter,1435.1290019792198
+80,122,New cases,"Korea, South",online,32.90823696348613
+80,122,New cases,China,online,75.63948717607742
+80,122,New cases,US,online,4186.435153261285
+80,122,New cases,Italy,online,690.5337058562336
+80,122,New cases,Germany,online,875.9907946342452
+80,122,New cases,Spain,online,1827.180785452332
+80,122,New cases,"Korea, South",iter,32.24519040275505
+80,122,New cases,China,iter,63.874123920555455
+80,122,New cases,US,iter,14488.464369574483
+80,122,New cases,Italy,iter,632.4346191232082
+80,122,New cases,Germany,iter,556.4776386416827
+80,122,New cases,Spain,iter,1485.0894902821647
+80,122,New deaths,"Korea, South",online,1.0128438729428406
+80,122,New deaths,China,online,242.78677051480497
+80,122,New deaths,US,online,598.0991029082539
+80,122,New deaths,Italy,online,121.17819673909122
+80,122,New deaths,Germany,online,81.48383000727536
+80,122,New deaths,Spain,online,169.23162016488328
+80,122,New deaths,"Korea, South",iter,1.5331012103326713
+80,122,New deaths,China,iter,235.731274020022
+80,122,New deaths,US,iter,814.9276365254431
+80,122,New deaths,Italy,iter,66.6004943402696
+80,122,New deaths,Germany,iter,70.22004238703008
+80,122,New deaths,Spain,iter,177.71349685325657
+80,122,New recovered,"Korea, South",online,59.874168579245605
+80,122,New recovered,China,online,140.4718848938892
+80,122,New recovered,US,online,7098.125681344651
+80,122,New recovered,Italy,online,1481.1588687890203
+80,122,New recovered,Germany,online,1304.4958835850211
+80,122,New recovered,Spain,online,1323.7847124333562
+80,122,New recovered,"Korea, South",iter,64.14053565268495
+80,122,New recovered,China,iter,116.89424232542093
+80,122,New recovered,US,iter,7983.804826641066
+80,122,New recovered,Italy,iter,2273.3818007438317
+80,122,New recovered,Germany,iter,1350.5335775636095
+80,122,New recovered,Spain,iter,1556.697265206802
+81,123,New cases,"Korea, South",online,32.1635838977758
+81,123,New cases,China,online,95.63759165521901
+81,123,New cases,US,online,6268.485751997059
+81,123,New cases,Italy,online,726.9545058843244
+81,123,New cases,Germany,online,933.1863134546858
+81,123,New cases,Spain,online,1964.86800091927
+81,123,New cases,"Korea, South",iter,30.589456012121563
+81,123,New cases,China,iter,65.42272214668903
+81,123,New cases,US,iter,10907.132007210304
+81,123,New cases,Italy,iter,431.42476069365136
+81,123,New cases,Germany,iter,1022.4642891387241
+81,123,New cases,Spain,iter,1929.6342490374864
+81,123,New deaths,"Korea, South",online,1.1910903137470976
+81,123,New deaths,China,online,241.960492472772
+81,123,New deaths,US,online,571.1899969065548
+81,123,New deaths,Italy,online,119.98605117861065
+81,123,New deaths,Germany,online,73.278109175449
+81,123,New deaths,Spain,online,190.80115961881432
+81,123,New deaths,"Korea, South",iter,1.7138052543705142
+81,123,New deaths,China,iter,235.87217332264865
+81,123,New deaths,US,iter,585.8569513830868
+81,123,New deaths,Italy,iter,77.07434349859557
+81,123,New deaths,Germany,iter,73.21611118114625
+81,123,New deaths,Spain,iter,243.26055490008235
+81,123,New recovered,"Korea, South",online,61.50995086092519
+81,123,New recovered,China,online,126.1620149942042
+81,123,New recovered,US,online,7164.42716789109
+81,123,New recovered,Italy,online,1491.5877866929106
+81,123,New recovered,Germany,online,1306.8706411083126
+81,123,New recovered,Spain,online,1362.6505574799448
+81,123,New recovered,"Korea, South",iter,69.83240794732798
+81,123,New recovered,China,iter,112.78921646351532
+81,123,New recovered,US,iter,7729.637979500881
+81,123,New recovered,Italy,iter,2057.2705803093377
+81,123,New recovered,Germany,iter,1642.9615098328743
+81,123,New recovered,Spain,iter,1344.4248688062592
+82,124,New cases,"Korea, South",online,37.61339440836496
+82,124,New cases,China,online,94.16520377318707
+82,124,New cases,US,online,5354.596153249994
+82,124,New cases,Italy,online,792.6455717307679
+82,124,New cases,Germany,online,1005.7451419261456
+82,124,New cases,Spain,online,2015.6000155494196
+82,124,New cases,"Korea, South",iter,54.44111404867664
+82,124,New cases,China,iter,71.83319494627092
+82,124,New cases,US,iter,12155.216239727635
+82,124,New cases,Italy,iter,611.9021408710278
+82,124,New cases,Germany,iter,1081.8717377798089
+82,124,New cases,Spain,iter,1828.673708282622
+82,124,New deaths,"Korea, South",online,1.2199291348558228
+82,124,New deaths,China,online,311.41418501379735
+82,124,New deaths,US,online,605.1201773116238
+82,124,New deaths,Italy,online,120.1987905181836
+82,124,New deaths,Germany,online,96.04394346174688
+82,124,New deaths,Spain,online,220.25953906751184
+82,124,New deaths,"Korea, South",iter,1.5311806320771286
+82,124,New deaths,China,iter,235.7479323478406
+82,124,New deaths,US,iter,942.9788690907681
+82,124,New deaths,Italy,iter,95.31654284418167
+82,124,New deaths,Germany,iter,75.16780782010119
+82,124,New deaths,Spain,iter,178.10140340716453
+82,124,New recovered,"Korea, South",online,57.980680264837474
+82,124,New recovered,China,online,163.57536548865832
+82,124,New recovered,US,online,7453.148841437391
+82,124,New recovered,Italy,online,1635.218699002939
+82,124,New recovered,Germany,online,1399.379081370734
+82,124,New recovered,Spain,online,1447.5484793910882
+82,124,New recovered,"Korea, South",iter,69.17671073008516
+82,124,New recovered,China,iter,207.84567973900275
+82,124,New recovered,US,iter,8230.172438781261
+82,124,New recovered,Italy,iter,2117.127781942643
+82,124,New recovered,Germany,iter,1680.7890331811536
+82,124,New recovered,Spain,iter,1500.694446075877
+83,125,New cases,"Korea, South",online,31.50692403207087
+83,125,New cases,China,online,78.58180308532887
+83,125,New cases,US,online,6531.075025601598
+83,125,New cases,Italy,online,718.5513089424321
+83,125,New cases,Germany,online,1009.273166098232
+83,125,New cases,Spain,online,2008.7910061137695
+83,125,New cases,"Korea, South",iter,35.941984059175546
+83,125,New cases,China,iter,64.96933368039069
+83,125,New cases,US,iter,12652.944407378094
+83,125,New cases,Italy,iter,383.9621644606091
+83,125,New cases,Germany,iter,854.4963576636565
+83,125,New cases,Spain,iter,1675.209782907539
+83,125,New deaths,"Korea, South",online,1.0306404698953755
+83,125,New deaths,China,online,239.21677194841374
+83,125,New deaths,US,online,602.6392942469904
+83,125,New deaths,Italy,online,122.82061417296597
+83,125,New deaths,Germany,online,80.82292569038731
+83,125,New deaths,Spain,online,195.51521481277103
+83,125,New deaths,"Korea, South",iter,1.5488359364058917
+83,125,New deaths,China,iter,235.87153730396471
+83,125,New deaths,US,iter,747.1565382529492
+83,125,New deaths,Italy,iter,66.94003168896452
+83,125,New deaths,Germany,iter,69.92142114929166
+83,125,New deaths,Spain,iter,183.98202321343186
+83,125,New recovered,"Korea, South",online,71.2527428350681
+83,125,New recovered,China,online,160.58577673868905
+83,125,New recovered,US,online,7391.90576383679
+83,125,New recovered,Italy,online,1573.7208293612384
+83,125,New recovered,Germany,online,1661.0246044853177
+83,125,New recovered,Spain,online,1395.306517465182
+83,125,New recovered,"Korea, South",iter,52.142741683248026
+83,125,New recovered,China,iter,138.24704940984256
+83,125,New recovered,US,iter,7884.487606772248
+83,125,New recovered,Italy,iter,2068.396346335857
+83,125,New recovered,Germany,iter,1284.5939057886492
+83,125,New recovered,Spain,iter,1438.8299622009563
+84,126,New cases,"Korea, South",online,30.633129317280467
+84,126,New cases,China,online,84.95693738602337
+84,126,New cases,US,online,5355.951490779983
+84,126,New cases,Italy,online,856.6479014046108
+84,126,New cases,Germany,online,1072.0680157871989
+84,126,New cases,Spain,online,2014.0655570219833
+84,126,New cases,"Korea, South",iter,38.373018119389826
+84,126,New cases,China,iter,63.283489323929366
+84,126,New cases,US,iter,12827.514876632484
+84,126,New cases,Italy,iter,379.41908377996936
+84,126,New cases,Germany,iter,764.7415229048631
+84,126,New cases,Spain,iter,1575.115231858544
+84,126,New deaths,"Korea, South",online,1.1253322851581273
+84,126,New deaths,China,online,326.9136537074247
+84,126,New deaths,US,online,580.3957655512313
+84,126,New deaths,Italy,online,134.9117894831797
+84,126,New deaths,Germany,online,78.36295980542835
+84,126,New deaths,Spain,online,205.45614596675816
+84,126,New deaths,"Korea, South",iter,1.8451541261176627
+84,126,New deaths,China,iter,235.9193811779485
+84,126,New deaths,US,iter,776.9917525805457
+84,126,New deaths,Italy,iter,61.750338170011474
+84,126,New deaths,Germany,iter,70.06215420057627
+84,126,New deaths,Spain,iter,150.76944193156805
+84,126,New recovered,"Korea, South",online,53.57700824667693
+84,126,New recovered,China,online,138.34577719593554
+84,126,New recovered,US,online,7054.801829022895
+84,126,New recovered,Italy,online,1508.9101921771241
+84,126,New recovered,Germany,online,1337.85203287085
+84,126,New recovered,Spain,online,1421.4595891813303
+84,126,New recovered,"Korea, South",iter,52.85323382766516
+84,126,New recovered,China,iter,119.62097293663989
+84,126,New recovered,US,iter,7882.234547086322
+84,126,New recovered,Italy,iter,2135.343504344781
+84,126,New recovered,Germany,iter,1215.8284115860142
+84,126,New recovered,Spain,iter,1555.1404484526533
+85,127,New cases,"Korea, South",online,30.504755829153627
+85,127,New cases,China,online,93.6039233754788
+85,127,New cases,US,online,4904.700365182322
+85,127,New cases,Italy,online,789.107308052441
+85,127,New cases,Germany,online,1085.4432338073468
+85,127,New cases,Spain,online,2070.4879382813715
+85,127,New cases,"Korea, South",iter,36.711512602361346
+85,127,New cases,China,iter,64.42984862857243
+85,127,New cases,US,iter,12385.887182050503
+85,127,New cases,Italy,iter,438.0332510331044
+85,127,New cases,Germany,iter,952.8014087939252
+85,127,New cases,Spain,iter,1745.9209631635722
+85,127,New deaths,"Korea, South",online,0.984351987206468
+85,127,New deaths,China,online,239.63879818150866
+85,127,New deaths,US,online,566.2541121382659
+85,127,New deaths,Italy,online,129.89135549597108
+85,127,New deaths,Germany,online,83.89549285177951
+85,127,New deaths,Spain,online,215.94250865622854
+85,127,New deaths,"Korea, South",iter,1.6470848881372067
+85,127,New deaths,China,iter,235.85543085171605
+85,127,New deaths,US,iter,588.4907603273978
+85,127,New deaths,Italy,iter,62.11339829257657
+85,127,New deaths,Germany,iter,76.06774129660771
+85,127,New deaths,Spain,iter,225.82375014513352
+85,127,New recovered,"Korea, South",online,65.36036857665609
+85,127,New recovered,China,online,130.14081744548963
+85,127,New recovered,US,online,7446.554717732785
+85,127,New recovered,Italy,online,1520.0977840003784
+85,127,New recovered,Germany,online,1649.834882583445
+85,127,New recovered,Spain,online,1327.4214484645597
+85,127,New recovered,"Korea, South",iter,84.34226940629802
+85,127,New recovered,China,iter,115.43710718008661
+85,127,New recovered,US,iter,7514.401759620181
+85,127,New recovered,Italy,iter,2211.7808179831623
+85,127,New recovered,Germany,iter,3079.851573007657
+85,127,New recovered,Spain,iter,1417.2168123148774
+86,128,New cases,"Korea, South",online,33.15817218866122
+86,128,New cases,China,online,81.46923347810939
+86,128,New cases,US,online,5585.746062866359
+86,128,New cases,Italy,online,824.4983686038132
+86,128,New cases,Germany,online,1127.8101616699582
+86,128,New cases,Spain,online,1972.406331131972
+86,128,New cases,"Korea, South",iter,40.41522514754086
+86,128,New cases,China,iter,66.70187912346287
+86,128,New cases,US,iter,14518.128022156016
+86,128,New cases,Italy,iter,405.48630450602855
+86,128,New cases,Germany,iter,674.1876318109931
+86,128,New cases,Spain,iter,1550.3039218605174
+86,128,New deaths,"Korea, South",online,1.1774850138192328
+86,128,New deaths,China,online,239.20271737987528
+86,128,New deaths,US,online,552.0544332749307
+86,128,New deaths,Italy,online,122.11637361513466
+86,128,New deaths,Germany,online,74.85600585156936
+86,128,New deaths,Spain,online,196.864635178567
+86,128,New deaths,"Korea, South",iter,1.5738399335867341
+86,128,New deaths,China,iter,235.83504238252755
+86,128,New deaths,US,iter,904.4487564392409
+86,128,New deaths,Italy,iter,60.857121675658156
+86,128,New deaths,Germany,iter,71.68609359733168
+86,128,New deaths,Spain,iter,184.11162770866554
+86,128,New recovered,"Korea, South",online,60.97209606466713
+86,128,New recovered,China,online,160.1033547087148
+86,128,New recovered,US,online,7084.994723499218
+86,128,New recovered,Italy,online,1607.8472187938603
+86,128,New recovered,Germany,online,1565.5564958674368
+86,128,New recovered,Spain,online,1378.1740495990068
+86,128,New recovered,"Korea, South",iter,51.19296954327896
+86,128,New recovered,China,iter,160.52124609364375
+86,128,New recovered,US,iter,8334.783950112216
+86,128,New recovered,Italy,iter,2227.332726288744
+86,128,New recovered,Germany,iter,1242.1389409580138
+86,128,New recovered,Spain,iter,1581.9039405665726
+87,129,New cases,"Korea, South",online,34.17439813505544
+87,129,New cases,China,online,83.6498890782206
+87,129,New cases,US,online,7225.843902501994
+87,129,New cases,Italy,online,702.4147196529046
+87,129,New cases,Germany,online,982.8726070815655
+87,129,New cases,Spain,online,1882.4673479018447
+87,129,New cases,"Korea, South",iter,37.56754076369421
+87,129,New cases,China,iter,66.40997111498504
+87,129,New cases,US,iter,10524.371598017739
+87,129,New cases,Italy,iter,446.8188252729939
+87,129,New cases,Germany,iter,1033.857437360299
+87,129,New cases,Spain,iter,1999.145863024014
+87,129,New deaths,"Korea, South",online,1.4579382155852947
+87,129,New deaths,China,online,243.69875502610626
+87,129,New deaths,US,online,615.9999407416939
+87,129,New deaths,Italy,online,117.22034334671451
+87,129,New deaths,Germany,online,81.45837159855867
+87,129,New deaths,Spain,online,208.6480932524728
+87,129,New deaths,"Korea, South",iter,1.7477100840699498
+87,129,New deaths,China,iter,235.86390049418821
+87,129,New deaths,US,iter,634.4675123229263
+87,129,New deaths,Italy,iter,85.4528207141002
+87,129,New deaths,Germany,iter,79.66408983710687
+87,129,New deaths,Spain,iter,272.0900339764484
+87,129,New recovered,"Korea, South",online,66.98857903712988
+87,129,New recovered,China,online,152.51059662208013
+87,129,New recovered,US,online,7187.805143523408
+87,129,New recovered,Italy,online,1641.159139961788
+87,129,New recovered,Germany,online,1354.2597769627062
+87,129,New recovered,Spain,online,1406.5999260647325
+87,129,New recovered,"Korea, South",iter,66.02472094711062
+87,129,New recovered,China,iter,145.68136538558272
+87,129,New recovered,US,iter,8084.33587527459
+87,129,New recovered,Italy,iter,2078.601602411804
+87,129,New recovered,Germany,iter,1497.5202669312168
+87,129,New recovered,Spain,iter,1381.7816032125768
+88,130,New cases,"Korea, South",online,30.209079783402835
+88,130,New cases,China,online,94.52889013802672
+88,130,New cases,US,online,4961.896485037701
+88,130,New cases,Italy,online,827.1259857500208
+88,130,New cases,Germany,online,1126.4801600320943
+88,130,New cases,Spain,online,2026.6415080719019
+88,130,New cases,"Korea, South",iter,36.90914673248756
+88,130,New cases,China,iter,65.29460472860556
+88,130,New cases,US,iter,10617.200476071012
+88,130,New cases,Italy,iter,407.89520462122823
+88,130,New cases,Germany,iter,1046.454245236538
+88,130,New cases,Spain,iter,1807.4456931985067
+88,130,New deaths,"Korea, South",online,0.9045787681715136
+88,130,New deaths,China,online,261.35465477728195
+88,130,New deaths,US,online,516.6804846170197
+88,130,New deaths,Italy,online,121.43935301391706
+88,130,New deaths,Germany,online,97.21150346360264
+88,130,New deaths,Spain,online,199.1311362445575
+88,130,New deaths,"Korea, South",iter,1.8698802460779655
+88,130,New deaths,China,iter,235.94109803546627
+88,130,New deaths,US,iter,571.0396791917889
+88,130,New deaths,Italy,iter,75.8269501447648
+88,130,New deaths,Germany,iter,72.07208820822174
+88,130,New deaths,Spain,iter,196.06679552287588
+88,130,New recovered,"Korea, South",online,56.79222291432121
+88,130,New recovered,China,online,142.49333996237527
+88,130,New recovered,US,online,7333.062212255312
+88,130,New recovered,Italy,online,1531.3098808591174
+88,130,New recovered,Germany,online,1873.5168869273468
+88,130,New recovered,Spain,online,1416.5126870614617
+88,130,New recovered,"Korea, South",iter,62.940516844545044
+88,130,New recovered,China,iter,136.31935197602394
+88,130,New recovered,US,iter,7754.4142366527785
+88,130,New recovered,Italy,iter,1979.7698354003676
+88,130,New recovered,Germany,iter,1402.5928878128032
+88,130,New recovered,Spain,iter,1373.7116415673095
+89,131,New cases,"Korea, South",online,31.294897493713727
+89,131,New cases,China,online,89.3165694715873
+89,131,New cases,US,online,5795.672930262859
+89,131,New cases,Italy,online,769.2907340517597
+89,131,New cases,Germany,online,1111.1757840671514
+89,131,New cases,Spain,online,2064.3335756003244
+89,131,New cases,"Korea, South",iter,37.13658297155339
+89,131,New cases,China,iter,68.85020599489584
+89,131,New cases,US,iter,12825.560898900729
+89,131,New cases,Italy,iter,424.61741098984464
+89,131,New cases,Germany,iter,881.1500325466146
+89,131,New cases,Spain,iter,1589.6026406986323
+89,131,New deaths,"Korea, South",online,0.9909136478215401
+89,131,New deaths,China,online,255.84854796691775
+89,131,New deaths,US,online,523.6980382691069
+89,131,New deaths,Italy,online,120.79684417748007
+89,131,New deaths,Germany,online,79.73762998614649
+89,131,New deaths,Spain,online,194.9859629897182
+89,131,New deaths,"Korea, South",iter,1.568428772202774
+89,131,New deaths,China,iter,235.95353434940526
+89,131,New deaths,US,iter,700.1314345383523
+89,131,New deaths,Italy,iter,60.90238885417524
+89,131,New deaths,Germany,iter,75.4433085152269
+89,131,New deaths,Spain,iter,155.00410219697363
+89,131,New recovered,"Korea, South",online,61.03948050584828
+89,131,New recovered,China,online,140.02208217836912
+89,131,New recovered,US,online,7227.411934800535
+89,131,New recovered,Italy,online,1572.6125781473934
+89,131,New recovered,Germany,online,1413.058536637446
+89,131,New recovered,Spain,online,1407.8137126123745
+89,131,New recovered,"Korea, South",iter,47.72359846137815
+89,131,New recovered,China,iter,145.3782099376191
+89,131,New recovered,US,iter,7932.264977842458
+89,131,New recovered,Italy,iter,1994.7302174812655
+89,131,New recovered,Germany,iter,1365.0378612022344
+89,131,New recovered,Spain,iter,1541.1791924501636
+90,132,New cases,"Korea, South",online,29.310059688254345
+90,132,New cases,China,online,83.56721398322614
+90,132,New cases,US,online,6582.435687169666
+90,132,New cases,Italy,online,718.0822493820284
+90,132,New cases,Germany,online,1015.8027811539451
+90,132,New cases,Spain,online,2050.2667601689263
+90,132,New cases,"Korea, South",iter,37.68769582831756
+90,132,New cases,China,iter,65.57725370190968
+90,132,New cases,US,iter,10540.365523522207
+90,132,New cases,Italy,iter,379.61000695589036
+90,132,New cases,Germany,iter,1035.6392756636756
+90,132,New cases,Spain,iter,1937.0778849864118
+90,132,New deaths,"Korea, South",online,1.3999058721405335
+90,132,New deaths,China,online,248.75328367775515
+90,132,New deaths,US,online,586.0743713658794
+90,132,New deaths,Italy,online,122.53162330530503
+90,132,New deaths,Germany,online,104.55021265383606
+90,132,New deaths,Spain,online,246.38232013832314
+90,132,New deaths,"Korea, South",iter,1.758115511250801
+90,132,New deaths,China,iter,235.86733393549045
+90,132,New deaths,US,iter,557.1701530081411
+90,132,New deaths,Italy,iter,83.61421038071279
+90,132,New deaths,Germany,iter,91.89055897881815
+90,132,New deaths,Spain,iter,301.4984900870637
+90,132,New recovered,"Korea, South",online,59.350058188574344
+90,132,New recovered,China,online,158.04223321408284
+90,132,New recovered,US,online,7089.96855189773
+90,132,New recovered,Italy,online,1507.3656285354218
+90,132,New recovered,Germany,online,2987.4513998329658
+90,132,New recovered,Spain,online,1389.069801032667
+90,132,New recovered,"Korea, South",iter,75.67095084719335
+90,132,New recovered,China,iter,134.13933837607533
+90,132,New recovered,US,iter,6873.153191674347
+90,132,New recovered,Italy,iter,2105.297479594823
+90,132,New recovered,Germany,iter,3300.9217342360935
+90,132,New recovered,Spain,iter,1397.9895400313671
+91,133,New cases,"Korea, South",online,29.45041864031888
+91,133,New cases,China,online,79.65766870606882
+91,133,New cases,US,online,5125.1285267413205
+91,133,New cases,Italy,online,718.0335524937852
+91,133,New cases,Germany,online,1064.5021624714527
+91,133,New cases,Spain,online,1943.1822456792506
+91,133,New cases,"Korea, South",iter,38.84020327944685
+91,133,New cases,China,iter,64.08389657944515
+91,133,New cases,US,iter,9384.487367866808
+91,133,New cases,Italy,iter,436.9496089454045
+91,133,New cases,Germany,iter,1247.4199412169069
+91,133,New cases,Spain,iter,1984.5784605382214
+91,133,New deaths,"Korea, South",online,1.0828984886469066
+91,133,New deaths,China,online,243.49940240397308
+91,133,New deaths,US,online,615.880086793666
+91,133,New deaths,Italy,online,112.79695563674574
+91,133,New deaths,Germany,online,81.7330126943714
+91,133,New deaths,Spain,online,203.32870901617042
+91,133,New deaths,"Korea, South",iter,2.0204256172696584
+91,133,New deaths,China,iter,235.88702212975656
+91,133,New deaths,US,iter,537.8400781651179
+91,133,New deaths,Italy,iter,87.78291683273423
+91,133,New deaths,Germany,iter,83.53512169230484
+91,133,New deaths,Spain,iter,224.09057711318087
+91,133,New recovered,"Korea, South",online,59.31964326507156
+91,133,New recovered,China,online,149.66663199824973
+91,133,New recovered,US,online,7170.148602897407
+91,133,New recovered,Italy,online,1585.93129843895
+91,133,New recovered,Germany,online,1474.1766046846233
+91,133,New recovered,Spain,online,1354.703417135697
+91,133,New recovered,"Korea, South",iter,69.62292787042351
+91,133,New recovered,China,iter,130.17122586641142
+91,133,New recovered,US,iter,7278.751585442972
+91,133,New recovered,Italy,iter,1973.7369314173868
+91,133,New recovered,Germany,iter,2493.4069229786287
+91,133,New recovered,Spain,iter,1338.8689462975215
+92,134,New cases,"Korea, South",online,32.18765064574257
+92,134,New cases,China,online,85.3561424907952
+92,134,New cases,US,online,5303.5627254794
+92,134,New cases,Italy,online,913.0217253817258
+92,134,New cases,Germany,online,994.199631622664
+92,134,New cases,Spain,online,2079.132532807291
+92,134,New cases,"Korea, South",iter,40.86165352980762
+92,134,New cases,China,iter,66.16165854173178
+92,134,New cases,US,iter,13293.284676517642
+92,134,New cases,Italy,iter,412.01550773713245
+92,134,New cases,Germany,iter,732.0713884263411
+92,134,New cases,Spain,iter,1590.5227212920975
+92,134,New deaths,"Korea, South",online,0.961083196151256
+92,134,New deaths,China,online,245.80036621513597
+92,134,New deaths,US,online,606.1651780138889
+92,134,New deaths,Italy,online,145.69032014344268
+92,134,New deaths,Germany,online,82.51491579381478
+92,134,New deaths,Spain,online,186.94657144461905
+92,134,New deaths,"Korea, South",iter,1.5221712748590617
+92,134,New deaths,China,iter,235.8842053662377
+92,134,New deaths,US,iter,911.5685466510039
+92,134,New deaths,Italy,iter,61.88070279693526
+92,134,New deaths,Germany,iter,81.21903937982353
+92,134,New deaths,Spain,iter,170.16461953843276
+92,134,New recovered,"Korea, South",online,58.53412882059875
+92,134,New recovered,China,online,129.98041459790338
+92,134,New recovered,US,online,7075.379446348148
+92,134,New recovered,Italy,online,1535.2354182060565
+92,134,New recovered,Germany,online,1516.8034255338778
+92,134,New recovered,Spain,online,1367.399129106119
+92,134,New recovered,"Korea, South",iter,57.86862716368367
+92,134,New recovered,China,iter,139.58837216451843
+92,134,New recovered,US,iter,8059.592562705841
+92,134,New recovered,Italy,iter,2173.2308497266285
+92,134,New recovered,Germany,iter,1738.3605527335965
+92,134,New recovered,Spain,iter,1619.3998287395252
+93,135,New cases,"Korea, South",online,28.257837252044943
+93,135,New cases,China,online,100.47591837836822
+93,135,New cases,US,online,5155.689652099514
+93,135,New cases,Italy,online,712.0390587385506
+93,135,New cases,Germany,online,1191.7920350497084
+93,135,New cases,Spain,online,2127.0108308691774
+93,135,New cases,"Korea, South",iter,29.646943288937738
+93,135,New cases,China,iter,64.33859737864151
+93,135,New cases,US,iter,9922.071548639919
+93,135,New cases,Italy,iter,406.20584522985644
+93,135,New cases,Germany,iter,1076.3592617350268
+93,135,New cases,Spain,iter,1802.5809576978115
+93,135,New deaths,"Korea, South",online,1.2422982169116494
+93,135,New deaths,China,online,266.69494281308016
+93,135,New deaths,US,online,587.1131639256288
+93,135,New deaths,Italy,online,132.81050576506473
+93,135,New deaths,Germany,online,96.62090621318673
+93,135,New deaths,Spain,online,229.52364360428888
+93,135,New deaths,"Korea, South",iter,1.6172713346179886
+93,135,New deaths,China,iter,235.90067189286475
+93,135,New deaths,US,iter,575.4527090374834
+93,135,New deaths,Italy,iter,81.30095463779412
+93,135,New deaths,Germany,iter,83.89202791567604
+93,135,New deaths,Spain,iter,295.62047082483394
+93,135,New recovered,"Korea, South",online,60.594482038198656
+93,135,New recovered,China,online,149.5152399904956
+93,135,New recovered,US,online,7171.598873978947
+93,135,New recovered,Italy,online,1565.0038221033653
+93,135,New recovered,Germany,online,1840.3299824523174
+93,135,New recovered,Spain,online,1368.06492149061
+93,135,New recovered,"Korea, South",iter,73.14441053232426
+93,135,New recovered,China,iter,118.24835430060133
+93,135,New recovered,US,iter,7813.314040397125
+93,135,New recovered,Italy,iter,2089.272094470389
+93,135,New recovered,Germany,iter,2609.1477419022176
+93,135,New recovered,Spain,iter,1350.4335451549596
+94,136,New cases,"Korea, South",online,29.440474306153074
+94,136,New cases,China,online,75.10190077065836
+94,136,New cases,US,online,6078.218566865749
+94,136,New cases,Italy,online,665.8304653270977
+94,136,New cases,Germany,online,1052.2408604431184
+94,136,New cases,Spain,online,1912.4468095346276
+94,136,New cases,"Korea, South",iter,30.841393907963816
+94,136,New cases,China,iter,63.75868146655215
+94,136,New cases,US,iter,13230.142783845753
+94,136,New cases,Italy,iter,439.96322929612
+94,136,New cases,Germany,iter,760.7728901959434
+94,136,New cases,Spain,iter,1594.4545296090448
+94,136,New deaths,"Korea, South",online,1.0052073144056848
+94,136,New deaths,China,online,237.62747408170262
+94,136,New deaths,US,online,616.7869686995873
+94,136,New deaths,Italy,online,115.19331751967891
+94,136,New deaths,Germany,online,82.9386014423717
+94,136,New deaths,Spain,online,170.5461827498808
+94,136,New deaths,"Korea, South",iter,1.558830220728537
+94,136,New deaths,China,iter,235.9301330645667
+94,136,New deaths,US,iter,763.691133425387
+94,136,New deaths,Italy,iter,58.991138946216104
+94,136,New deaths,Germany,iter,77.61837436221306
+94,136,New deaths,Spain,iter,167.16054229526384
+94,136,New recovered,"Korea, South",online,47.09922070010073
+94,136,New recovered,China,online,150.16960689533155
+94,136,New recovered,US,online,7287.447038167142
+94,136,New recovered,Italy,online,1707.4228765948953
+94,136,New recovered,Germany,online,1301.5854182128426
+94,136,New recovered,Spain,online,1382.4738033711085
+94,136,New recovered,"Korea, South",iter,43.923707779062404
+94,136,New recovered,China,iter,119.35219788501347
+94,136,New recovered,US,iter,7971.038925274447
+94,136,New recovered,Italy,iter,2159.356366258446
+94,136,New recovered,Germany,iter,1345.0588050582257
+94,136,New recovered,Spain,iter,1434.4883293008445
+95,137,New cases,"Korea, South",online,29.780475917721972
+95,137,New cases,China,online,81.11684423882465
+95,137,New cases,US,online,5475.26619489458
+95,137,New cases,Italy,online,784.489603214935
+95,137,New cases,Germany,online,1101.28426749761
+95,137,New cases,Spain,online,1922.9929522770608
+95,137,New cases,"Korea, South",iter,35.74038430536355
+95,137,New cases,China,iter,64.9957607524839
+95,137,New cases,US,iter,8759.27118027568
+95,137,New cases,Italy,iter,490.2483288402617
+95,137,New cases,Germany,iter,1307.1841643666335
+95,137,New cases,Spain,iter,2161.1895358316087
+95,137,New deaths,"Korea, South",online,1.2389788409724598
+95,137,New deaths,China,online,240.30881425408643
+95,137,New deaths,US,online,609.4279231741876
+95,137,New deaths,Italy,online,115.20836324516182
+95,137,New deaths,Germany,online,80.76540012746496
+95,137,New deaths,Spain,online,187.69132268457335
+95,137,New deaths,"Korea, South",iter,2.0491176758359075
+95,137,New deaths,China,iter,235.78617782128174
+95,137,New deaths,US,iter,536.8042522304173
+95,137,New deaths,Italy,iter,121.90079276024817
+95,137,New deaths,Germany,iter,77.31168860488323
+95,137,New deaths,Spain,iter,274.3149402127383
+95,137,New recovered,"Korea, South",online,66.71201467087631
+95,137,New recovered,China,online,149.1299521436831
+95,137,New recovered,US,online,7254.826293115488
+95,137,New recovered,Italy,online,1494.256786703895
+95,137,New recovered,Germany,online,1535.018755400188
+95,137,New recovered,Spain,online,1413.0803214131952
+95,137,New recovered,"Korea, South",iter,81.13740614682948
+95,137,New recovered,China,iter,132.55734561196007
+95,137,New recovered,US,iter,7804.78362416321
+95,137,New recovered,Italy,iter,1928.6936746289534
+95,137,New recovered,Germany,iter,1640.0621709348616
+95,137,New recovered,Spain,iter,1356.5782127991122
+96,138,New cases,"Korea, South",online,35.05113708885
+96,138,New cases,China,online,98.06847663002927
+96,138,New cases,US,online,5337.303518789712
+96,138,New cases,Italy,online,973.1459106478819
+96,138,New cases,Germany,online,1259.3827689409961
+96,138,New cases,Spain,online,2251.261057953165
+96,138,New cases,"Korea, South",iter,51.81098607347811
+96,138,New cases,China,iter,75.0415262424289
+96,138,New cases,US,iter,9050.053898035503
+96,138,New cases,Italy,iter,1130.4109423482448
+96,138,New cases,Germany,iter,1547.7996330144335
+96,138,New cases,Spain,iter,2485.5557007831208
+96,138,New deaths,"Korea, South",online,1.0188285745768282
+96,138,New deaths,China,online,315.1806743398122
+96,138,New deaths,US,online,584.3301980151502
+96,138,New deaths,Italy,online,141.17386472243496
+96,138,New deaths,Germany,online,78.8145954567368
+96,138,New deaths,Spain,online,216.0121811422178
+96,138,New deaths,"Korea, South",iter,1.7878948648675
+96,138,New deaths,China,iter,235.82659688672948
+96,138,New deaths,US,iter,748.7699691672092
+96,138,New deaths,Italy,iter,157.21001182918056
+96,138,New deaths,Germany,iter,86.86514879593706
+96,138,New deaths,Spain,iter,245.04069330953152
+96,138,New recovered,"Korea, South",online,63.00298087775767
+96,138,New recovered,China,online,159.28003197856538
+96,138,New recovered,US,online,7425.013759101798
+96,138,New recovered,Italy,online,1517.472292421171
+96,138,New recovered,Germany,online,1427.7226413778194
+96,138,New recovered,Spain,online,1354.6172137524914
+96,138,New recovered,"Korea, South",iter,74.98380266938362
+96,138,New recovered,China,iter,208.39584858589902
+96,138,New recovered,US,iter,8165.634362302052
+96,138,New recovered,Italy,iter,1924.1700700289068
+96,138,New recovered,Germany,iter,1343.8096736419943
+96,138,New recovered,Spain,iter,1358.9892886464102
+97,139,New cases,"Korea, South",online,27.34445329727541
+97,139,New cases,China,online,80.42316861959785
+97,139,New cases,US,online,6753.714914387103
+97,139,New cases,Italy,online,554.6941968194701
+97,139,New cases,Germany,online,1152.5903683927145
+97,139,New cases,Spain,online,2055.8185771578933
+97,139,New cases,"Korea, South",iter,34.42831747316094
+97,139,New cases,China,iter,63.576765501772115
+97,139,New cases,US,iter,11579.274521077032
+97,139,New cases,Italy,iter,392.7503153641784
+97,139,New cases,Germany,iter,965.1071076654434
+97,139,New cases,Spain,iter,1683.3279025400616
+97,139,New deaths,"Korea, South",online,0.9190241782207559
+97,139,New deaths,China,online,250.81245597714
+97,139,New deaths,US,online,588.1789199718332
+97,139,New deaths,Italy,online,131.3584835817367
+97,139,New deaths,Germany,online,89.36550810711225
+97,139,New deaths,Spain,online,196.61420421126564
+97,139,New deaths,"Korea, South",iter,1.6989541725413382
+97,139,New deaths,China,iter,235.90488115933192
+97,139,New deaths,US,iter,631.0816115032311
+97,139,New deaths,Italy,iter,66.66364761893168
+97,139,New deaths,Germany,iter,72.32873702107818
+97,139,New deaths,Spain,iter,201.37624800596555
+97,139,New recovered,"Korea, South",online,80.93911415276335
+97,139,New recovered,China,online,136.3537433546033
+97,139,New recovered,US,online,6996.143033192997
+97,139,New recovered,Italy,online,1604.5399864785588
+97,139,New recovered,Germany,online,1618.956767221794
+97,139,New recovered,Spain,online,1346.6307519214529
+97,139,New recovered,"Korea, South",iter,72.99000121201733
+97,139,New recovered,China,iter,123.04869665270103
+97,139,New recovered,US,iter,7799.641369663894
+97,139,New recovered,Italy,iter,2108.2905924467673
+97,139,New recovered,Germany,iter,1491.7284142875437
+97,139,New recovered,Spain,iter,1438.0717546695178
+98,140,New cases,"Korea, South",online,30.78116564255963
+98,140,New cases,China,online,78.31549278311077
+98,140,New cases,US,online,5367.776193151739
+98,140,New cases,Italy,online,1042.681177931713
+98,140,New cases,Germany,online,1361.527157359861
+98,140,New cases,Spain,online,2151.5022120133513
+98,140,New cases,"Korea, South",iter,34.41988621334445
+98,140,New cases,China,iter,65.09195027742302
+98,140,New cases,US,iter,11869.349145063981
+98,140,New cases,Italy,iter,387.0651865739476
+98,140,New cases,Germany,iter,1000.86710017765
+98,140,New cases,Spain,iter,1747.6378938821426
+98,140,New deaths,"Korea, South",online,0.9028989235593463
+98,140,New deaths,China,online,254.62012259930384
+98,140,New deaths,US,online,634.7276475583038
+98,140,New deaths,Italy,online,151.1784479911445
+98,140,New deaths,Germany,online,77.37745681701713
+98,140,New deaths,Spain,online,220.8645509595327
+98,140,New deaths,"Korea, South",iter,1.5878470063079824
+98,140,New deaths,China,iter,235.8068048706508
+98,140,New deaths,US,iter,691.635164480008
+98,140,New deaths,Italy,iter,69.6400532336829
+98,140,New deaths,Germany,iter,69.41335632301592
+98,140,New deaths,Spain,iter,225.35876232323722
+98,140,New recovered,"Korea, South",online,60.40897045981819
+98,140,New recovered,China,online,127.75839192393228
+98,140,New recovered,US,online,7132.247091228004
+98,140,New recovered,Italy,online,1479.2948078764155
+98,140,New recovered,Germany,online,2013.9560228082778
+98,140,New recovered,Spain,online,1369.570455822158
+98,140,New recovered,"Korea, South",iter,59.18386506683244
+98,140,New recovered,China,iter,108.4751877057893
+98,140,New recovered,US,iter,7872.23911529625
+98,140,New recovered,Italy,iter,2171.653674127306
+98,140,New recovered,Germany,iter,1302.2023048781437
+98,140,New recovered,Spain,iter,1395.2223727519263
+99,141,New cases,"Korea, South",online,31.904603746484213
+99,141,New cases,China,online,83.9545911388555
+99,141,New cases,US,online,5575.657705818442
+99,141,New cases,Italy,online,675.3029294300912
+99,141,New cases,Germany,online,1105.7082031204318
+99,141,New cases,Spain,online,2033.0827492928033
+99,141,New cases,"Korea, South",iter,35.660160431421204
+99,141,New cases,China,iter,65.97632782752358
+99,141,New cases,US,iter,12407.005299893612
+99,141,New cases,Italy,iter,412.04890163573396
+99,141,New cases,Germany,iter,849.7064882638658
+99,141,New cases,Spain,iter,1563.75175772876
+99,141,New deaths,"Korea, South",online,1.5547149930828128
+99,141,New deaths,China,online,285.8378306261552
+99,141,New deaths,US,online,522.904708060039
+99,141,New deaths,Italy,online,105.72047525189134
+99,141,New deaths,Germany,online,84.43150238536374
+99,141,New deaths,Spain,online,205.09288901915136
+99,141,New deaths,"Korea, South",iter,1.6048228060094065
+99,141,New deaths,China,iter,235.92711508206793
+99,141,New deaths,US,iter,554.8408403926232
+99,141,New deaths,Italy,iter,59.539850630308834
+99,141,New deaths,Germany,iter,89.75238557481701
+99,141,New deaths,Spain,iter,182.63201132118013
+99,141,New recovered,"Korea, South",online,61.46645898460189
+99,141,New recovered,China,online,137.7154425316709
+99,141,New recovered,US,online,7143.23591662097
+99,141,New recovered,Italy,online,1616.6851472963856
+99,141,New recovered,Germany,online,1787.2330513822706
+99,141,New recovered,Spain,online,1358.526090537635
+99,141,New recovered,"Korea, South",iter,54.01210540925575
+99,141,New recovered,China,iter,137.11715234586376
+99,141,New recovered,US,iter,7180.799274816697
+99,141,New recovered,Italy,iter,2149.090613630007
+99,141,New recovered,Germany,iter,2872.3351458400925
+99,141,New recovered,Spain,iter,1337.8087018929637

@@ -1,6 +1,7 @@
 from pathlib import Path
 
-DATA_DIR = Path(__file__).resolve().parents[2] / "data" / "COVID-19"
+HANDOUT_DIR = Path(__file__).resolve().parents[1]
+DATA_DIR = HANDOUT_DIR / "data" / "COVID-19"
 
 CONFIRMED_PATH = str(DATA_DIR / "csse_covid_19_data/csse_covid_19_time_series/time_series_covid19_confirmed_global.csv")
 DEATHS_PATH = str(DATA_DIR / "csse_covid_19_data/csse_covid_19_time_series/time_series_covid19_deaths_global.csv")
