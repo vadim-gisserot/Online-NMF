@@ -86,3 +86,37 @@ def plot_passage_onmf(history, true, pred_recursive, pred_online, country, ratio
     fig.autofmt_xdate()
     fig.tight_layout()
     plt.show()
+
+def plot_passage_baselines(true, models, country, threshold):
+
+    dates = true.index
+
+    fig, axes = plt.subplots(2, 2, figsize=(14, 8), sharex=True)
+
+    for ax, (name, (fixed, online)) in zip(axes.flat, models.items()):
+        for label, frame, color in [
+            ("Observed", true, "black"),
+            ("Iterative", fixed, "tab:blue"),
+            ("Online", online, "tab:orange"),
+        ]:
+            y = frame.loc[dates, country]
+            tau = premier_passage_sous(y.to_numpy(), threshold)
+            passage = f"day {int(tau)}" if np.isfinite(tau) else "no crossing"
+
+            ax.plot(dates, y, color=color, label=f"{label} — {passage}")
+
+            if np.isfinite(tau):
+                ax.axvline(dates[int(tau) - 1], color=color, linestyle=":")
+
+        ax.axhline(threshold, color="grey", linestyle="--",
+                   label=f"Threshold = {threshold:g}")
+        ax.set_title(name)
+        ax.legend()
+
+    for ax in axes.flat[len(models):]:
+        ax.set_visible(False)
+
+    fig.suptitle(f"{country} — First passage below the threshold of confirmed cases")
+    fig.autofmt_xdate()
+    fig.tight_layout()
+    plt.show()
