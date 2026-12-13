@@ -1,6 +1,10 @@
-CONFIRMED_PATH = "../COVID-19/csse_covid_19_data/csse_covid_19_time_series/time_series_covid19_confirmed_global.csv"
-DEATHS_PATH = "../COVID-19/csse_covid_19_data/csse_covid_19_time_series/time_series_covid19_deaths_global.csv"
-RECOVERED_PATH = "../COVID-19/csse_covid_19_data/csse_covid_19_time_series/time_series_covid19_recovered_global.csv"
+from pathlib import Path
+
+DATA_DIR = Path(__file__).resolve().parents[2] / "data" / "COVID-19"
+
+CONFIRMED_PATH = str(DATA_DIR / "csse_covid_19_data/csse_covid_19_time_series/time_series_covid19_confirmed_global.csv")
+DEATHS_PATH = str(DATA_DIR / "csse_covid_19_data/csse_covid_19_time_series/time_series_covid19_deaths_global.csv")
+RECOVERED_PATH = str(DATA_DIR / "csse_covid_19_data/csse_covid_19_time_series/time_series_covid19_recovered_global.csv")
 
 PATHS = [CONFIRMED_PATH, DEATHS_PATH, RECOVERED_PATH]
 COUNTRIES = ['Korea, South', 'China', 'US', 'Italy', 'Germany', 'Spain']
