@@ -61,6 +61,7 @@ def plot_model(
     country: str = "Spain",
     variable: str = "New cases",
     model_name: str = "Naive",
+    prediction_std: dict[str, pd.DataFrame] | None = None,
 ):
     """Plot observations and online/iterative predictions for one country."""
     skipped = set(pred_data["online"].attrs.get("stationarity_not_established", []))
@@ -73,11 +74,18 @@ def plot_model(
 
     for mode, label in [("online", "Online"), ("iter", "Iterative")]:
         prediction = pred_data[mode][country]
-        ax.plot(
+        line, = ax.plot(
             prediction.index, prediction,
             marker="o", markersize=3, linestyle="--",
             label=f"{label} — RMSE = {rmses[mode][country]:,.2f}",
         )
+        if prediction_std is not None:
+            std = prediction_std[mode].loc[prediction.index, country]
+            ax.fill_between(
+                prediction.index, prediction - std, prediction + std,
+                color=line.get_color(), alpha=0.15,
+                label=f"{label} ±1 SD across runs",
+            )
 
     forecast_start = min(df.index.min() for df in pred_data.values())
     ax.axvline(forecast_start, color="grey", linestyle=":", label="Forecast start")

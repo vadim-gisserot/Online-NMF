@@ -1,0 +1,25 @@
+{
+  "seed": 54,
+  "alpha": 1,
+  "beta": 1,
+  "countries": [
+    "Korea, South",
+    "China",
+    "US",
+    "Italy",
+    "Germany",
+    "Spain"
+  ],
+  "data_hash": "9b5ed395104b849c5217261ba7c651c2016fa5391ee1d6f9bcfb225d74da1787",
+  "n_components": 50,
+  "iterations": 20,
+  "sub_iterations": 2,
+  "batch_size": 50,
+  "num_patches_perbatch": 100,
+  "patch_size": 6,
+  "prediction_length": 1,
+  "subsample": false,
+  "if_onlynewcases": true,
+  "if_moving_avg_data": true,
+  "if_log_scale": true
+}
