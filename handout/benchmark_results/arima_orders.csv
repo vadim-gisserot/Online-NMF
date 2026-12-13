@@ -1,0 +1,19 @@
+variable,country,order,status
+New cases,"Korea, South","(1, 1, 0)",Selected
+New cases,China,"(0, 1, 1)",Selected
+New cases,US,"(0, 2, 1)",Selected
+New cases,Italy,,Stationarity not established
+New cases,Germany,,Stationarity not established
+New cases,Spain,"(1, 1, 0)",Selected
+New deaths,"Korea, South","(1, 1, 1)",Selected
+New deaths,China,"(1, 2, 2)",Selected
+New deaths,US,,Stationarity not established
+New deaths,Italy,"(1, 2, 3)",Selected
+New deaths,Germany,,Stationarity not established
+New deaths,Spain,"(1, 2, 1)",Selected
+New recovered,"Korea, South","(1, 1, 1)",Selected
+New recovered,China,"(0, 1, 2)",Selected
+New recovered,US,"(0, 2, 3)",Selected
+New recovered,Italy,"(0, 2, 2)",Selected
+New recovered,Germany,,Stationarity not established
+New recovered,Spain,"(0, 2, 3)",Selected

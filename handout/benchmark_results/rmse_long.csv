@@ -1,0 +1,253 @@
+model,variable,country,mode,rmse,status
+Naive,New cases,"Korea, South",online,5.446711546122731,Available
+Naive,New cases,China,online,85.97305779525739,Available
+Naive,New cases,US,online,3460.231003849309,Available
+Naive,New cases,Italy,online,464.166995810775,Available
+Naive,New cases,Germany,online,416.03950132970147,Available
+Naive,New cases,Spain,online,2324.369434205042,Available
+Naive,New deaths,"Korea, South",online,1.2649110640673518,Available
+Naive,New deaths,China,online,333.98193563923985,Available
+Naive,New deaths,US,online,343.2327198855028,Available
+Naive,New deaths,Italy,online,92.67164255225723,Available
+Naive,New deaths,Germany,online,57.13930346092784,Available
+Naive,New deaths,Spain,online,213.96082195891222,Available
+Naive,New recovered,"Korea, South",online,52.61875457793859,Available
+Naive,New recovered,China,online,47.13137666848558,Available
+Naive,New recovered,US,online,9694.84513543151,Available
+Naive,New recovered,Italy,online,1650.213410441207,Available
+Naive,New recovered,Germany,online,1805.5250482892782,Available
+Naive,New recovered,Spain,online,1961.6888897070298,Available
+MA,New cases,"Korea, South",online,11.259070417519675,Available
+MA,New cases,China,online,70.31524253910622,Available
+MA,New cases,US,online,3428.0995269488117,Available
+MA,New cases,Italy,online,601.6993989249671,Available
+MA,New cases,Germany,online,799.6590731889017,Available
+MA,New cases,Spain,online,1688.4557836476895,Available
+MA,New deaths,"Korea, South",online,1.1972189997378648,Available
+MA,New deaths,China,online,252.32128989313077,Available
+MA,New deaths,US,online,394.42210891378795,Available
+MA,New deaths,Italy,online,88.64348067775016,Available
+MA,New deaths,Germany,online,62.506532991893465,Available
+MA,New deaths,Spain,online,157.19605593016638,Available
+MA,New recovered,"Korea, South",online,42.806930902989684,Available
+MA,New recovered,China,online,43.04338896199199,Available
+MA,New recovered,US,online,7287.83746159769,Available
+MA,New recovered,Italy,online,1341.4825629379857,Available
+MA,New recovered,Germany,online,1343.6832091928018,Available
+MA,New recovered,Spain,online,1463.2284396725847,Available
+ARIMA,New cases,"Korea, South",online,5.692963542363307,Available
+ARIMA,New cases,China,online,68.02027668759887,Available
+ARIMA,New cases,US,online,3494.191013954801,Available
+ARIMA,New cases,Italy,online,,Unavailable
+ARIMA,New cases,Germany,online,,Unavailable
+ARIMA,New cases,Spain,online,1915.1710833522495,Available
+ARIMA,New deaths,"Korea, South",online,1.0853356022904268,Available
+ARIMA,New deaths,China,online,305.7971305524271,Available
+ARIMA,New deaths,US,online,,Unavailable
+ARIMA,New deaths,Italy,online,98.36350841092153,Available
+ARIMA,New deaths,Germany,online,,Unavailable
+ARIMA,New deaths,Spain,online,197.07255223747444,Available
+ARIMA,New recovered,"Korea, South",online,44.86410410743267,Available
+ARIMA,New recovered,China,online,50.38588397375503,Available
+ARIMA,New recovered,US,online,8215.305088485864,Available
+ARIMA,New recovered,Italy,online,1358.1441145113306,Available
+ARIMA,New recovered,Germany,online,,Unavailable
+ARIMA,New recovered,Spain,online,1849.7160065676178,Available
+VAR,New cases,"Korea, South",online,9.224302341836987,Available
+VAR,New cases,China,online,6654.026989945422,Available
+VAR,New cases,US,online,,Unavailable
+VAR,New cases,Italy,online,,Unavailable
+VAR,New cases,Germany,online,,Unavailable
+VAR,New cases,Spain,online,2457.1065354365305,Available
+VAR,New deaths,"Korea, South",online,0.978182496884679,Available
+VAR,New deaths,China,online,846.3338044506929,Available
+VAR,New deaths,US,online,,Unavailable
+VAR,New deaths,Italy,online,,Unavailable
+VAR,New deaths,Germany,online,,Unavailable
+VAR,New deaths,Spain,online,238.5152538968476,Available
+VAR,New recovered,"Korea, South",online,45.59961840941752,Available
+VAR,New recovered,China,online,2150.8150102819723,Available
+VAR,New recovered,US,online,,Unavailable
+VAR,New recovered,Italy,online,,Unavailable
+VAR,New recovered,Germany,online,,Unavailable
+VAR,New recovered,Spain,online,2493.349015645811,Available
+SIRD,New cases,"Korea, South",online,14.829899943661074,Available
+SIRD,New cases,China,online,109.64424932504572,Available
+SIRD,New cases,US,online,14130.575832962782,Available
+SIRD,New cases,Italy,online,1053.849959044803,Available
+SIRD,New cases,Germany,online,1150.835661965726,Available
+SIRD,New cases,Spain,online,2050.868073960085,Available
+SIRD,New deaths,"Korea, South",online,1.075904653182074,Available
+SIRD,New deaths,China,online,341.41206466749185,Available
+SIRD,New deaths,US,online,934.8270391500137,Available
+SIRD,New deaths,Italy,online,141.69961983668287,Available
+SIRD,New deaths,Germany,online,63.65652817554546,Available
+SIRD,New deaths,Spain,online,226.4803270376591,Available
+SIRD,New recovered,"Korea, South",online,40.0078626715312,Available
+SIRD,New recovered,China,online,466.1854726504847,Available
+SIRD,New recovered,US,online,7020.98156825066,Available
+SIRD,New recovered,Italy,online,1309.8939334836666,Available
+SIRD,New recovered,Germany,online,1241.2097714488211,Available
+SIRD,New recovered,Spain,online,1580.0650522323463,Available
+ONMF mean run,New cases,"Korea, South",online,31.583677367889127,Available
+ONMF mean run,New cases,China,online,87.80475047146899,Available
+ONMF mean run,New cases,US,online,5530.892651872958,Available
+ONMF mean run,New cases,Italy,online,771.856072373165,Available
+ONMF mean run,New cases,Germany,online,1071.4839810215196,Available
+ONMF mean run,New cases,Spain,online,2027.4759109798147,Available
+ONMF mean run,New deaths,"Korea, South",online,1.1093084063515857,Available
+ONMF mean run,New deaths,China,online,355.37254901424393,Available
+ONMF mean run,New deaths,US,online,569.4580288851198,Available
+ONMF mean run,New deaths,Italy,online,124.60496694513851,Available
+ONMF mean run,New deaths,Germany,online,83.8297436339552,Available
+ONMF mean run,New deaths,Spain,online,201.43594153861534,Available
+ONMF mean run,New recovered,"Korea, South",online,62.19178779926159,Available
+ONMF mean run,New recovered,China,online,145.2490553048102,Available
+ONMF mean run,New recovered,US,online,7236.927509203879,Available
+ONMF mean run,New recovered,Italy,online,1554.4118338229764,Available
+ONMF mean run,New recovered,Germany,online,1666.1896477195735,Available
+ONMF mean run,New recovered,Spain,online,1387.6854977069897,Available
+ONMF ensemble,New cases,"Korea, South",online,31.43440665338337,Available
+ONMF ensemble,New cases,China,online,86.37454234383023,Available
+ONMF ensemble,New cases,US,online,5347.605725198805,Available
+ONMF ensemble,New cases,Italy,online,747.35958813291,Available
+ONMF ensemble,New cases,Germany,online,1060.599479346997,Available
+ONMF ensemble,New cases,Spain,online,2012.0883870500513,Available
+ONMF ensemble,New deaths,"Korea, South",online,1.0629432716488982,Available
+ONMF ensemble,New deaths,China,online,278.0998456018436,Available
+ONMF ensemble,New deaths,US,online,557.673417394326,Available
+ONMF ensemble,New deaths,Italy,online,122.14719969658617,Available
+ONMF ensemble,New deaths,Germany,online,81.13585217539855,Available
+ONMF ensemble,New deaths,Spain,online,198.94189702909568,Available
+ONMF ensemble,New recovered,"Korea, South",online,60.40116916334933,Available
+ONMF ensemble,New recovered,China,online,144.341507826018,Available
+ONMF ensemble,New recovered,US,online,7194.462002790153,Available
+ONMF ensemble,New recovered,Italy,online,1545.3258087064096,Available
+ONMF ensemble,New recovered,Germany,online,1430.7027020957044,Available
+ONMF ensemble,New recovered,Spain,online,1366.0263434632473,Available
+Naive,New cases,"Korea, South",iter,19.28038727135255,Available
+Naive,New cases,China,iter,135.45417429275975,Available
+Naive,New cases,US,iter,3813.489513118748,Available
+Naive,New cases,Italy,iter,2112.5934851109746,Available
+Naive,New cases,Germany,iter,1415.2971772740875,Available
+Naive,New cases,Spain,iter,2406.859495968415,Available
+Naive,New deaths,"Korea, South",iter,1.906130460732773,Available
+Naive,New deaths,China,iter,236.07251710720868,Available
+Naive,New deaths,US,iter,442.7209053116873,Available
+Naive,New deaths,Italy,iter,152.4607053199829,Available
+Naive,New deaths,Germany,iter,82.0182906430023,Available
+Naive,New deaths,Spain,iter,328.6416995249791,Available
+Naive,New recovered,"Korea, South",iter,63.325350374080045,Available
+Naive,New recovered,China,iter,38.81108089193085,Available
+Naive,New recovered,US,iter,8280.360392720437,Available
+Naive,New recovered,Italy,iter,1523.061916009983,Available
+Naive,New recovered,Germany,iter,1521.6632347533405,Available
+Naive,New recovered,Spain,iter,1509.4082394545662,Available
+MA,New cases,"Korea, South",iter,24.78171368838994,Available
+MA,New cases,China,iter,103.86706247250216,Available
+MA,New cases,US,iter,5322.366810608478,Available
+MA,New cases,Italy,iter,2080.424996645317,Available
+MA,New cases,Germany,iter,2650.432266631238,Available
+MA,New cases,Spain,iter,3191.271956446207,Available
+MA,New deaths,"Korea, South",iter,2.798809270624444,Available
+MA,New deaths,China,iter,235.72257705475167,Available
+MA,New deaths,US,iter,472.96430450228837,Available
+MA,New deaths,Italy,iter,237.25359147264066,Available
+MA,New deaths,Germany,iter,80.5104548076418,Available
+MA,New deaths,Spain,iter,355.0654399778535,Available
+MA,New recovered,"Korea, South",iter,68.76845206924466,Available
+MA,New recovered,China,iter,53.790023858208755,Available
+MA,New recovered,US,iter,7954.45681573125,Available
+MA,New recovered,Italy,iter,1444.1449604062145,Available
+MA,New recovered,Germany,iter,2049.0490558630686,Available
+MA,New recovered,Spain,iter,1661.5097451815723,Available
+ARIMA,New cases,"Korea, South",iter,18.915969639672053,Available
+ARIMA,New cases,China,iter,110.40949186602523,Available
+ARIMA,New cases,US,iter,6815.247204082626,Available
+ARIMA,New cases,Italy,iter,,Unavailable
+ARIMA,New cases,Germany,iter,,Unavailable
+ARIMA,New cases,Spain,iter,2623.9305345446073,Available
+ARIMA,New deaths,"Korea, South",iter,2.7318495325732233,Available
+ARIMA,New deaths,China,iter,236.12910654239877,Available
+ARIMA,New deaths,US,iter,,Unavailable
+ARIMA,New deaths,Italy,iter,285.29557474135373,Available
+ARIMA,New deaths,Germany,iter,,Unavailable
+ARIMA,New deaths,Spain,iter,229.80773473662808,Available
+ARIMA,New recovered,"Korea, South",iter,80.66157300195687,Available
+ARIMA,New recovered,China,iter,39.83084330332468,Available
+ARIMA,New recovered,US,iter,7030.477770198679,Available
+ARIMA,New recovered,Italy,iter,1286.7376727711828,Available
+ARIMA,New recovered,Germany,iter,,Unavailable
+ARIMA,New recovered,Spain,iter,1690.3777727014485,Available
+VAR,New cases,"Korea, South",iter,24.734420427419597,Available
+VAR,New cases,China,iter,87.18027950400509,Available
+VAR,New cases,US,iter,,Unavailable
+VAR,New cases,Italy,iter,,Unavailable
+VAR,New cases,Germany,iter,,Unavailable
+VAR,New cases,Spain,iter,4459.659461706092,Available
+VAR,New deaths,"Korea, South",iter,2.5327752559950087,Available
+VAR,New deaths,China,iter,235.39795260029476,Available
+VAR,New deaths,US,iter,,Unavailable
+VAR,New deaths,Italy,iter,,Unavailable
+VAR,New deaths,Germany,iter,,Unavailable
+VAR,New deaths,Spain,iter,306.50983966465816,Available
+VAR,New recovered,"Korea, South",iter,88.6961040184554,Available
+VAR,New recovered,China,iter,65.72011393105494,Available
+VAR,New recovered,US,iter,,Unavailable
+VAR,New recovered,Italy,iter,,Unavailable
+VAR,New recovered,Germany,iter,,Unavailable
+VAR,New recovered,Spain,iter,4782.125152443387,Available
+SIRD,New cases,"Korea, South",iter,18.914096214379562,Available
+SIRD,New cases,China,iter,136.03974458717485,Available
+SIRD,New cases,US,iter,176874.1764213924,Available
+SIRD,New cases,Italy,iter,4564.2210094263655,Available
+SIRD,New cases,Germany,iter,4300.224005413211,Available
+SIRD,New cases,Spain,iter,5848.978205156341,Available
+SIRD,New deaths,"Korea, South",iter,1.3384805521921082,Available
+SIRD,New deaths,China,iter,235.7386373118596,Available
+SIRD,New deaths,US,iter,11249.677799326464,Available
+SIRD,New deaths,Italy,iter,626.8762797264401,Available
+SIRD,New deaths,Germany,iter,108.21168773598184,Available
+SIRD,New deaths,Spain,iter,689.9522985232151,Available
+SIRD,New recovered,"Korea, South",iter,39.102583498630835,Available
+SIRD,New recovered,China,iter,86.6996674755183,Available
+SIRD,New recovered,US,iter,11327.15955087661,Available
+SIRD,New recovered,Italy,iter,1236.6255155446318,Available
+SIRD,New recovered,Germany,iter,2680.483130712343,Available
+SIRD,New recovered,Spain,iter,2815.8185379387587,Available
+ONMF mean run,New cases,"Korea, South",iter,39.18491395886571,Available
+ONMF mean run,New cases,China,iter,67.02767092609473,Available
+ONMF mean run,New cases,US,iter,11360.308906365062,Available
+ONMF mean run,New cases,Italy,iter,560.4875871690572,Available
+ONMF mean run,New cases,Germany,iter,1075.9221141383478,Available
+ONMF mean run,New cases,Spain,iter,1898.1844442999093,Available
+ONMF mean run,New deaths,"Korea, South",iter,1.7154021421399352,Available
+ONMF mean run,New deaths,China,iter,235.8714436580548,Available
+ONMF mean run,New deaths,US,iter,677.8703243855254,Available
+ONMF mean run,New deaths,Italy,iter,88.58133916619437,Available
+ONMF mean run,New deaths,Germany,iter,79.33353283922291,Available
+ONMF mean run,New deaths,Spain,iter,220.9761762454705,Available
+ONMF mean run,New recovered,"Korea, South",iter,68.40129273157366,Available
+ONMF mean run,New recovered,China,iter,140.11629172073333,Available
+ONMF mean run,New recovered,US,iter,7830.12440172876,Available
+ONMF mean run,New recovered,Italy,iter,2064.831458918816,Available
+ONMF mean run,New recovered,Germany,iter,3196.5893084201084,Available
+ONMF mean run,New recovered,Spain,iter,1423.163121656102,Available
+ONMF ensemble,New cases,"Korea, South",iter,38.57765431632234,Available
+ONMF ensemble,New cases,China,iter,65.77281120001136,Available
+ONMF ensemble,New cases,US,iter,10993.8580701564,Available
+ONMF ensemble,New cases,Italy,iter,411.72083181153687,Available
+ONMF ensemble,New cases,Germany,iter,1043.6654594301342,Available
+ONMF ensemble,New cases,Spain,iter,1837.1272398159156,Available
+ONMF ensemble,New deaths,"Korea, South",iter,1.70924106748269,Available
+ONMF ensemble,New deaths,China,iter,235.8705083225383,Available
+ONMF ensemble,New deaths,US,iter,662.4097060626962,Available
+ONMF ensemble,New deaths,Italy,iter,79.51693496546665,Available
+ONMF ensemble,New deaths,Germany,iter,73.9354451387597,Available
+ONMF ensemble,New deaths,Spain,iter,215.3916800811311,Available
+ONMF ensemble,New recovered,"Korea, South",iter,65.943458959357,Available
+ONMF ensemble,New recovered,China,iter,136.77881620534347,Available
+ONMF ensemble,New recovered,US,iter,7798.892364196579,Available
+ONMF ensemble,New recovered,Italy,iter,2061.999956754651,Available
+ONMF ensemble,New recovered,Germany,iter,2586.0214988784237,Available
+ONMF ensemble,New recovered,Spain,iter,1372.7388691620963,Available

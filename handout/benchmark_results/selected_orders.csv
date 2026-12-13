@@ -1,0 +1,25 @@
+model,country,variable,order
+ARIMA,"Korea, South",New cases,"(1, 1, 0)"
+ARIMA,China,New cases,"(0, 1, 1)"
+ARIMA,US,New cases,"(0, 2, 1)"
+ARIMA,Italy,New cases,
+ARIMA,Germany,New cases,
+ARIMA,Spain,New cases,"(1, 1, 0)"
+ARIMA,"Korea, South",New deaths,"(1, 1, 1)"
+ARIMA,China,New deaths,"(1, 2, 2)"
+ARIMA,US,New deaths,
+ARIMA,Italy,New deaths,"(1, 2, 3)"
+ARIMA,Germany,New deaths,
+ARIMA,Spain,New deaths,"(1, 2, 1)"
+ARIMA,"Korea, South",New recovered,"(1, 1, 1)"
+ARIMA,China,New recovered,"(0, 1, 2)"
+ARIMA,US,New recovered,"(0, 2, 3)"
+ARIMA,Italy,New recovered,"(0, 2, 2)"
+ARIMA,Germany,New recovered,
+ARIMA,Spain,New recovered,"(0, 2, 3)"
+VAR,"Korea, South",Joint,1
+VAR,China,Joint,2
+VAR,US,Joint,
+VAR,Italy,Joint,
+VAR,Germany,Joint,
+VAR,Spain,Joint,4

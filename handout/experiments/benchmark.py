@@ -9,8 +9,12 @@ from statsmodels.tsa.arima.model import ARIMA
 from statsmodels.tsa.api import VAR
 from statsmodels.graphics.tsaplots import plot_acf, plot_pacf
 from statsmodels.stats.diagnostic import acorr_ljungbox
+from pathlib import Path
+from scipy.integrate import solve_ivp
+from scipy.optimize import least_squares
+from handout.experiments.preprocessing import preprocess_data_cumul
 
-from env import COUNTRIES, CUTOFF_DATE
+from handout.experiments.env import COUNTRIES, CUTOFF_DATE
 
 # Suppress all notebook warnings
 import warnings
@@ -18,6 +22,7 @@ warnings.filterwarnings("ignore")
 
 H = 30
 K = 7
+W = 14
 
 ## --- Utils ---
 
@@ -402,3 +407,91 @@ def predict_var_online(df_val, lag, orders, h=30, cutoff_date=CUTOFF_DATE):
         history = df_val.loc[:date - pd.Timedelta(days=1)]
         predictions.append(predict_var_iter(history, lag, orders, h=1))
     return pd.concat(predictions)
+
+
+## --- SIRD ---
+
+
+def sird(t, state, beta, alpha, f, population):
+    C, R, D = state
+    infected = C - R - D
+    return [beta * (1 - C / population) * infected,
+            f * alpha * infected, (1 - f) * alpha * infected]
+
+
+def sird_residuals(theta, observed, population, scale):
+    times = (observed.index - observed.index[0]).days.to_numpy(dtype=float)
+    solution = solve_ivp(
+        sird, (0, times[-1]), observed.iloc[0].to_numpy(dtype=float),
+        t_eval=times, args=(*theta, population), rtol=1e-8, atol=1e-6,
+    )
+    if not solution.success or not np.isfinite(solution.y).all():
+        return np.full(observed.size, 1e10)
+    return ((solution.y.T - observed.to_numpy()) / scale).ravel()
+
+
+def fit_sird(df, population, window=W, previous_theta=None):
+    observed = df[["C", "R", "D"]].tail(window)
+    if len(observed) < 2:
+        raise ValueError("At least two cumulative observations are required.")
+    scale = np.maximum(observed.max().to_numpy(), 1.0)
+    starts = [[0.4, 0.1, 0.95], [0.01, 0.01, 0.95]]
+    if previous_theta is not None:
+        starts.append(previous_theta)
+    fits = [
+        least_squares(
+            sird_residuals, x0=start, args=(observed, population, scale),
+            bounds=([0, 0, 0], [np.inf, np.inf, 1]),
+        )
+        for start in starts
+    ]
+    valid_fits = [fit for fit in fits if fit.success and np.isfinite(fit.cost)]
+    if not valid_fits:
+        raise ValueError("No SIRD fit converged for this window.")
+    return min(valid_fits, key=lambda fit: fit.cost)
+
+def predict_sird_one_day(df, date, population, window=14, previous_theta=None):
+    date = pd.Timestamp(date)
+    history = df.loc[:date, ["C", "R", "D"]]
+    fit = fit_sird(history, population, window, previous_theta)
+    solution = solve_ivp(
+        sird, (0, 1), history.iloc[-1].to_numpy(dtype=float), t_eval=[1],
+        args=(*fit.x, population), rtol=1e-8, atol=1e-6,
+    )
+    if not solution.success or not np.isfinite(solution.y).all():
+        raise ValueError("SIRD forecast integration failed.")
+    cumulative = pd.DataFrame(
+        solution.y.T, index=[date + pd.Timedelta(days=1)], columns=history.columns,
+    )
+    return cumulative, fit.x.copy()
+
+def predict_sird_iter(df, population, window=W, h=H, initial_theta=None):
+    history = df[["C", "R", "D"]].copy()
+    predictions, records = [], []
+    previous_theta = initial_theta
+    for _ in range(h):
+        date = history.index[-1]
+        cumulative, theta = predict_sird_one_day(history, date, population, window, previous_theta)
+        predictions.append(cumulative - history.iloc[-1])
+        records.append([date, *theta])
+        history = pd.concat([history, cumulative])
+        previous_theta = theta
+    daily = pd.concat(predictions).rename(columns={"C": "New cases", "R": "New recovered", "D": "New deaths"})
+    parameters = pd.DataFrame(records, columns=["date", "beta", "alpha", "f"]).set_index("date")
+    return daily, parameters
+
+
+def predict_sird_online(df_val, population, window=W, h=H,
+                        cutoff_date=CUTOFF_DATE, initial_theta=None):
+    origins = pd.date_range(pd.Timestamp(cutoff_date), periods=h, freq="D")
+    predictions, records = [], []
+    previous_theta = initial_theta
+    for date in origins:
+        cumulative, theta = predict_sird_one_day(df_val, date, population, window, previous_theta)
+        # Subtract the last OBSERVED cumulative state, not the previous forecast.
+        predictions.append(cumulative - df_val.loc[date, ["C", "R", "D"]])
+        records.append([date, *theta])
+        previous_theta = theta
+    daily = pd.concat(predictions).rename(columns={"C": "New cases", "R": "New recovered", "D": "New deaths"})
+    parameters = pd.DataFrame(records, columns=["date", "beta", "alpha", "f"]).set_index("date")
+    return daily, parameters
